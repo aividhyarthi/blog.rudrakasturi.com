@@ -1,8 +1,7 @@
 ---
 title: "Google DeepMind's Humanity's First Exam Exposes the Reliability Gap in Frontier LLMs"
-date: 2026-11-24
+date: 2026-11-29T11:30:00+05:30
 description: "Google DeepMind's 544-prompt benchmark tests whether language models can answer everyday questions consistently, not just solve difficult tasks once."
-draft: true
 tag: "LLM Research"
 tldr: "Google DeepMind launched Humanity's First Exam on November 24, 2026. The benchmark contains 544 text and image prompts across 20 foundational capabilities and measures whether models answer consistently across repeated attempts and closely related question variants. Its technical report finds that high single-attempt scores can hide a substantial reliability gap, with visual perception responsible for 73% of remaining wrong answers."
 categories: ["Google DeepMind", "LLMs", "AI Research", "AI Benchmarks", "Reliability"]

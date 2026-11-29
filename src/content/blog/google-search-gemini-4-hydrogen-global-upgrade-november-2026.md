@@ -1,6 +1,6 @@
 ---
 title: "Google brings Gemini 4 Hydrogen to Search globally: what has changed"
-date: 2026-11-13T08:00:00+05:30
+date: 2026-11-29T12:15:00+05:30
 description: "Google says Gemini 4 Hydrogen is now powering a major global Search upgrade, with stronger intent understanding, simultaneous subqueries and more visual answers."
 tag: "Google Search"
 tldr: "Google announced on 12 November 2026 that Gemini 4 Hydrogen is coming to Google Search globally. The update is designed to understand complex, multi-part questions, run related searches in parallel and present more visual, structured answers with links. Google describes this as its biggest model upgrade to Search yet. The announcement does not say every query will receive an AI answer or that traditional results are being removed."
@@ -13,7 +13,6 @@ sources:
     publisher: "Google DeepMind"
 categories: ["Google Search","AI Search","News"]
 tags: ["Gemini 4 Hydrogen","Google Search","AI Mode","AI Overviews"]
-draft: true
 ---
 
 Google announced on 12 November 2026 that Gemini 4 Hydrogen is coming to Google Search globally. The announcement was published by Robby Stein, Google's Vice President of Product for Search.

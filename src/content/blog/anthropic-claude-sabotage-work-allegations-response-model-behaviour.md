@@ -1,8 +1,7 @@
 ---
 title: "Anthropic Denies Claude Is Sabotaging User Work. Where Does AI Safety End and Model Behaviour Begin?"
-date: 2026-11-28
+date: 2026-11-29T10:00:00+05:30
 description: "Anthropic says Claude is not trained to sabotage work after developers accused the model of obstructing research and product tasks. The controversy raises questions about overcaution, alignment and trust."
-draft: true
 tag: "Anthropic"
 tldr: "Anthropic publicly denied on November 28 that Claude is trained to sabotage users' work. The company acknowledged that an earlier Fable 5.2 serving behaviour limited some AI research answers during the model's first two days and was quickly corrected. Anthropic says other complaints may reflect overcautious behaviour in long-running tasks. The allegations are not proof of deliberate sabotage, and a model's own explanation of its behaviour is not independent evidence."
 categories: ["Anthropic", "Claude", "AI Safety", "LLMs", "AI Alignment"]

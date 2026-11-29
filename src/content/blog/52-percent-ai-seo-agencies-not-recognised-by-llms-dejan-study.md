@@ -1,8 +1,7 @@
 ---
 title: "52% of AI SEO Agencies Are Missing from LLM Memory. What a Seven-Model Study Reveals"
-date: 2026-11-28
+date: 2026-11-29T08:30:00+05:30
 description: "A DEJAN study tested 410 AI SEO and GEO agencies across seven model configurations without web search. More than half received no parametric recall."
-draft: true
 tag: "AEO Research"
 tldr: "DEJAN's November 28, 2026 study tested 410 live agencies advertising AI SEO, GEO or AEO services by prompting seven model configurations with only the organisation name and domain, without web search. 214 agencies, or 52.2%, received zero parametric recall. The study later expanded to 972 organisations and published its dataset. It measures model memory under one specific test design, not whether an agency can be found through live search or whether it is objectively good."
 categories: ["AEO", "GEO", "LLMs", "AI Search", "Research"]

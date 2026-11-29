@@ -1,8 +1,7 @@
 ---
 title: "IIT Madras Is Building a Sub-1B Tamil AI Model Around the Thirukkural. India's Small Model Strategy Gets Interesting"
-date: 2026-11-28
+date: 2026-11-29T15:15:00+05:30
 description: "IIT Madras plans a compact Tamil language model with fewer than one billion parameters, trained on Tamil text, the Thirukkural and historical commentaries."
-draft: true
 tag: "India AI"
 tldr: "IIT Madras is developing a new Tamil language model with fewer than one billion parameters, centred on helping users understand the Thirukkural and apply its teachings to contemporary life. The institute says it will build a compact transformer model using a broader Tamil corpus, the classical text and commentaries from different periods. This is a proposed project, not a released model or a published benchmark."
 categories: ["India AI", "Tamil AI", "LLMs", "Education", "Indian Languages"]

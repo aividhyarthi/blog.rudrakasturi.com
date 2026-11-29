@@ -1,8 +1,7 @@
 ---
 title: "Alibaba's New Decision Model Targets Business Workflows, Not Another Chatbot"
-date: 2026-11-25
+date: 2026-11-29T09:15:00+05:30
 description: "Alibaba Cloud lists a structured decision model for high-frequency business decisions, combining classification, scoring and confidence estimates across text, images and business context."
-draft: true
 tag: "Alibaba Cloud"
 tldr: "Alibaba Cloud Model Studio listed a decision model on November 25, 2026. It is designed for structured, high-frequency decisions such as classification, yes-or-no decisions and scoring, using text, images or business context and returning probability distributions and confidence scores. The release is aimed at workflow automation rather than open-ended conversation."
 categories: ["Alibaba", "Enterprise AI", "AI Models", "AI Agents", "Business Automation"]

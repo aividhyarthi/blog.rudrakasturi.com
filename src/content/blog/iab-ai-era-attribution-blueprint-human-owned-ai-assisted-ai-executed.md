@@ -1,8 +1,7 @@
 ---
 title: "IAB's AI-Era Attribution Blueprint: How Marketers Should Measure AI-Assisted and AI-Executed Purchases"
-date: 2026-11-12
+date: 2026-11-29T14:30:00+05:30
 description: "The IAB's AI-Era Attribution Blueprint proposes three conversion pathways and an evidence framework for understanding how AI influences purchase decisions."
-draft: true
 tag: "AI Marketing"
 tldr: "The Interactive Advertising Bureau published its AI-Era Attribution Blueprint on November 12, 2026. It classifies conversions as Human-Owned, AI-Assisted or AI-Executed and defines what evidence is needed before a platform or publisher can claim contribution. The framework highlights a major measurement gap: AI systems may influence recommendations and purchases without sharing the data needed to verify that influence."
 categories: ["AI Marketing", "Attribution", "AEO", "Digital Advertising", "Analytics"]

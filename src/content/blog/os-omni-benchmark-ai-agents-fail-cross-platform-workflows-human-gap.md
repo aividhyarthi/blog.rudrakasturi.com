@@ -1,8 +1,7 @@
 ---
 title: "AI Agents Still Struggle to Work Across Devices. OS-Omni Benchmark Finds a Human Performance Gap"
-date: 2026-11-25
+date: 2026-11-29T16:45:00+05:30
 description: "The OS-Omni benchmark tests computer-use agents across Windows, macOS, Linux, iOS, Android and web workflows. Its results expose weaknesses in long-running, cross-platform tasks."
-draft: true
 tag: "AI Agents"
 tldr: "OS-Omni is a cross-platform benchmark for computer-using agents. In its first release, the strongest evaluated agent, Claude Opus 5.5, achieved 68.5% average task success compared with a 77.3% human reference. The gap was much larger on iOS and macOS than on Linux. The benchmark tests completed final states across real workflows, not just whether an agent can perform an isolated click."
 categories: ["AI Agents", "LLMs", "Research", "Automation", "Technology"]

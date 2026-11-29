@@ -1,9 +1,8 @@
 ---
 title: "Google-Agent Is Changing How Websites Handle AI Traffic. What Publishers Need to Know About Web Bot Auth"
-date: 2026-03-20
+date: 2026-11-29T10:45:00+05:30
 updated: 2026-11-29
 description: "Google documents its user-triggered Google-Agent and experimental Web Bot Auth protocol. A practical guide to identifying agent traffic without blocking legitimate user requests."
-draft: true
 tag: "AI Search"
 tldr: "Google introduced the Google-Agent user agent in March 2026 for Google-hosted agents that navigate the web and perform actions at a user's request. Google later documented experimental Web Bot Auth, which can cryptographically authenticate some agent requests. The protocol is not used on every request, so site owners should retain established user-agent and IP verification methods and avoid blocking legitimate user-triggered activity by default."
 categories: ["Google", "AI Agents", "Technical SEO", "AEO", "Crawling"]
