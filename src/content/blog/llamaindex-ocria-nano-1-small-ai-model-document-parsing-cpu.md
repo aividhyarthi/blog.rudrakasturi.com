@@ -1,12 +1,11 @@
 ---
 title: "An 8.1 Million-Parameter AI Model Can Read Documents on a CPU. Why LlamaIndex Is Betting on Small Models"
-date: 2026-11-30T11:00:00+05:30
+date: 2026-11-30T18:00:00+05:30
 description: "LlamaIndex's OCRia-nano-1 combines seven small document models into a CPU-based parsing pipeline. Its benchmark results show why specialist AI does not always need a large GPU model."
 tag: "AI Models"
 tldr: "LlamaIndex released OCRia-nano-1 on November 23, 2026. The document parsing pipeline combines seven specialised models with 8.1 million parameters in total and runs locally on CPUs through LiteParse. LlamaIndex reports 426 milliseconds per page on one core and 27.8 pages per second across 16 workers. Its ParseBench-2 score was 59.2 overall. These are vendor-reported benchmark results, and the model is designed for routine document parsing rather than complex charts, handwriting or the hardest scans."
 categories: ["AI Models", "Small Models", "Document AI", "Enterprise AI"]
 tags: ["LlamaIndex", "OCRia-nano-1", "OCR", "CPU Inference", "Small AI Models"]
-draft: true
 sources:
   - title: "Introducing OCRia-nano-1"
     url: "https://www.llamaindex.ai/blog/introducing-ocria-nano-1"

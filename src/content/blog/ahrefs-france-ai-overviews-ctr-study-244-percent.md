@@ -1,12 +1,11 @@
 ---
 title: "AI Overviews Cut Search CTR by 24.4% in France. What Ahrefs' Three-Month Study Actually Found"
-date: 2026-11-30T10:50:00+05:30
+date: 2026-11-30T16:30:00+05:30
 description: "Ahrefs compared 31,612 French keywords and used queries without AI Overviews as a control group. Its November study estimates a net 24.4% CTR decline for affected queries."
 tag: "SEO Research"
 tldr: "Ahrefs' November 26, 2026 update analysed 31,612 French keywords three months after AI Overviews launched in France. CTR fell 22.4% on queries showing an AI Overview, while the control group without AI Overviews gained 2.6%. Ahrefs estimates a net relative decline of 24.4% after accounting for that control trend. This is a study of tracked French desktop keywords, not a universal forecast for every country, website or query."
 categories: ["SEO", "AEO", "Google AI Overviews", "Research"]
 tags: ["Ahrefs", "Organic CTR", "Zero Click Search", "AI Overviews", "France"]
-draft: true
 sources:
   - title: "AI Overviews Cut CTR by −24.4% in France (3 Month Update)"
     url: "https://ahrefs.com/blog/ai-overviews-ctr-france/"

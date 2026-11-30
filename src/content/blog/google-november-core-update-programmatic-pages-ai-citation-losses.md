@@ -1,12 +1,11 @@
 ---
 title: "Google's November Core Update: Are Scaled Content Pages Losing Both Rankings and AI Citations?"
-date: 2026-11-30T10:20:00+05:30
+date: 2026-11-30T12:00:00+05:30
 description: "Practitioner observations from Google's November 2026 core update point to declines in templated page folders and similar AI citation losses. What the evidence supports and how publishers should investigate."
 tag: "Google Search"
 tldr: "During Google's November 2026 core update, SEO practitioners reported declines in some large, templated content folders, while one practitioner also observed similar drops in AI Overview and AI Mode citations to affected sections. These observations do not prove that the core update directly caused citation losses or that all programmatic SEO is at risk. The practical response is to compare affected page groups, rankings, citations and business value before deciding whether to improve, consolidate or remove pages."
 categories: ["SEO", "GEO", "Google Core Update", "AI Search", "Publishers"]
 tags: ["November Core Update", "Programmatic SEO", "AI Citations", "Scaled Content"]
-draft: true
 sources:
   - title: "Google Confirms November 2026 Core Update Is Complete"
     url: "https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/"

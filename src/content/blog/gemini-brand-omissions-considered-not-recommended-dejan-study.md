@@ -1,12 +1,11 @@
 ---
 title: "Gemini Considers More Brands Than It Recommends. A DEJAN Study Finds a 64.7% Omission Rate"
-date: 2026-11-30T10:10:00+05:30
+date: 2026-11-30T10:30:00+05:30
 description: "DEJAN compared 65,816 Gemini 4 Hydrogen API calls and found that answers often omit brands named in post-hoc thought summaries. Why being considered is not the same as being recommended."
 tag: "AEO Research"
 tldr: "DEJAN analysed 65,816 Gemini 4 Hydrogen API calls across 301 tracked brands between November 13 and 28, 2026. In 64.7% of calls, the final answer omitted at least one brand named in the API's post-hoc thought summary. The reported rate was 48.3% for memory-only calls and 83.4% when Google Search was enabled. These figures describe calls with at least one omission, not the share of every brand mention discarded. The study suggests that candidate visibility and final recommendation visibility should be measured separately."
 categories: ["AEO", "GEO", "LLMs", "AI Search", "Research"]
 tags: ["Gemini", "Brand Visibility", "DEJAN", "Recommendation Rate", "AI Search Research"]
-draft: true
 sources:
   - title: "Inside Gemini's Thinking: Brands Considered but Not Recommended"
     url: "https://dejan.ai/blog/"

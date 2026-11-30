@@ -1,12 +1,11 @@
 ---
 title: "Google DeepMind Says AI Is Starting to Improve AI. Is Recursive Self-Improvement Becoming Real?"
-date: 2026-11-30T10:30:00+05:30
+date: 2026-11-30T13:30:00+05:30
 description: "Google DeepMind chief Koray Kavukcuoglu says AI-assisted improvement is contributing to faster model progress. What recursive self-improvement means and what remains under human control."
 tag: "AI Research"
 tldr: "Google DeepMind chief Koray Kavukcuoglu told the Financial Times that AI-assisted or recursive self-improvement is contributing to recent capability gains and faster model releases. He also said humans will retain oversight. The comments are an important signal about how AI is being used in AI research and engineering, but they do not establish that an autonomous system can independently design, train and improve its successor without human direction."
 categories: ["AI Research", "Google DeepMind", "LLMs", "AI Development"]
 tags: ["Recursive Self Improvement", "Google DeepMind", "AI Research", "AI Agents"]
-draft: true
 sources:
   - title: "Google DeepMind chief says recent leap in AI capabilities is from self-improvement"
     url: "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1"

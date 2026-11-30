@@ -1,12 +1,11 @@
 ---
 title: "LLMs Can Learn Individual Skills but Still Fail to Combine Them. A New Study Tests the Problem"
-date: 2026-11-30T11:10:00+05:30
+date: 2026-11-30T19:30:00+05:30
 description: "An arXiv study finds that independently learned language-model skills can work alone but interfere when composed in one call. Explicit two-step workflows perform much better in the tested tasks."
 tag: "LLM Research"
 tldr: "A November 25 arXiv preprint, When Skills Fail to Compose, studies independently learned soft-prompt skills on frozen language models. In the tested digit and record-editing tasks, one-call composition reached at most 7.6% mean accuracy, while two-call workflows with explicit intermediate outputs reached 88.2% to 100%. The result concerns a specific experimental setup, not all agent skills or modern LLM workflows. It highlights compatibility, retention and transfer as important evaluation targets."
 categories: ["LLM Research", "AI Agents", "AI Skills", "Research"]
 tags: ["Skill Composition", "LLM Agents", "Soft Prompts", "arXiv"]
-draft: true
 sources:
   - title: "When Skills Fail to Compose: Compatibility and Retention in Language Models"
     url: "https://arxiv.org/abs/2611.34398"

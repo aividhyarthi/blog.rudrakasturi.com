@@ -1,12 +1,11 @@
 ---
 title: "China Telecom's Xing4.1 Was Trained on 8,192 Huawei Chips. The Bigger Story Is China's AI Stack"
-date: 2026-11-30T10:40:00+05:30
+date: 2026-11-30T15:00:00+05:30
 description: "China Telecom's Xing4.1-Preview combines a 285-billion-parameter MoE model, Huawei Ascend 910C accelerators and MindSpore. What the release says about China's domestic AI infrastructure."
 tag: "AI Models"
 tldr: "China Telecom's Xing4.1-Preview model card and technical report describe training with 8,192 Huawei Ascend 910C accelerators and the MindSpore framework. The model has 285 billion total parameters, 17 billion activated per token and a native one-million-token context. Its significance is not just model size: it is an example of a Chinese organisation building a model around domestic accelerators and software. The preview release's claims should not be treated as independently verified proof that China has eliminated its dependence on foreign AI hardware."
 categories: ["LLMs", "China AI", "AI Infrastructure", "Open Models"]
 tags: ["Xing4.1", "China Telecom", "Huawei Ascend", "MindSpore", "Open Weights"]
-draft: true
 sources:
   - title: "Xing4.1-Preview model card"
     url: "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"

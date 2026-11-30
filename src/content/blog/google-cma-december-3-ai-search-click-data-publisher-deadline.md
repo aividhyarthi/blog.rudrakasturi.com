@@ -1,12 +1,11 @@
 ---
 title: "Google Has Until December 3 to Give Publishers AI Search Click Data. Is Search Console About to Change?"
-date: 2026-11-30T10:00:00+05:30
+date: 2026-11-30T09:00:00+05:30
 description: "The UK's Competition and Markets Authority has set Google a December 3 deadline for publisher controls, AI search impressions, clicks, CTR and attribution. What the requirement says and what publishers should expect."
 tag: "Google Search"
 tldr: "The UK Competition and Markets Authority's Publisher Conduct Requirement gives Google until 3 December 2026 to comply with rules covering publisher control, transparency and attribution in generative AI search. The requirement calls for publisher-level impressions, clicks, click-through rate and referral-quality information, separated from ordinary organic search. It does not guarantee that every global Search Console account will receive a new report on December 3. The obligation concerns Google's services in the UK, and Google can demonstrate compliance through a commonly accessible platform such as Search Console."
 categories: ["SEO", "AEO", "Google Search", "Publisher Rights", "AI Search"]
 tags: ["CMA", "Search Console", "AI Overviews", "AI Mode", "Publisher Data", "December 3"]
-draft: true
 sources:
   - title: "The publisher conduct requirement"
     url: "https://assets.publishing.service.gov.uk/media/6a7195d7aec8358a34958bfa/Publisher_CR_4_Aug_2026.pdf"
