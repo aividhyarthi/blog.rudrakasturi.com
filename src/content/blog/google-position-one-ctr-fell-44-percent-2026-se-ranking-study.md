@@ -1,8 +1,7 @@
 ---
 title: "Google's No. 1 Result Lost 44% of Its Median CTR. Why Ranking First No Longer Guarantees the Click"
-date: 2026-12-01T08:20:00+05:30
+date: 2026-12-01T16:30:00+05:30
 description: "A SE Ranking analysis of 33,553 websites found median CTR for Google's first organic position fell 44% for non branded queries between early 2025 and mid 2026."
-draft: true
 tag: "SEO Research"
 tldr: "Search Engine Land reports that an SE Ranking analysis of Google Search Console data from 33,553 websites found median CTR for position one fell from 15.9% to 9% for non branded queries between early 2025 and mid 2026. The desktop decline was much sharper than mobile. The study identifies AI Overviews and ad layout changes as possible contributors, but does not isolate how much each factor caused."
 categories: ["SEO", "Google Search", "CTR", "Search Research"]

@@ -1,8 +1,7 @@
 ---
 title: "Anthropic Retires Claude Sonnet 4.5 API. What Developers Need to Change"
-date: 2026-12-01T08:15:00+05:30
+date: 2026-12-01T13:30:00+05:30
 description: "Anthropic retired Claude Sonnet 4.5 from its API on November 30, 2026. Developers using the model ID must migrate to a supported replacement."
-draft: true
 tag: "AI Developer Updates"
 tldr: "Anthropic's platform release notes confirm that Claude Sonnet 4.5 was retired from the Claude API on November 30, 2026. Requests to the retired model IDs now return an error. Anthropic recommends Claude Sonnet 5.5 and provides a migration guide. Teams should check model IDs, fallback behaviour, tool use, prompts and evaluation results before switching production traffic."
 categories: ["Anthropic", "LLM APIs", "AI Development", "Model Deprecations"]

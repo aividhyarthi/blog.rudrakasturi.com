@@ -1,8 +1,7 @@
 ---
 title: "10 SEO Changes Increased or Reduced Google's AI Impressions Without Clear Traffic Movement. What 115 Tests Reveal"
-date: 2026-12-01T08:30:00+05:30
+date: 2026-12-01T15:00:00+05:30
 description: "SearchPilot analysed 115 controlled SEO tests and found 10 changes that moved Google AI impressions without a clear change in organic traffic."
-draft: true
 tag: "AI Search Measurement"
 tldr: "Search Engine Journal reports on SearchPilot's analysis of 115 controlled tests across 38 domains. Ten changes had a measurable effect on Google AI impressions but no clear effect on organic traffic. Six increased AI impressions and four reduced them. The findings suggest AI visibility and organic visits need to be measured separately, while recognising the tests are from a vendor and do not establish universal ranking tactics."
 categories: ["AEO", "SEO Experiments", "Google AI Overviews", "AI Mode"]

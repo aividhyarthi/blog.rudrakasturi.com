@@ -1,8 +1,7 @@
 ---
 title: "AI Search Sends 2.3 Visits for Every 100 Organic Visits. New Benchmarks Show Which Industries Benefit"
-date: 2026-12-01T08:25:00+05:30
+date: 2026-12-01T18:00:00+05:30
 description: "An analysis of 1,000 sites across 20 industries found a median of 2.27 AI search visits for every 100 organic search visits, with major differences by industry and site type."
-draft: true
 tag: "AEO Research"
 tldr: "Search Engine Land analysed third party traffic estimates for 1,000 leading US facing sites across 20 industries. The median site received an estimated 2.27 AI search visits for every 100 organic visits in the latest three month period. B2B SaaS had the highest median ratio at 7.3%, while publishers and comparison sites had lower ratios. The dataset is modelled traffic, not a first party census."
 categories: ["AEO", "GEO", "AI Search", "SEO Research"]

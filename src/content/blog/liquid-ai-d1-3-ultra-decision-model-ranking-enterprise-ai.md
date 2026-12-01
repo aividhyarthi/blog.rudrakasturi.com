@@ -1,8 +1,7 @@
 ---
 title: "Liquid AI's d1.3-ultra Ranks First on a Decision Model Index. Why AI Does Not Always Need to Generate Text"
-date: 2026-12-01T08:05:00+05:30
+date: 2026-12-01T10:30:00+05:30
 description: "Liquid AI's d1.3-ultra scores 76 on the Artificial Analysis Decision Index. The model highlights a different path for AI systems that classify, score and choose rather than generate long answers."
-draft: true
 tag: "AI Research"
 tldr: "Liquid AI's d1.3-ultra is a decision model designed to process text and images and return structured probabilities rather than generate a long natural language response. Artificial Analysis lists it first among 27 decision models with a score of 76, a reported median task time of 191 milliseconds and input pricing of $0.042 per million tokens. The ranking is a benchmark result, not proof that it is best for every business workflow."
 categories: ["AI Models", "AI Research", "Enterprise AI", "Multimodal AI"]

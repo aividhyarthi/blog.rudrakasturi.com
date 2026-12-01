@@ -1,8 +1,7 @@
 ---
 title: "KT's Mi:dm K 3.0 Pro Activates Just 12B of Its 120B Parameters. Why Enterprise AI Efficiency Matters"
-date: 2026-12-01T08:00:00+05:30
+date: 2026-12-01T09:00:00+05:30
 description: "KT has released Mi:dm K 3.0 Pro, a 120B parameter mixture of experts model that activates 12B parameters during inference and is designed for reasoning, coding and enterprise automation."
-draft: true
 tag: "LLM Releases"
 tldr: "South Korea's KT has unveiled Mi:dm K 3.0 Pro, a 120B parameter model that activates about 12B parameters during inference and can run on a single NVIDIA B200 GPU, according to the company. KT positions it for complex reasoning, coding, tool use and multi step enterprise automation. Its benchmark and efficiency claims are vendor reported and need independent testing."
 categories: ["LLMs", "Enterprise AI", "Model Releases", "AI Agents"]

@@ -1,8 +1,7 @@
 ---
 title: "Google Search Console May Add Click Data to Its AI Performance Report. What We Know and What Is Still Unconfirmed"
-date: 2026-12-01T08:40:00+05:30
+date: 2026-12-01T21:00:00+05:30
 description: "Search Engine Roundtable reports that Google may add click data to Search Console's Generative AI performance report in the coming weeks, based on an anonymous source."
-draft: true
 tag: "Google Search Console"
 tldr: "Search Engine Roundtable reported on November 29 that Google may add click data to its Search Console Generative AI performance report in the coming weeks, citing an anonymous source. Google documentation currently describes impressions and page, country, date and device dimensions. Google has not confirmed the reported click data change in the official documentation reviewed for this draft."
 categories: ["Google Search", "Search Console", "AEO", "SEO Reporting"]

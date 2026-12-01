@@ -1,8 +1,7 @@
 ---
 title: "Google Search Could Become a Personal Knowledge Agent in 2027. The Bigger Shift Is From Finding to Doing"
-date: 2026-12-01T08:35:00+05:30
+date: 2026-12-01T19:30:00+05:30
 description: "A report based on an internal Google document says the company wants Search to become a personal knowledge agent in 2027, learning user context and eventually taking actions."
-draft: true
 tag: "Google AI Search"
 tldr: "Search Engine Land reported on November 30 that an internal Google document describes a 2027 ambition to turn Search into a personal knowledge agent. The reported vision includes understanding interests, context and subscriptions, then moving from finding information to taking actions. This is a reported internal roadmap, not a public product launch or confirmed delivery schedule."
 categories: ["Google", "AI Search", "AI Agents", "Search Strategy"]

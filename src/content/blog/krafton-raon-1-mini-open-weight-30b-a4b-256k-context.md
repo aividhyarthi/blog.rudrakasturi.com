@@ -1,8 +1,7 @@
 ---
 title: "KRAFTON's Raon-1 Mini Packs a 256K Context Into a Compact Open Model. The Local AI Angle"
-date: 2026-12-01T08:10:00+05:30
+date: 2026-12-01T12:00:00+05:30
 description: "KRAFTON AI has released Raon-1 mini, an open weight mixture of experts model with 28.8B total parameters, 4.3B active parameters and a 262K context window."
-draft: true
 tag: "Open Models"
 tldr: "KRAFTON AI's Raon-1 mini is an open weight 28.8B parameter mixture of experts model that activates 4.3B parameters per token and supports a 262,144 token context window. Its model repository documents NVFP4 deployment with a full 256K context in 24 GB of VRAM. The model is especially focused on Korean, while also supporting English and agent tool calling."
 categories: ["Open Source AI", "LLMs", "AI Infrastructure", "AI Agents"]
