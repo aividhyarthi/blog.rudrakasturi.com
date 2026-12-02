@@ -1,6 +1,6 @@
 ---
 title: "Quandela raises €130 million to scale photonic quantum computing"
-date: 2026-12-03T12:00:00+05:30
+date: 2026-12-02T20:40:00+05:30
 description: "The French quantum computing company will use the funding to expand semiconductor production, deploy more systems and advance its fault-tolerant computing roadmap."
 tag: "ai"
 categories: ["Technology", "Quantum Computing", "Funding"]

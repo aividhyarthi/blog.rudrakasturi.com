@@ -1,6 +1,6 @@
 ---
 title: "How Many Products Should an Ecommerce Category Page Show? Study of 25,000 Pages Offers a Clue"
-date: 2026-12-02T15:00:00+05:30
+date: 2026-12-02T12:30:00+05:30
 description: "An analysis of more than 25,000 ecommerce category pages across 100 stores found that the first 16 products were associated with most of the search visibility gains."
 tag: "Ecommerce SEO"
 tldr: "Lawrence Hitches analysed more than 25,000 category pages across 100 online stores using Google Search Console data. The study found that visibility gains were strongest up to around 9 to 16 products for many categories, with the right depth varying by search demand and homepage linking."

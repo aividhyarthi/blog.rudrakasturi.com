@@ -1,6 +1,6 @@
 ---
 title: "Lloyds says it sees no immediate banking security compromise from recent AI breakthroughs"
-date: 2026-12-03T13:30:00+05:30
+date: 2026-12-02T21:50:00+05:30
 description: "Lloyds CEO Charlie Nunn says the bank has detected no immediate compromise linked to recent AI mathematical research, while urging faster preparation for quantum-safe encryption."
 tag: "ai"
 categories: ["AI", "Cybersecurity", "Banking", "Technology"]

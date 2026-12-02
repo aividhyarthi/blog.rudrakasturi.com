@@ -1,6 +1,6 @@
 ---
 title: "Brazil moves to give its competition regulator stronger powers over Big Tech"
-date: 2026-12-03T15:00:00+05:30
+date: 2026-12-02T23:00:00+05:30
 description: "A proposed Brazilian bill would create a specialised unit within Cade with powers to fine or require changes from large digital platforms accused of restricting competition."
 tag: "technology"
 categories: ["Technology", "Policy", "Big Tech", "Regulation"]

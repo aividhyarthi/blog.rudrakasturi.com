@@ -1,6 +1,6 @@
 ---
 title: "What Reuters' $13.3 billion Megaspeed investigation reveals about the Nvidia AI chip supply chain"
-date: 2026-12-02T21:00:00+05:30
+date: 2026-12-02T17:10:00+05:30
 description: "Reuters reviewed 110 records involving Megaspeed, Nvidia hardware and Alibaba's Singapore subsidiary. The figures describe agreements and transactions, not confirmed completed sales."
 tag: "ai"
 categories: ["AI", "Technology", "Chips", "Cybersecurity"]

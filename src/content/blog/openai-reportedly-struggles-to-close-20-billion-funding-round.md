@@ -1,6 +1,6 @@
 ---
 title: "OpenAI's reported $20 billion funding challenge puts AI valuations under scrutiny"
-date: 2026-12-03T09:00:00+05:30
+date: 2026-12-02T18:20:00+05:30
 description: "The Financial Times reports that OpenAI is struggling to complete a $20 billion funding round as investors question its valuation, cash needs and the economics of frontier AI."
 tag: "ai"
 categories: ["AI", "Technology", "Funding", "Business"]

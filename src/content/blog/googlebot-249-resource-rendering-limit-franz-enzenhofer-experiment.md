@@ -1,6 +1,6 @@
 ---
 title: "Googlebot May Stop Rendering a Page After 249 Resources, Original Experiment Finds"
-date: 2026-12-02T13:00:00+05:30
+date: 2026-12-02T11:20:00+05:30
 description: "Franz Enzenhofer's November 2026 experiment found Google requested up to 249 page resources in repeated tests. The limit is undocumented by Google."
 tag: "Technical SEO"
 tldr: "Franz Enzenhofer reports that Google rendered up to 249 page resources in 13 tests using the Rich Results Test and server logs. The experiment suggests resource 250 and later may not be requested in that render. Google has not documented a 249-resource limit, so this should be treated as an observed finding, not an official Google specification."

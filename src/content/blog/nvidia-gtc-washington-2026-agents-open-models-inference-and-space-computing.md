@@ -1,6 +1,6 @@
 ---
 title: "Nvidia's GTC Washington announcements show how the AI race is moving beyond GPUs"
-date: 2026-12-02T19:30:00+05:30
+date: 2026-12-02T16:00:00+05:30
 description: "Nvidia used GTC Washington to announce open models, agent security tools, a Cerebras inference partnership and an orbital computing platform."
 tag: "ai"
 categories: ["AI", "Technology", "Enterprise AI", "Chips"]

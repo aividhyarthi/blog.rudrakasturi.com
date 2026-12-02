@@ -1,6 +1,6 @@
 ---
 title: "Societe Generale expects AI data centre financing to slow as lenders become more selective"
-date: 2026-12-03T10:30:00+05:30
+date: 2026-12-02T19:30:00+05:30
 description: "The French bank says data centre lending should remain high by historical standards, but it is tightening terms as investors question the returns from AI infrastructure."
 tag: "ai"
 categories: ["AI", "Technology", "Infrastructure", "Finance"]

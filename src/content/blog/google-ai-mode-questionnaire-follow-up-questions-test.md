@@ -1,6 +1,6 @@
 ---
 title: "Google Tests Questionnaire-Style Follow-Up Questions in AI Mode"
-date: 2026-12-02T11:00:00+05:30
+date: 2026-12-02T10:10:00+05:30
 description: "Google is testing multiple-choice follow-up questions in AI Mode, giving users predefined answers instead of requiring every follow-up to be typed."
 tag: "Google Search"
 tldr: "Search Engine Roundtable reported on November 30 that Google is testing a questionnaire-style follow-up in AI Mode. The experiment lets users select from predefined answers. It is an observed test, not a confirmed general rollout."
