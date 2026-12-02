@@ -1,11 +1,10 @@
 ---
 title: "Nvidia's GTC Washington announcements show how the AI race is moving beyond GPUs"
-date: 2026-12-01
+date: 2026-12-02T19:30:00+05:30
 description: "Nvidia used GTC Washington to announce open models, agent security tools, a Cerebras inference partnership and an orbital computing platform."
 tag: "ai"
 categories: ["AI", "Technology", "Enterprise AI", "Chips"]
 tags: ["Nvidia", "GTC", "AI agents", "Cerebras", "Nemotron"]
-draft: true
 tldr: "Nvidia's December 1 announcements cover models, agent security, inference infrastructure and space computing. The larger strategy is to become a full-stack supplier for AI systems, not only a GPU vendor."
 sources:
   - title: "NVIDIA Open Models Advance Frontier for Enterprises and Industries"
@@ -24,8 +23,6 @@ sources:
     url: "https://www.theinformation.com/briefings/nvidia-collaborates-longtime-chip-rival-cerebras"
     publisher: "The Information"
 ---
-# Nvidia's GTC Washington announcements show how the AI race is moving beyond GPUs
-
 Nvidia used its GTC Washington event on December 1 to make a point about where it sees the next phase of artificial intelligence heading. The company announced new open models, tools for managing AI agents, a partnership with chipmaker Cerebras and a computing platform designed for use in orbit.
 
 Taken together, these announcements show Nvidia trying to become more than the supplier of the processors used to train large models. It wants to provide the software, networking, security and infrastructure that companies need to run AI agents at scale.

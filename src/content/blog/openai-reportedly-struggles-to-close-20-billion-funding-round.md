@@ -1,11 +1,10 @@
 ---
 title: "OpenAI's reported $20 billion funding challenge puts AI valuations under scrutiny"
-date: 2026-12-01
+date: 2026-12-03T09:00:00+05:30
 description: "The Financial Times reports that OpenAI is struggling to complete a $20 billion funding round as investors question its valuation, cash needs and the economics of frontier AI."
 tag: "ai"
 categories: ["AI", "Technology", "Funding", "Business"]
 tags: ["OpenAI", "AI funding", "Sam Altman", "venture capital"]
-draft: true
 tldr: "The Financial Times reports that OpenAI has reduced its fundraising target from $30 billion to $20 billion and is facing investor hesitation. The report has not been independently verified by Reuters, while OpenAI points to strong user and revenue growth."
 sources:
   - title: "OpenAI investor doubts grow over valuation and cash needs"
@@ -18,8 +17,6 @@ sources:
     url: "https://www.channelnewsasia.com/business/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-6595251"
     publisher: "CNA"
 ---
-# OpenAI's reported $20 billion funding challenge puts AI valuations under scrutiny
-
 OpenAI is reportedly finding it difficult to complete a $20 billion funding round, according to a Financial Times report published on December 1. The report says investors have become more cautious about the company's valuation and the amount of capital it may need to keep expanding its models and computing infrastructure.
 
 The story is significant because it shifts attention from AI adoption to the financial model supporting frontier AI development.

@@ -1,13 +1,12 @@
 ---
 title: "Google Adds a Separate Opt Out for Using Search History to Train AI Models"
-date: 2026-12-02T08:00:00+05:30
+date: 2026-12-02T16:30:00+05:30
 description: "Google is rolling out a control that lets people keep Search Services History enabled while preventing future Search activity from being used to train generative AI models."
 tag: "Google AI and Privacy"
 tldr: "Google's new control separates Search history from AI model training. People can keep Search Services History on for personalisation and turn off the use of future Search activity for generative AI training. The control is rolling out globally over the coming months."
 categories: ["Google", "AI", "Privacy", "Search", "Generative AI"]
 tags: ["Google Search", "AI Training", "Search Services History", "Privacy Controls"]
-type: "news"
-draft: true
+type: "article"
 sources:
   - title: "We're rolling out a new model training control for Search Services History"
     url: "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"

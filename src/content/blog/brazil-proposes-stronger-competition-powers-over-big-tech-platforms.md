@@ -1,11 +1,10 @@
 ---
 title: "Brazil moves to give its competition regulator stronger powers over Big Tech"
-date: 2026-12-01
+date: 2026-12-03T15:00:00+05:30
 description: "A proposed Brazilian bill would create a specialised unit within Cade with powers to fine or require changes from large digital platforms accused of restricting competition."
 tag: "technology"
 categories: ["Technology", "Policy", "Big Tech", "Regulation"]
 tags: ["Brazil", "Cade", "competition law", "Big Tech"]
-draft: true
 tldr: "Brazilian lawmakers are advancing a proposal to strengthen Cade's oversight of large digital platforms. The bill is not yet law and its final scope will depend on the parliamentary process."
 sources:
   - title: "Brazil moves ahead with plan to empower watchdog to take on Big Tech"
@@ -15,8 +14,6 @@ sources:
     url: "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/01/governo-quer-ampliar-poderes-para-cade-punir-praticas-anticoncorrenciais-de-big-techs.htm"
     publisher: "Reuters via UOL"
 ---
-# Brazil moves to give its competition regulator stronger powers over Big Tech
-
 Brazil is advancing a proposal that would give its competition regulator, the Administrative Council for Economic Defense (Cade), stronger powers to oversee large digital platforms.
 
 A Reuters report published on December 1 says the proposal would create a specialised division within Cade. The unit could impose fines or require changes to business practices when large platforms are found to restrict competition.

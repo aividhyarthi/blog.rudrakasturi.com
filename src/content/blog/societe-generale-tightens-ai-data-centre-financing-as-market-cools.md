@@ -1,19 +1,16 @@
 ---
 title: "Societe Generale expects AI data centre financing to slow as lenders become more selective"
-date: 2026-12-01
+date: 2026-12-03T10:30:00+05:30
 description: "The French bank says data centre lending should remain high by historical standards, but it is tightening terms as investors question the returns from AI infrastructure."
 tag: "ai"
 categories: ["AI", "Technology", "Infrastructure", "Finance"]
 tags: ["data centres", "AI infrastructure", "Societe Generale", "financing"]
-draft: true
 tldr: "Societe Generale expects demand for new data centre financing to moderate and says it is becoming more selective. Its exposure reached €7.2 billion at the end of September, up from €5.2 billion at the end of 2025."
 sources:
   - title: "SocGen prepares for slowdown in AI-driven data centre financing"
     url: "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
     publisher: "Reuters"
 ---
-# Societe Generale expects AI data centre financing to slow as lenders become more selective
-
 The AI data centre boom has created a large financing opportunity for banks. But Societe Generale expects demand for new projects to slow and says it is becoming more selective about the deals it supports.
 
 In a Reuters report published on December 1, executives at the French bank said lending should remain high by historical standards, even if the pace of new financing moderates.

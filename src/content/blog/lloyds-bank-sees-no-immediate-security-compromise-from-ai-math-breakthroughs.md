@@ -1,11 +1,10 @@
 ---
 title: "Lloyds says it sees no immediate banking security compromise from recent AI breakthroughs"
-date: 2026-12-01
+date: 2026-12-03T13:30:00+05:30
 description: "Lloyds CEO Charlie Nunn says the bank has detected no immediate compromise linked to recent AI mathematical research, while urging faster preparation for quantum-safe encryption."
 tag: "ai"
 categories: ["AI", "Cybersecurity", "Banking", "Technology"]
 tags: ["Lloyds", "cryptography", "post-quantum security", "AI safety"]
-draft: true
 tldr: "Lloyds says it has not seen an immediate security compromise from recent AI mathematical advances. Its CEO nevertheless argues that banks should accelerate quantum-safe encryption plans and carefully govern AI agents that can make transactions."
 sources:
   - title: "Lloyds Bank CEO says lender sees no fresh AI security concerns yet from recent breakthroughs"
@@ -15,8 +14,6 @@ sources:
     url: "https://www.lse.co.uk/news/lloyds-bank-ceo-says-lender-sees-no-fresh-ai-security-concerns-yet-from-recent-breakthroughs-zw4sw9t1tqbhm2d.html"
     publisher: "London South East, Reuters"
 ---
-# Lloyds says it sees no immediate banking security compromise from recent AI breakthroughs
-
 Lloyds Banking Group has not detected an immediate security compromise linked to recent advances in artificial intelligence mathematics, according to CEO Charlie Nunn.
 
 Speaking at a banking conference in London on December 1, Nunn said the bank could see no fresh compromise arising from the developments. His comments followed public discussion about Anthropic's research into algorithms relevant to lattice-based and post-quantum cryptography.

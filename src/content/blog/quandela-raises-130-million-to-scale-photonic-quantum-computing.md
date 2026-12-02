@@ -1,11 +1,10 @@
 ---
 title: "Quandela raises €130 million to scale photonic quantum computing"
-date: 2026-12-01
+date: 2026-12-03T12:00:00+05:30
 description: "The French quantum computing company will use the funding to expand semiconductor production, deploy more systems and advance its fault-tolerant computing roadmap."
 tag: "ai"
 categories: ["Technology", "Quantum Computing", "Funding"]
 tags: ["Quandela", "quantum computing", "photonic chips", "semiconductors"]
-draft: true
 tldr: "Quandela has raised €130 million from new and existing investors. The company plans to scale photonic semiconductor production and work towards fault-tolerant quantum computing, with key milestones still several years away."
 sources:
   - title: "Quandela raises €130m to accelerate its roadmap to fault-tolerant quantum computing"
@@ -18,8 +17,6 @@ sources:
     url: "https://presse.bpifrance.fr/quandela-leve-130-millions-deuros-pour-accelerer-sa-feuille-de-route-vers-le-calcul-quantique-tolerant-aux-fautes/?lang=fra"
     publisher: "Bpifrance"
 ---
-# Quandela raises €130 million to scale photonic quantum computing
-
 French quantum computing company Quandela announced a €130 million funding round on December 1. The financing brings in new investors including ALC Capital, Firgun Ventures and Equans, alongside existing backers such as Bpifrance, the European Innovation Council Fund, Crédit Mutuel Innovation and Omnes Capital.
 
 The company plans to use the money to expand semiconductor production, strengthen its industrial capacity and accelerate its roadmap towards fault-tolerant quantum computing.

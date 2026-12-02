@@ -1,13 +1,12 @@
 ---
 title: "GPT-6.2 Astra Cracks the UK's Hardest Simulated Cyber Test. What the Result Really Means"
-date: 2026-12-02T08:15:00+05:30
+date: 2026-12-02T18:00:00+05:30
 description: "The UK AI Security Institute says GPT-6 Astra and GPT-6.2 Astra solved its Zero Energy cyber range. The tests show a major capability jump, but safeguards were disabled and the environment was simulated."
 tag: "AI Cybersecurity"
 tldr: "The UK AI Security Institute reports that GPT-6 Astra and GPT-6.2 Astra autonomously compromised a simulated hardened enterprise network in its Zero Energy evaluation. GPT-6.2 Astra completed all 12 reported attempts, with its fastest run taking about five hours. The models were tested with cyber safeguards disabled, so the results do not describe normal public deployment."
 categories: ["OpenAI", "AI", "Cybersecurity", "AI Safety", "Research"]
 tags: ["GPT-6 Astra", "GPT-6.2 Astra", "AISI", "Cybersecurity", "AI Agents"]
 type: "research"
-draft: true
 sources:
   - title: "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date"
     url: "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"

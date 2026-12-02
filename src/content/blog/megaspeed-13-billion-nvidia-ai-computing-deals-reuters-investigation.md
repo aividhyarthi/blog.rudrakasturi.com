@@ -1,11 +1,10 @@
 ---
 title: "What Reuters' $13.3 billion Megaspeed investigation reveals about the Nvidia AI chip supply chain"
-date: 2026-12-01
+date: 2026-12-02T21:00:00+05:30
 description: "Reuters reviewed 110 records involving Megaspeed, Nvidia hardware and Alibaba's Singapore subsidiary. The figures describe agreements and transactions, not confirmed completed sales."
 tag: "ai"
 categories: ["AI", "Technology", "Chips", "Cybersecurity"]
 tags: ["Nvidia", "Megaspeed", "export controls", "Alibaba", "AI infrastructure"]
-draft: true
 tldr: "Reuters found records covering about $13.3 billion in Megaspeed contracts and related transactions. The documents raise questions about chip distribution and export controls, but do not prove that all deals were completed or that the hardware reached restricted end users."
 sources:
   - title: "Megaspeed's $13 billion in AI computing deals: What internal records reveal"
@@ -18,8 +17,6 @@ sources:
     url: "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
     publisher: "NVIDIA"
 ---
-# What Reuters' $13.3 billion Megaspeed investigation reveals about the Nvidia AI chip supply chain
-
 A Reuters investigation published on December 1 has added detail to concerns about how advanced Nvidia computing hardware moves through international distributors and data-centre operators.
 
 Reuters reviewed 110 internal records covering contracts, transactions and other agreements involving Singapore-based Megaspeed during 2024 and 2025. The combined value was about $13.3 billion.
