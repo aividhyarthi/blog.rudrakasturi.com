@@ -22,84 +22,65 @@ draft: true
 playbook: false
 ---
 
-Google is expanding Search Console's generative AI reporting with four changes that give website owners, brands and creators a more detailed view of how their content appears in AI-powered search experiences. Announced on December 1, 2026, the update adds clicks and click-through rate (CTR), introduces AI query groups and impression share in Search Console Insights, extends reporting to verified social and video accounts, and brings related properties into a combined overview.
+Google is expanding Search Console's generative AI reporting with four changes that give website owners, brands and creators a clearer view of how their content appears in AI-powered search. Announced on December 1, 2026, the update adds clicks and click-through rate (CTR), introduces AI query groups and impression share in Search Console Insights, extends reporting to verified social and video accounts, and brings related properties into a combined overview.
 
-The changes matter because the earlier generative AI reports showed impressions but did not provide the full set of engagement measures now being added. Teams can begin to connect visibility in Google's AI experiences with visits to their websites and platform content. However, not every part of the update is available to every Search Console account yet.
+The earlier generative AI reports focused on impressions. The new measures help teams connect visibility in Google's AI experiences with visits to their websites and platform content. However, some of the new features are still rolling out gradually.
 
-## 1. AI query groups show the topics behind AI visibility
+## AI query groups reveal the topics behind visibility
 
-Google says AI-driven searches are often longer, conversational and unique to each person. Showing every individual query could create privacy concerns, so Google is introducing grouped topics rather than exposing a list of every prompt.
+Google says AI searches are often long, conversational and unique to each person. Because many searches are one of a kind, Google says it cannot expose every individual query while meeting its privacy standards. Instead, it is grouping semantically similar searches into topics.
 
-The Queries leading to your site section in Search Console Insights is being organised into two cards. All search results continues to show query groups across Search, while the new Generative AI features card focuses on searches that led to a property appearing in AI Overviews or AI Mode responses.
+The Queries leading to your site section in Search Console Insights will have two cards: All search results, which covers search query groups generally, and a new Generative AI features card for searches that led to a property appearing in AI Overviews or AI Mode responses.
 
-The new card organises semantically similar searches into three views:
+The new AI card groups topics into three views: top, trending up and trending down. Each group includes:
 
-* **Top query groups:** topics with the strongest visibility.
-* **Trending up:** topics where visibility is increasing.
-* **Trending down:** topics where visibility is declining.
+* **Impressions:** the total number of impressions earned by the property across the queries in that group.
+* **Impression share:** the percentage of generative AI responses for that group that included at least one link to the property, out of all generative AI responses for those queries on Google Search.
 
-Each group includes two measures. Impressions count the appearances earned by the property across the queries in that group. Impression share measures the percentage of generative AI responses for that group that included at least one link to the property, compared with all generative AI responses for those queries on Google Search.
+Impression share is shown as a band, not an exact percentage: 0 to 20 per cent, 20 to 40 per cent, 40 to 60 per cent, 60 to 80 per cent, or 80 to 100 per cent. Google says the measure appears for groups with more than 100 impressions. The query-groups card is being rolled out gradually to an initial global subset of properties.
 
-Impression share is not shown as an exact percentage. Google displays it in five bands: 0 to 20 per cent, 20 to 40 per cent, 40 to 60 per cent, 60 to 80 per cent, and 80 to 100 per cent. The measure is available for query groups with more than 100 impressions. Google is rolling this card out gradually to an initial global subset of properties before expanding it.
+For a retailer, a group might reveal growing AI visibility around choosing running shoes for different surfaces. A travel company might see a topic around family holidays in Kerala. These groups show themes associated with visibility, not the exact wording of every person's prompt.
 
-For a retailer, this could show that its running-shoe content is frequently appearing for a broad topic such as choosing shoes for different surfaces. A travel company might see growing visibility around family holidays in Kerala. The group gives the team a topic to investigate, not a list of exact prompts or proof that every user asked the same question.
+## Clicks and CTR arrive in AI performance reports
 
-## 2. Clicks and CTR are being added to AI performance reports
+Google is adding total clicks and average CTR to its dedicated generative AI performance reports for Search results and Discover. The Search report includes AI Overviews and AI Mode.
 
-Google's dedicated generative AI performance reports initially focused on impressions. The December update adds total clicks and average CTR to both the Search results report and the Discover report.
+As in the main Performance report, users can toggle Total clicks, Total impressions and Average CTR above the chart, then examine generative AI traffic across the dimensions available in the report.
 
-The Search results report includes generative AI features such as AI Overviews and AI Mode. Google says users can toggle Total clicks, Total impressions and Average CTR above the chart, then examine their generative AI traffic across the dimensions available in the report.
+This helps answer a question impressions alone could not: are people visiting the site after seeing its link in an AI experience? A page may earn many impressions but few clicks. Another may appear less often but attract a higher proportion of visitors.
 
-This makes the report more useful for diagnosing the difference between being visible and earning a visit. A page may receive many impressions but relatively few clicks. Another page may appear less often but attract a higher proportion of visitors when it is shown.
+Google has updated its AI optimisation guide with suggestions for using these metrics. Teams can identify pages that remain visible over time, study pages with relatively high CTR, and check impression share for topics important to their business.
 
-Google has also updated its AI optimisation guide with suggestions for using the data. These include identifying pages that remain visible over time, studying pages with relatively high CTR, and checking impression share for topics that matter to a business.
+CTR needs context. A low figure does not automatically mean a page is weak. A user may get enough information from an AI response without opening the source, or a page may appear for a broad set of searches. Compare similar pages and periods before changing content.
 
-CTR needs context. A lower CTR does not automatically mean the content is poor. A user may get enough information from an AI response without opening the source, or the link may appear for a broad range of searches. Teams should compare similar pages, topics and time periods before deciding what to change.
+## AI reporting extends to YouTube and social platforms
 
-## 3. Verified social and video accounts can now get AI reports
+Verified platform properties for YouTube, Instagram, TikTok and X can now access generative AI performance reports. These include clicks, impressions and CTR across eligible Search results and Discover experiences.
 
-The generative AI performance reports are also being extended to verified platform properties. Google specifically names YouTube, Instagram, TikTok and X.
+As the Insights update reaches more accounts, these properties will also be able to see AI query groups and impression share. Google points platform owners to its guide on analysing social and video performance for advice on spotting query trends, comparing formats and reviewing cross-platform data.
 
-Owners of these verified properties can access generative AI performance reports showing clicks, impressions and CTR across eligible Search results and Discover experiences. As the Insights update reaches more accounts, these properties will also be able to see AI query groups and impression share.
+This is reporting on how platform content appears in Google's generative AI features. It is not a measure of every view or interaction that takes place inside Instagram, TikTok, YouTube or X.
 
-This is relevant to brands and creators that publish in several formats. A product demonstration on YouTube, a short video on Instagram or TikTok, and a detailed guide on a website may all contribute to how an audience discovers a brand through Google.
+## Property groups combine related channels
 
-The reporting does not mean Google is measuring every view or interaction that happens inside those social platforms. It is about how that platform content performs when it appears in Google's generative AI features.
+The fourth change is property groups. When a Search Console account contains at least two related verified properties, including at least one platform property, Google may automatically group them under the property selector. The feature is rolling out gradually.
 
-Google points users to its separate guide on analysing social and video platform content in Search Console for advice on spotting query trends, comparing formats and reviewing cross-platform performance.
+Selecting a group opens a unified overview with two sections:
 
-## 4. Property groups bring related channels together
+* **Total performance on Google Search:** combines clicks and impressions across the grouped properties, including Search results, Discover and Google News.
+* **Search generative AI features:** combines clicks and impressions from generative AI features across those properties and shows each property's contribution.
 
-The fourth update is property groups. Search Console accounts that contain verified website and platform properties associated with the same brand or name may see those properties automatically organised into a group at the top of the property selector.
+A brand with a verified website, YouTube channel and Instagram account could use this view to understand how its channels contribute to its Google Search presence. Individual property reports are still needed to investigate a specific page or video.
 
-Selecting a group opens a combined overview with two sections.
+## What website owners should do now
 
-**Total performance on Google Search** combines clicks and impressions across the properties in the group, including Search results, Discover and Google News.
+Start by checking which features are available in your Search Console account. Review AI query groups for topics gaining or losing visibility. Compare clicks, impressions and CTR to identify pages that turn AI exposure into visits. If you manage verified social or video accounts, add those properties and examine their reports. Use property groups for an overall view, then inspect individual properties when a metric changes.
 
-**Search generative AI features** combines clicks and impressions from generative AI features across the group's properties. It also shows how much each individual property contributes to the total.
+The same approach applies across ecommerce, SaaS, travel, financial services, local businesses and media. A retailer can review product guides, a SaaS company can examine integration pages, and a travel business can compare destination articles with video content.
 
-In this initial release, Google says a group is created automatically when an account has at least two related verified properties, including at least one platform property. The feature is rolling out gradually while Google evaluates the quality of the groupings and collects feedback.
+Do not combine impressions, clicks, citations from other AI platforms and business conversions into one score. They measure different things. These reports cover Google's Search and Discover experiences, not all visibility in ChatGPT, Gemini or other standalone AI assistants.
 
-For example, a company with a verified website, YouTube channel and Instagram account could use the overview to understand how those properties contribute to its Google Search presence. It should still inspect the individual property reports when it needs to know which page, video or account is responsible for a change.
-
-## What website owners should do with the new data
-
-The update is useful only if teams turn the reports into decisions. A simple review can start with four questions:
-
-1. **Which topics are gaining visibility?** Review top and trending query groups in the Generative AI features card. Check whether the topics match the questions customers actually ask.
-2. **Which pages turn visibility into visits?** Compare impressions, clicks and CTR. Study pages that earn clicks consistently and investigate pages with high impressions but low CTR.
-3. **Which formats are being discovered?** If your brand has verified social or video properties, compare their generative AI performance with your website's performance.
-4. **Where is the combined presence coming from?** Use property groups for the overall view, then open individual properties to understand their contribution.
-
-An ecommerce team could review product guides and category pages. A SaaS company could examine feature and integration pages. A travel business could compare destination guides with its video content. A financial services firm could study educational explainers and platform videos. A media organisation could review articles alongside its YouTube presence.
-
-Do not combine impressions, clicks, citations from other AI platforms and business conversions into one number. They measure different things. Search Console reports Google's own Search and Discover experiences; they are not a complete measure of visibility in ChatGPT, Gemini or other standalone AI assistants.
-
-## The important distinction
-
-Google has expanded measurement, not announced a new ranking system. The four changes help website owners understand the topics associated with AI visibility, see the clicks generated by Google's generative AI features, measure verified social and video properties, and review related channels together.
-
-The query-group and property-group features are still rolling out gradually. If they are not visible in an account yet, that does not by itself indicate a tracking problem. The immediate task is to understand the new metrics and build a reporting routine that separates visibility from visits and business outcomes.
+Google has expanded measurement, not announced a new ranking system. The practical value is a better view of the topics connected to AI visibility, the visits those features generate, and the contribution of related web and platform properties. The next step is to build a reporting routine that separates visibility from visits and business outcomes.
 
 ## Sources
 
