@@ -22,8 +22,6 @@ draft: true
 playbook: false
 ---
 
-# OpenAI, Anthropic, Google and Microsoft Back Faster Move to Post-Quantum Encryption
-
 ## What the technology companies said
 
 A group of major technology companies has backed a faster transition to post-quantum cryptography. In a joint statement published on December 2, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle supported US government guidance urging organisations to move to algorithms in the National Institute of Standards and Technology (NIST) post-quantum cryptography standards.
