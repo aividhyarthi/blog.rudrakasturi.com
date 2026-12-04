@@ -4,7 +4,7 @@ date: 2026-12-02
 description: "Google has redirected its standalone AI features documentation to its AI optimization guide, adding updated guidance on generative AI controls, attribution and traffic measurement."
 categories: ["Google", "SEO", "AEO"]
 tags: ["Google Search Central", "AI optimization guide", "AI Overviews", "AI Mode", "Search documentation"]
-tldr: "Google removed its standalone AI features and your website page on December 2 and redirected it to the AI optimization guide. The guide now brings together information on generative AI content controls, attribution, factuality and identifying Search traffic in web analytics. This is a documentation change, not a ranking update."
+tldr: "Google removed its standalone “AI features and your website” page on December 2 and redirected it to the AI optimization guide. The guide now brings together information on generative AI content controls, attribution, factuality and identifying Search traffic in web analytics. This is a documentation change, not a ranking update."
 sources:
   - title: "Latest Google Search documentation updates"
     url: "https://developers.google.com/search/updates"
