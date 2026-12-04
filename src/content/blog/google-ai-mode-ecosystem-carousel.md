@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# Google Brings the Ecosystem Carousel to AI Mode. A New Discovery Surface for Websites
-
 ## What changed
 
 Google updated its Search documentation on December 3, 2026, to confirm that the ecosystem carousel is now available in AI Mode.
