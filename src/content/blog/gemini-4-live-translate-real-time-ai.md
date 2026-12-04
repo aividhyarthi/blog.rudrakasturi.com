@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# Google Introduces Gemini 4 Live and Live Translate With Support for More Than 70 Languages
-
 ## What Google announced
 
 Google introduced Gemini 4 Live and Gemini 4 Live Translate on December 2, 2026. The company says the new models are designed to make real-time audio conversations and speech translation faster and more natural.
