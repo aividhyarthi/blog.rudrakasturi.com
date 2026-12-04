@@ -42,6 +42,16 @@ Businesses adopting frontier models should also pay attention to access controls
 
 **Date qualification:** This report was published on November 30, 2026, so it falls outside the strict 48-hour news window ending December 4. It is included as adjacent context because it is relevant to the current AI safety debate.
 
+## What this means for AI buyers
+
+The report is relevant to organisations choosing frontier models for software development, research or sensitive business work. Model capability is only one part of the decision. Buyers should also ask how a provider protects model weights, controls employee access, tests for misuse and responds when a system behaves unexpectedly.
+
+A waiting period is one governance measure. It can create time for security review before a new model is used in the development of later systems. It is not a substitute for access controls, independent evaluation or incident response.
+
+For Indian enterprises adopting AI, the practical lesson is to include security questions in procurement. Ask who can access model development systems, how credentials are protected and whether high-risk capabilities are subject to additional checks.
+
+This report is dated November 30, so it is adjacent context rather than a story from the December 2 to 4 news window.
+
 ## Sources
 
 - [Anthropic adopts waiting period before using frontier AI to improve future models](https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/) — Reuters
