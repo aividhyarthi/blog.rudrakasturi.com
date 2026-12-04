@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# Google's December Android Drop Adds Gemini Features to Android Auto and a New Ask Family Link Assistant
-
 ## What is new in the December Android Drop
 
 Google announced its December Android Feature Drop on December 1, 2026, with seven updates spanning sharing, family tools, accessibility and AI-assisted tasks.
