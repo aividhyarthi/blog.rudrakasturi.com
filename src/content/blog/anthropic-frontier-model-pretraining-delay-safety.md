@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# Anthropic Reportedly Delays Its Next Frontier Model to Strengthen Security Safeguards
-
 ## What Reuters reported
 
 Anthropic is taking additional precautions around the development and deployment of its next frontier AI model, according to a Reuters report published on November 30, 2026.
