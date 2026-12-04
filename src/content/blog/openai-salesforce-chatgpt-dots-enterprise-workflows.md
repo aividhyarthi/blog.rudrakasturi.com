@@ -46,6 +46,16 @@ Before adopting connected AI workflows, businesses should understand which Sales
 
 The larger trend is clear: enterprise AI is moving closer to the systems where work already happens. The competitive question is becoming less about who has the most impressive chat interface and more about who can connect AI to real business processes safely.
 
+## How to measure whether the integration is useful
+
+A sales team could compare the time needed to prepare for a customer meeting before and after using the integration. A marketing team could measure how long it takes to assemble campaign context and prepare a follow-up. A revenue operations team could track the time required to produce a recurring pipeline report.
+
+The measurement should include quality. If a system prepares a report faster but introduces incorrect account details, the time saving may not be worth the risk. Useful indicators include minutes saved per task, correction rate, completion rate, user adoption and the number of actions requiring human approval.
+
+For Indian companies considering similar integrations, the same questions apply even if they use a different CRM. Confirm which records the assistant can read, whether it can change data, how access follows existing employee permissions and how administrators can review activity.
+
+The beta label is important. Organisations should test the workflow with a limited group before making it part of a critical business process.
+
 ## Sources
 
 - [OpenAI and Salesforce expand partnership](https://openai.com/index/expanding-our-salesforce-partnership/) — OpenAI
