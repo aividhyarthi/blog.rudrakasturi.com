@@ -42,6 +42,16 @@ The competition between AI platforms is expanding beyond text generation. Compan
 
 The next test is not simply whether an AI assistant can translate a sentence. It is whether it can help two people communicate naturally, accurately and safely in a real conversation.
 
+## Where the technology could be useful
+
+A regional hospital could use live translation to help staff and visitors understand routine directions, provided the system is not treated as a replacement for qualified interpreters in clinical discussions. A hotel could support basic conversations with international guests. A training provider could make spoken lessons easier to follow for learners who are more comfortable in another language.
+
+These examples depend on accuracy, not just speed. A mistranslated medicine instruction, legal term or financial detail can cause real harm. Organisations should define which conversations are suitable for automated translation and when a human interpreter is necessary.
+
+A useful evaluation should test the languages and accents that real users speak, background noise, interruptions and specialist vocabulary. Teams should also explain when audio is processed, whether it is stored and how users can give or withdraw consent.
+
+Google's speed and language figures are company-reported claims. Independent performance in local conditions will matter more than a benchmark headline.
+
 ## Sources
 
 - [Introducing Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) — Google
