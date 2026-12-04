@@ -1,10 +1,10 @@
 ---
-title: "Google Consolidates Its AI Search Documentation Into One Optimization Guide"
+title: "Google Retires Its Separate AI Features Page and Consolidates Guidance Into One Guide"
 date: 2026-12-02
-description: "Google has redirected its older AI features documentation to its AI optimization guide, bringing key guidance on generative AI Search, attribution and analytics into one place."
+description: "Google has redirected its standalone AI features documentation to its AI optimization guide, adding updated guidance on generative AI controls, attribution and traffic measurement."
 categories: ["Google", "SEO", "AEO"]
-tags: ["Google Search Central", "AI optimization guide", "AI Overviews", "AI Mode"]
-tldr: "Google removed its separate AI features and your website page on December 2 and redirected it to the AI optimization guide. Google says the older page was mostly outdated and duplicated the newer guide. The guide now links to advice on content controls, attribution, factuality and analytics."
+tags: ["Google Search Central", "AI optimization guide", "AI Overviews", "AI Mode", "Search documentation"]
+tldr: "Google removed its standalone AI features and your website page on December 2 and redirected it to the AI optimization guide. The guide now brings together information on generative AI content controls, attribution, factuality and identifying Search traffic in web analytics. This is a documentation change, not a ranking update."
 sources:
   - title: "Latest Google Search documentation updates"
     url: "https://developers.google.com/search/updates"
@@ -18,37 +18,33 @@ draft: true
 playbook: false
 ---
 
-# Google Consolidates Its AI Search Documentation Into One Optimization Guide
+Google has removed its standalone "AI features and your website" documentation page and redirected it to the AI optimization guide. The change was recorded in Google Search Central's documentation updates on December 2, 2026.
 
-## What Google changed
+Google says the older page was mostly outdated and duplicated information already covered in the AI optimization guide. Along with the redirect, Google updated the guide with a section on controlling how content appears in generative AI features, links to its guidance on attribution and factuality, and information about identifying Search traffic in website analytics.
 
-Google Search Central updated its documentation on December 2, 2026. The separate page titled "AI features and your website" was removed and now redirects readers to Google's AI optimization guide.
+This is a documentation consolidation. Google has not announced a new ranking system or a change to the eligibility rules as part of this update.
 
-Google explained that the older page was mostly outdated and duplicated the information already available in the guide. The updated guide brings together information about controlling how content appears in generative AI features, attribution and factuality in AI Search, and identifying Search traffic in website analytics.
+## What has moved into the guide
 
-This is a documentation consolidation. It is not a new ranking update.
+The updated guide is now the central reference for website owners looking for Google's advice on appearing in AI Overviews and AI Mode.
 
-## Why the change matters
+It covers how existing SEO practices apply to generative AI Search, including crawlability, indexing, content quality and technical eligibility. Google also explains concepts such as retrieval augmented generation and query fan-out, which describe how its systems retrieve relevant pages and explore related searches when preparing AI responses.
 
-Google's AI Search documentation has evolved quickly as AI Overviews and AI Mode have become part of the Search experience. Maintaining overlapping pages can leave site owners unsure which guidance is current.
+The December 2 update also points readers towards guidance on content controls, attribution and factuality. These are important areas for website owners because visibility is only one part of the issue. Site owners also need to understand how their information may be used and how links to sources are presented.
 
-A single reference point makes it easier for publishers and SEO teams to check Google's current recommendations. It also gives new practitioners a clearer starting point than a collection of older pages written at different stages of the product rollout.
+## Why website owners should take note
 
-## The bigger message for SEO
+For businesses, ecommerce websites, SaaS companies, travel platforms and publishers, the practical benefit is having fewer overlapping Google references to maintain.
 
-The AI optimization guide continues to emphasise that established SEO practices remain relevant to generative AI Search. Pages still need to be discoverable, useful, accurate and eligible to appear in Search.
+Teams that copied recommendations from the retired page into internal SEO documents should check those documents against the current guide. Old presentations and checklists can continue circulating long after the original documentation has changed.
 
-The guide also discusses how Google's generative experiences use its Search index and related systems to retrieve information. It describes query fan-out as a way of exploring related searches to build a broader response.
+The update is also a reminder to separate Google's confirmed guidance from third-party AEO advice. The current guide says established SEO fundamentals remain relevant to generative AI Search. It does not promise that adding a special AI file, using a particular content format or creating pages for every possible query will secure visibility.
 
-This should not be interpreted as a reason to create dozens of near-duplicate pages for every possible follow-up query. Google's guidance continues to favour useful, distinctive content created for people.
+## What to do now
 
-## What website owners should do
+Website owners should replace internal links to the retired page with the current AI optimization guide. Review the sections on technical eligibility, content quality, controls, attribution and measurement. If your analytics team is tracking AI Search visits, check Google's current guidance on identifying Search traffic rather than relying on assumptions from older reports.
 
-Review the current AI optimization guide rather than relying on old screenshots or copied summaries of Google's previous documentation. Check the sections covering technical eligibility, content quality, controls, attribution and measurement.
-
-If an internal SEO playbook links to the retired page, update that reference. More importantly, make sure recommendations in the playbook reflect the current guide and not outdated assumptions about special AI markup or guaranteed inclusion.
-
-The consolidation is a small documentation change with a useful message: Google's AI Search guidance is becoming part of its broader Search optimization framework.
+The key point is simple: Google's AI Search guidance is being maintained within its broader Search documentation. There is no need to treat this redirect as an algorithm update or rush into technical changes.
 
 ## Sources
 
