@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# OpenAI and Salesforce Expand Partnership to Bring Business Workflows Into ChatGPT and Dots
-
 ## What the companies announced
 
 OpenAI and Salesforce announced an expanded partnership on December 2, 2026, focused on bringing more sales, marketing and revenue operations workflows into ChatGPT.
