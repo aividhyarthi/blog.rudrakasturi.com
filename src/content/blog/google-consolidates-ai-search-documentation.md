@@ -46,6 +46,14 @@ Website owners should replace internal links to the retired page with the curren
 
 The key point is simple: Google's AI Search guidance is being maintained within its broader Search documentation. There is no need to treat this redirect as an algorithm update or rush into technical changes.
 
+## A simple checklist for SEO teams
+
+First, update internal documentation and training material that links to the retired page. Second, ask the team to review the current guide rather than rely on screenshots or copied advice from older presentations. Third, separate confirmed Google guidance from external recommendations that may be useful but are not official requirements.
+
+This distinction matters for agencies and businesses managing many websites. A technical change made to satisfy an unsupported claim can consume engineering time without improving visibility. For example, a retailer should prioritise product data accuracy, crawl access and useful category information before adopting a new file format solely because a consultant says AI systems require it.
+
+The current guide should be treated as the reference point for Google's stated position. It does not remove the need to test changes against real search performance.
+
 ## Sources
 
 - [Latest Google Search documentation updates](https://developers.google.com/search/updates) — Google Search Central
