@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# OpenAI Explains How It Measures AI Alignment. Why Model Performance Is Not the Same as Trust
-
 ## The problem with measuring AI safety
 
 AI models are commonly compared through benchmarks for reasoning, coding, mathematics and task completion. Those tests tell us something about capability. They do not, by themselves, establish whether a system will behave as intended across unfamiliar situations.
