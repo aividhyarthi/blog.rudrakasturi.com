@@ -48,6 +48,16 @@ There is no single test that can prove an AI system is aligned in every possible
 
 For companies adopting AI, this is a useful reminder: capability tells us what a model may be able to do. Evaluation, monitoring and controls help determine whether it should be trusted to do it in a particular workflow.
 
+## A practical evaluation plan for organisations
+
+A company introducing an AI assistant for customer support can apply the same three layers. Before launch, test a set of known difficult questions and check whether the system follows company policy. After launch, review a sample of real conversations for inaccurate or inappropriate responses. Then ask a separate testing team, or an authorised AI agent, to try to expose weaknesses that normal users may not discover.
+
+The team should measure more than a pass rate. Track the severity of failures, how often a human has to intervene, the time taken to detect a problem and whether a fix prevents the same issue from returning.
+
+The same method applies to internal knowledge assistants, coding tools and workflow agents. The evaluation should reflect the real task and the consequences of a mistake.
+
+No evaluation can prove that a model will behave correctly in every future situation. It can, however, provide evidence that a system is suitable for a defined use and that risks are being monitored.
+
 ## Sources
 
 - [How we measure alignment](https://openai.com/index/how-we-measure-alignment/) — OpenAI
