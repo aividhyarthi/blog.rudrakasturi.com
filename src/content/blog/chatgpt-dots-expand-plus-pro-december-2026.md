@@ -18,8 +18,6 @@ draft: true
 playbook: false
 ---
 
-# ChatGPT Dots Expand to Plus Users. OpenAI Pushes AI Assistants Beyond the Chat Window
-
 ## What OpenAI announced
 
 OpenAI expanded Dots to ChatGPT Plus users aged 18 and older in supported regions on December 2, 2026. ChatGPT Pro users aged 18 and older in the European Economic Area, the United Kingdom and Switzerland also gained access.
