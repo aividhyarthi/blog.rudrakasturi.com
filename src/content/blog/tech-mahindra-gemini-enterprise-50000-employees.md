@@ -14,8 +14,6 @@ draft: true
 playbook: false
 ---
 
-# Tech Mahindra to Deploy Gemini Enterprise Across 50,000 Employees in Expanded Google Cloud Partnership
-
 ## What the companies announced
 
 Tech Mahindra and Google Cloud announced an expanded strategic partnership on December 3, 2026, to accelerate enterprise adoption of Gemini and agentic AI.
