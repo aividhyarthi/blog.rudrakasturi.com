@@ -46,6 +46,16 @@ Companies need to identify high-value workflows, prepare their data, train emplo
 
 The next stage of enterprise AI adoption will be judged by measurable changes in how work gets done. Tech Mahindra's planned deployment offers a large-scale example to watch as the programme progresses.
 
+## The metrics that will show whether the rollout works
+
+A deployment at this scale needs a measurement plan that separates access from actual business value. The number of employees with a licence is only an availability measure. It does not show whether people use the tool or whether their work improves.
+
+Tech Mahindra and other large employers can track weekly active users by function, the share of eligible workflows using AI, time saved per task, the rate of outputs needing correction and the number of tasks completed without escalation. They should also monitor data access violations and incidents involving unauthorised actions.
+
+For example, an engineering team may use AI to explain code or prepare test cases. A finance team may use it to summarise internal reports. The value and risk are different, so each workflow needs its own baseline and review process.
+
+A Client Zero approach is useful when internal lessons are documented and measured before they are offered to customers. The important result will be repeatable improvement, not a headline employee count.
+
 ## Sources
 
 - [Tech Mahindra and Google Cloud expand strategic partnership](https://www.googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises) — Google Cloud Press Corner
