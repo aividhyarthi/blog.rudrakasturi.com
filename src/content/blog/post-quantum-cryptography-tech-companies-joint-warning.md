@@ -52,6 +52,16 @@ Start by building an inventory of cryptographic systems and vendors. Identify se
 
 The joint statement is a reminder that cybersecurity planning needs to account for the lifetime of data, not only the capabilities of computers available today. The move to post-quantum cryptography is a long infrastructure programme, not a one-click software update.
 
+## What the transition looks like in practice
+
+A bank may need to review encryption used by mobile applications, payment systems, customer identity checks and long term records. A hospital may need to examine medical devices and archived patient information. A software company may depend on third party libraries or cloud services whose cryptographic plans are not immediately visible.
+
+The first step is an inventory. Organisations need to know where public key cryptography is used, which systems protect information that must remain confidential for many years and which suppliers control critical components. They can then ask vendors for migration timelines and test updated systems before deployment.
+
+This work is not limited to large technology companies. Smaller businesses often rely on payment gateways, hosting providers and SaaS tools. They should ask those providers how post quantum migration will be handled and whether customers need to make changes.
+
+The December statement is a signal to start planning, not a warning that everyday encryption has already failed.
+
 ## Sources
 
 - [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/) — OpenAI
