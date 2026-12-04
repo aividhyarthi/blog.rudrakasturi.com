@@ -48,6 +48,16 @@ For businesses, the opportunity is to identify repetitive work that is safe to d
 
 The agent era will not be measured only by how naturally AI can talk. It will be measured by whether it can complete useful work reliably, transparently and within the authority a user has granted.
 
+## A sensible way to start using a proactive assistant
+
+A business should not begin by handing an agent unrestricted responsibility. Start with a task where the information is low risk and the result can be checked quickly. For example, a Dot might prepare a weekly summary of sales pipeline changes or flag a meeting conflict. A person can review the summary before it is shared or acted upon.
+
+Measure the workflow before and after adoption. Useful indicators include time spent on the task, the number of missed changes, the percentage of summaries that need correction and the number of actions that require human intervention.
+
+The Activity view may make background work easier to inspect, but visibility alone does not guarantee accuracy. Users still need to check what sources were accessed and whether the assistant understood the instruction.
+
+Availability, supported connections and permissions should be checked in the product before a team designs a process around Dots.
+
 ## Sources
 
 - [ChatGPT release notes — December 2, 2026](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI
