@@ -40,6 +40,16 @@ For sites operating in supplier, marketplace or publisher ecosystems, watch for 
 
 Google is steadily adding more ways for users to discover sources inside AI Search. For SEO professionals, the practical task is to understand where visibility happens and whether that visibility produces meaningful visits.
 
+## How businesses should assess the change
+
+A retailer should check whether its products and supporting buying guides are clear, accurate and easy for search systems to understand. A travel company should keep destination details, availability information and service descriptions current. A software provider should make its product capabilities, integrations and pricing information easy to verify.
+
+These are sound content practices, not special requirements for carousel placement. The documentation update does not identify a guaranteed optimisation method or promise that a particular type of website will appear.
+
+Teams can create a simple observation log. Record when a carousel appears, the query or topic, which sources are shown and whether Search Console impressions or referral visits change afterwards. Compare several weeks of data and account for other Search changes before attributing an outcome to this feature.
+
+The point is to measure actual discovery rather than assume that a new surface automatically creates traffic.
+
 ## Sources
 
 - [Latest Google Search documentation updates](https://developers.google.com/search/updates) — Google Search Central
