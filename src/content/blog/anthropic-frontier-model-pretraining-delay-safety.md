@@ -1,6 +1,6 @@
 ---
 title: "Anthropic Reportedly Delays Its Next Frontier Model to Strengthen Security Safeguards"
-date: 2026-11-30
+date: 2026-12-04T10:00:00+05:30
 description: "Reuters reports that Anthropic postponed pre-training its next model from November until at least January while strengthening security safeguards and introducing a waiting period for recursive AI development."
 categories: ["AI", "LLMs", "Anthropic"]
 tags: ["Anthropic", "AI safety", "frontier models", "model security", "recursive self-improvement"]
@@ -10,7 +10,7 @@ sources:
     url: "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
     publisher: "Reuters"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

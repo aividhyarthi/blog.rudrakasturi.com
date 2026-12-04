@@ -1,6 +1,6 @@
 ---
 title: "Tech Mahindra to Deploy Gemini Enterprise Across 50,000 Employees in Expanded Google Cloud Partnership"
-date: 2026-12-03
+date: 2026-12-04T17:00:00+05:30
 description: "Tech Mahindra and Google Cloud have expanded their partnership, with Tech Mahindra planning to deploy Gemini Enterprise to 50,000 employees as part of a wider agentic AI programme."
 categories: ["AI", "India", "Technology"]
 tags: ["Tech Mahindra", "Google Cloud", "Gemini Enterprise", "agentic AI", "enterprise AI"]
@@ -10,7 +10,7 @@ sources:
     url: "https://www.googlecloudpresscorner.com/2026-12-03-Tech-Mahindra-and-Google-Cloud-Expand-Strategic-Partnership-to-Scale-Agentic-AI-Across-Global-Enterprises"
     publisher: "Google Cloud Press Corner"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

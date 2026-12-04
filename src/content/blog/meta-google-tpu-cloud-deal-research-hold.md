@@ -1,6 +1,6 @@
 ---
 title: "Meta Reportedly Nears Major Google TPU Deals as AI Compute Demand Grows"
-date: 2026-12-03
+date: 2026-12-04T14:00:00+05:30
 description: "Reports say Meta is negotiating access to Google's TPUs through a Google and Blackstone-backed venture and a separate Google Cloud arrangement. No final agreement has been announced."
 categories: ["AI", "Technology", "Infrastructure"]
 tags: ["Meta", "Google TPU", "AI chips", "Crux AI", "data centres", "cloud computing"]
@@ -14,7 +14,7 @@ sources:
     url: "https://www.moneycontrol.com/news/business/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture-14094459.html"
     publisher: "Moneycontrol, citing Bloomberg"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

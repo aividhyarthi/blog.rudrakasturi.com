@@ -1,6 +1,6 @@
 ---
 title: "Google Adds AI Search Clicks, Query Groups and Cross-Platform Reporting to Search Console"
-date: 2026-12-01
+date: 2026-12-04T13:30:00+05:30
 description: "Google is expanding Search Console's generative AI reports with clicks and CTR, topic-based query groups, impression share, verified social and video reporting, and combined property views."
 categories: ["Google", "SEO", "AEO"]
 tags: ["Google Search Console", "AI Overviews", "AI Mode", "AI search reporting", "Search analytics"]
@@ -18,7 +18,8 @@ sources:
     url: "https://support.google.com/webmasters/answer/16984139"
     publisher: "Google Search Console Help"
     reviewed: "2026-12-04"
-draft: true
+image: "/images/google-search-console-adds-ai-clicks-ctr-query-groups/featured.png"
+draft: false
 playbook: false
 ---
 
@@ -40,6 +41,8 @@ The new AI card groups topics into three views: top, trending up and trending do
 Impression share is shown as a band, not an exact percentage: 0 to 20 per cent, 20 to 40 per cent, 40 to 60 per cent, 60 to 80 per cent, or 80 to 100 per cent. Google says the measure appears for groups with more than 100 impressions. The query-groups card is being rolled out gradually to an initial global subset of properties.
 
 For a retailer, a group might reveal growing AI visibility around choosing running shoes for different surfaces. A travel company might see a topic around family holidays in Kerala. These groups show themes associated with visibility, not the exact wording of every person's prompt.
+
+![Query groups card in Search Console Insights showing generative AI search queries leading to a site](/images/google-search-console-adds-ai-clicks-ctr-query-groups/query-groups.png)
 
 ## Clicks and CTR arrive in AI performance reports
 

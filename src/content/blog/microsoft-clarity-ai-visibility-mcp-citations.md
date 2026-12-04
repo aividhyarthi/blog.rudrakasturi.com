@@ -1,6 +1,6 @@
 ---
 title: "Microsoft Clarity Adds AI Visibility to MCP. What SEO Teams Can Actually Measure"
-date: 2026-12-02
+date: 2026-12-04T14:30:00+05:30
 description: "Microsoft Clarity now lets AI assistants query citation, crawler and topic insight data. Here is what each metric means, what it cannot prove, and how SEO teams can use it."
 categories: ["AEO", "SEO", "AI"]
 tags: ["Microsoft Clarity", "MCP", "AI citations", "AI crawlers", "AEO measurement"]
@@ -18,7 +18,8 @@ sources:
     url: "https://github.com/microsoft/clarity-mcp-server"
     publisher: "Microsoft"
     reviewed: "2026-12-04"
-draft: true
+image: "/images/microsoft-clarity-ai-visibility-mcp-citations/featured.png"
+draft: false
 playbook: false
 ---
 

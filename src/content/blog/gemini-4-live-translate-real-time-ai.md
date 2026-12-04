@@ -1,6 +1,6 @@
 ---
 title: "Google Introduces Gemini 4 Live and Live Translate With Support for More Than 70 Languages"
-date: 2026-12-02
+date: 2026-12-04T12:00:00+05:30
 description: "Google says Gemini 4 Live improves real-time audio responsiveness and Gemini 4 Live Translate brings live translation across more than 70 languages."
 categories: ["Google", "AI", "LLMs"]
 tags: ["Google Gemini", "Gemini Live", "Live Translate", "voice AI", "multilingual AI"]
@@ -10,7 +10,8 @@ sources:
     url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     publisher: "Google"
     reviewed: "2026-12-04"
-draft: true
+image: "/images/gemini-4-live-translate-real-time-ai/featured.png"
+draft: false
 playbook: false
 ---
 

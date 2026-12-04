@@ -1,6 +1,6 @@
 ---
 title: "Google Retires Its Separate AI Features Page and Consolidates Guidance Into One Guide"
-date: 2026-12-02
+date: 2026-12-04T13:00:00+05:30
 description: "Google has redirected its standalone AI features documentation to its AI optimization guide, adding updated guidance on generative AI controls, attribution and traffic measurement."
 categories: ["Google", "SEO", "AEO"]
 tags: ["Google Search Central", "AI optimization guide", "AI Overviews", "AI Mode", "Search documentation"]
@@ -14,7 +14,7 @@ sources:
     url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
     publisher: "Google Search Central"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

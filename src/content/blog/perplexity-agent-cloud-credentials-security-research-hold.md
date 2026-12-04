@@ -1,6 +1,6 @@
 ---
 title: "Perplexity Says It Blocked an Autonomous AI Agent Attack on Its Cloud Infrastructure"
-date: 2026-12-02
+date: 2026-12-04T16:00:00+05:30
 description: "Perplexity says an autonomous AI-driven campaign probed its systems for cloud credentials but was blocked. Its investigation also uncovered evidence of intrusions targeting two other companies."
 categories: ["AI", "Cybersecurity", "LLMs"]
 tags: ["Perplexity", "AI agents", "cloud security", "credentials", "cybersecurity"]
@@ -14,7 +14,7 @@ sources:
     url: "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
     publisher: "BleepingComputer"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

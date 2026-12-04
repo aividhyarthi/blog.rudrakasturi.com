@@ -1,6 +1,6 @@
 ---
 title: "OpenAI Explains How It Measures AI Alignment. Why Model Performance Is Not the Same as Trust"
-date: 2026-12-03
+date: 2026-12-04T15:00:00+05:30
 description: "OpenAI's new alignment research outlines static evaluations, production observations and adversarial testing as complementary ways to assess whether models behave as intended."
 categories: ["AI", "LLMs", "OpenAI"]
 tags: ["OpenAI", "AI alignment", "AI safety", "model evaluation"]
@@ -10,7 +10,7 @@ sources:
     url: "https://openai.com/index/how-we-measure-alignment/"
     publisher: "OpenAI"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

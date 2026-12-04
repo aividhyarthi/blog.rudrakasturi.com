@@ -1,6 +1,6 @@
 ---
 title: "Google's December Android Drop Adds Gemini Features to Android Auto and a New Ask Family Link Assistant"
-date: 2026-12-01
+date: 2026-12-04T09:30:00+05:30
 description: "Google's December Android Feature Drop brings voice-based email actions to Gemini in Android Auto, Ask Family Link, Tap to Share and new Google Photos and Gboard features."
 categories: ["Technology", "Google", "AI"]
 tags: ["Android", "Android Feature Drop", "Gemini", "Android Auto", "Family Link"]
@@ -10,7 +10,8 @@ sources:
     url: "https://blog.google/products-and-platforms/platforms/android/Android-Drop-December-2026/"
     publisher: "Google"
     reviewed: "2026-12-04"
-draft: true
+image: "/images/android-december-2026-feature-drop-gemini-family-link/featured.png"
+draft: false
 playbook: false
 ---
 

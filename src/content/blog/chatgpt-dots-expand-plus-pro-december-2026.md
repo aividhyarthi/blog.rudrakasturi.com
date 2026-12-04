@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Dots Expand to Plus Users. OpenAI Pushes AI Assistants Beyond the Chat Window"
-date: 2026-12-02
+date: 2026-12-04T11:00:00+05:30
 description: "OpenAI has expanded Dots to ChatGPT Plus users in supported regions and added an Activity view to show what its proactive assistants are doing in the background."
 categories: ["AI", "LLMs", "OpenAI"]
 tags: ["ChatGPT", "OpenAI Dots", "AI agents", "agentic AI"]
@@ -14,7 +14,7 @@ sources:
     url: "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus"
     publisher: "OpenAI"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

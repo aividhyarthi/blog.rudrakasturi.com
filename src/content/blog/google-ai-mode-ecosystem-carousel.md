@@ -1,6 +1,6 @@
 ---
 title: "Google Brings the Ecosystem Carousel to AI Mode. A New Discovery Surface for Websites"
-date: 2026-12-03
+date: 2026-12-04T12:30:00+05:30
 description: "Google's Search documentation now confirms that the ecosystem carousel can also appear in AI Mode, extending a discovery feature into conversational search."
 categories: ["Google", "SEO", "AEO"]
 tags: ["Google AI Mode", "ecosystem carousel", "Google Search", "website discovery"]
@@ -10,7 +10,8 @@ sources:
     url: "https://developers.google.com/search/updates"
     publisher: "Google Search Central"
     reviewed: "2026-12-04"
-draft: true
+image: "/images/google-ai-mode-ecosystem-carousel/featured.png"
+draft: false
 playbook: false
 ---
 

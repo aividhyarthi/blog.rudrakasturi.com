@@ -1,6 +1,6 @@
 ---
 title: "DeepSeek Sets Conditions for Releasing Its Most Advanced Open-Weight AI Models"
-date: 2026-12-03
+date: 2026-12-04T11:30:00+05:30
 description: "DeepSeek has published a risk framework explaining when it may limit public access to advanced model weights while continuing to support open-weight releases."
 categories: ["AI", "LLMs", "AI Safety"]
 tags: ["DeepSeek", "open-weight AI", "AI safety", "model release", "AI governance"]
@@ -14,7 +14,7 @@ sources:
     url: "https://www.investing.com/news/economy-news/chinas-deepseek-sets-limits-on-opensource-models-as-global-ai-safety-fears-mount-5064966"
     publisher: "Reuters"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

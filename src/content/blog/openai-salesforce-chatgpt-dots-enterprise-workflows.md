@@ -1,6 +1,6 @@
 ---
 title: "OpenAI and Salesforce Expand Partnership to Bring Business Workflows Into ChatGPT and Dots"
-date: 2026-12-02
+date: 2026-12-04T15:30:00+05:30
 description: "The expanded OpenAI and Salesforce partnership brings sales, marketing and revenue operations workflows into ChatGPT while Salesforce expands its use of OpenAI models."
 categories: ["AI", "OpenAI", "Technology"]
 tags: ["OpenAI", "Salesforce", "ChatGPT Enterprise", "Codex", "enterprise AI"]
@@ -10,7 +10,7 @@ sources:
     url: "https://openai.com/index/expanding-our-salesforce-partnership/"
     publisher: "OpenAI"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 

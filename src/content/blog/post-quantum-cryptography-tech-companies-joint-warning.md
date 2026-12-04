@@ -1,6 +1,6 @@
 ---
 title: "OpenAI, Anthropic, Google and Microsoft Back Faster Move to Post-Quantum Encryption"
-date: 2026-12-02
+date: 2026-12-04T16:30:00+05:30
 description: "Eight major technology companies have backed US government guidance urging organisations to accelerate migration to NIST post-quantum cryptography standards."
 categories: ["AI", "Technology", "Cybersecurity"]
 tags: ["OpenAI", "Anthropic", "Google", "Microsoft", "post-quantum cryptography", "cybersecurity"]
@@ -18,7 +18,8 @@ sources:
     url: "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
     publisher: "Reuters"
     reviewed: "2026-12-04"
-draft: true
+image: "/images/post-quantum-cryptography-tech-companies-joint-warning/featured.jpg"
+draft: false
 playbook: false
 ---
 

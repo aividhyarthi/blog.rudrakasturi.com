@@ -1,6 +1,6 @@
 ---
 title: "Anthropic Plans Applied Frontier AI Lab in India for Early 2027"
-date: 2026-12-03
+date: 2026-12-04T10:30:00+05:30
 description: "Anthropic says a small India-based engineering team will work with government agencies, research institutions and non-profits on practical applications of its existing AI models."
 categories: ["AI", "LLMs", "India"]
 tags: ["Anthropic", "India AI", "frontier AI", "AI research", "public services"]
@@ -14,7 +14,7 @@ sources:
     url: "https://www.theweek.in/wire-updates/business/2026/12/03/anthropic-plans-setting-up-an-applied-frontier-ai-lab-in-india-by-early-2027.amp.html"
     publisher: "PTI"
     reviewed: "2026-12-04"
-draft: true
+draft: false
 playbook: false
 ---
 
