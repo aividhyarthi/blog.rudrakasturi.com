@@ -70,15 +70,7 @@ Microsoft explicitly says Topic Insights uses simulations to provide directional
 
 ## How an Indian publisher could use the data
 
-Consider a business news publisher with explainers on electric vehicles, personal finance and startups. It wants to understand whether its editorial work is visible in AI search.
-
-The team can follow a simple sequence. First, review citation data to see which pages are referenced and for which queries. Editors can check whether those pages are accurate and up to date.
-
-Second, review bot activity, if the required CDN integration is available. Are important explainers being requested? Are article URLs returning errors? Developers can investigate the technical issues.
-
-Third, use Topic Insights to identify questions worth researching. If a report suggests a gap around EV charging costs in Indian cities, editors should validate that gap before commissioning a story.
-
-Finally, check whether AI-referred visits engage with the website. Do readers open related articles, subscribe or register? A citation may have brand value even when it produces no visit, but it should not be counted as a conversion.
+Consider a business news publisher with explainers on electric vehicles, personal finance and startups. It can review citation data to see which pages are referenced, check crawler activity for access errors, and use Topic Insights to identify questions worth researching. A suggested gap around EV charging costs in Indian cities should be validated with audience questions and reporting before commissioning a story. Finally, the team should check whether AI-referred visitors read related articles, subscribe or register. A citation may have brand value without producing a visit, but it is not a conversion.
 
 This is an illustrative workflow, not a claim about results from a specific publisher.
 
@@ -93,21 +85,7 @@ Do not combine crawler requests, citations and visits into one AI visibility sco
 | Visit | AI referral sessions and landing pages | Whether people arrive from AI platforms |
 | Outcome | Leads, subscriptions, enquiries or sales | Whether visits create business value |
 
-This model helps teams investigate patterns. More crawler requests without more citations may justify a content relevance review. More citations without referral growth may mean users get enough information inside the answer. More visits without conversions may point to a landing-page or audience-intent problem.
-
-These are possible explanations, not automatic conclusions. Compare periods and investigate other changes before assigning a cause.
-
-## Questions to ask through the connected assistant
-
-Once the project is configured and the relevant data is available, teams can start with questions such as:
-
-- Which pages received the most AI citations in the last 30 days?
-- Which queries are associated with citations to our website?
-- Which AI crawlers requested important category pages this week?
-- Which requested URLs returned unsuccessful HTTP status codes?
-- How has the scrape-to-referral ratio changed over the last month?
-
-Add a date range, domain or page type where possible. Verify the answer against the Clarity report and the website's analytics.
+This model helps teams investigate patterns. More crawler requests without citations may justify a content review. More citations without referral growth may mean users get enough information inside the answer. More visits without conversions may point to a landing-page problem. These are hypotheses, so compare periods and check other changes before assigning a cause.
 
 ## What this update does not mean
 
