@@ -22,21 +22,19 @@ draft: true
 playbook: false
 ---
 
-# Microsoft Clarity Adds AI Visibility to MCP. What SEO Teams Can Actually Measure
-
 An AI crawler can visit a website without that website ever appearing in an AI answer. A page can also be cited in an answer without receiving a visit. These are different events, yet SEO teams often group them under one broad label: AI visibility.
 
 Microsoft Clarity wants to make these events easier to investigate. In an update published on December 2, 2026, Microsoft announced that AI Visibility and bot activity insights can now be accessed through the Clarity Model Context Protocol (MCP) Server. People using compatible AI assistants can ask questions about citation data, crawler activity and topic reports in natural language.
 
 The change is not a new ranking signal. It is a simpler way to investigate how content is discovered, referenced and visited.
 
-## What MCP means in plain English
+## Before you use Clarity MCP: what you need to know
 
-MCP is a standard connection that lets an AI assistant work with an external tool or data source. Instead of opening a dashboard, applying filters and exporting a report, a user can ask, "Which pages received the most AI citations last week?"
+MCP stands for Model Context Protocol. It is a standard way for an AI assistant to connect to an external tool, such as Microsoft Clarity, and request information from it. In this case, Clarity MCP lets a compatible assistant access selected analytics and AI Visibility data from a Clarity project.
 
-The assistant can request relevant information from Clarity and help examine it. Access still depends on the connected project, authentication and permissions. MCP does not give an assistant unrestricted access to every analytics account.
+Before using it, you need an MCP-compatible assistant or client, the Clarity MCP Server connection, and permission to access the relevant Clarity project. The available data depends on your account permissions and the setup of that project. Some reports also have additional requirements. For example, Citation data and Topic Insights require a verified domain, while Bot Activity requires a supported CDN or server integration.
 
-For SEO teams, the benefit is faster investigation. It does not remove the need to check the original report or understand what a metric measures.
+Once connected, you can ask questions about the data instead of manually navigating every report. The assistant helps retrieve and examine information. It does not independently verify every conclusion, and it does not gain unrestricted access to your analytics accounts.
 
 ## Three types of data, three different questions
 
@@ -68,11 +66,15 @@ A travel company reviewing its coverage of family holidays in Kerala might find 
 
 Microsoft explicitly says Topic Insights uses simulations to provide directional insights. These results are not measurements of every live AI conversation and do not guarantee future citations. A verified domain is also required.
 
-## How an Indian publisher could use the data
+## How any website owner can use the data
 
-Consider a business news publisher with explainers on electric vehicles, personal finance and startups. It can review citation data to see which pages are referenced, check crawler activity for access errors, and use Topic Insights to identify questions worth researching. A suggested gap around EV charging costs in Indian cities should be validated with audience questions and reporting before commissioning a story. Finally, the team should check whether AI-referred visitors read related articles, subscribe or register. A citation may have brand value without producing a visit, but it is not a conversion.
+The value of these reports is not limited to publishers. An ecommerce brand, SaaS company, travel business, financial services firm, local service provider or media website can use the same three data areas to understand how its information appears across AI discovery.
 
-This is an illustrative workflow, not a claim about results from a specific publisher.
+An ecommerce team might check whether buying guides and product category pages are cited for comparison questions, then review crawler errors affecting those pages. A SaaS company could examine whether its integration guides and feature explainers appear in answers to software research questions. A hotel or travel business could explore whether destination guides and service pages are referenced when people compare places to stay. A financial services website could review whether educational explainers are cited for common product and planning questions.
+
+In each case, the process is similar. Use citation data to understand which pages are referenced. Use Bot Activity to investigate whether configured crawlers can access important content. Use Topic Insights to identify subjects where coverage may be weak. Then compare AI referral visits with meaningful actions such as enquiries, trials, bookings, subscriptions or sales.
+
+A citation may create brand exposure without producing a visit, so it should not automatically be counted as a conversion. The useful outcome is a clearer decision about which content, technical issue or customer journey deserves attention.
 
 ## A measurement model that avoids confusion
 
