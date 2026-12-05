@@ -105,6 +105,11 @@ For an Indian retailer, the key question is whether product pages and buying gui
 
 The next step is not to move the entire SEO budget into AEO. It is to measure the two sources separately, understand which pages attract useful visits and improve the content that serves real customer decisions.
 
+## Related reading
+
+- [Google Search Console adds AI clicks, CTR and query groups](https://blog.rudrakasturi.com/google-search-console-adds-ai-clicks-ctr-query-groups/)
+- [Are AI Overviews really killing clicks?](https://blog.rudrakasturi.com/are-ai-overviews-really-killing-clicks-what-the-studies-say/)
+
 ## Sources
 
 - [Google AI clicks rise 1% as traditional search clicks fall 14%: Study](https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770) — Search Engine Land.
