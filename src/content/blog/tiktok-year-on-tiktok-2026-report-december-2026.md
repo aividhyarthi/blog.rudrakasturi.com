@@ -81,6 +81,10 @@ A list of popular moments does not reveal the full economics of the creator ecos
 
 The report is also curated by TikTok. It should be read as the platform's account of the year, not as an independent audit of online culture.
 
+## Related reading
+
+- [YouTube, Reddit and TikTok are gaining citations in AI search](https://blog.rudrakasturi.com/ai-search-citations-social-media-youtube-reddit-tiktok-semrush-study-2026/)
+
 ## Sources
 
 - [The Year on TikTok 2026: The Moments We Already Miss](https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true) — TikTok Newsroom, December 4, 2026.
