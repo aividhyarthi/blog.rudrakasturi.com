@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">From AI search visibility to business revenue</title>
+<desc id="desc">A five stage flow showing visibility and citations, referral visits, engagement, conversions and business value, with measurement questions under each stage.</desc>
+<rect width="1600" height="900" fill="#f6f7f9"/>
+<text x="100" y="105" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#536170" letter-spacing="3">THE AI SEARCH BUSINESS VALUE JOURNEY</text>
+<text x="100" y="175" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#17212b">A mention is not a sale.</text>
+<text x="100" y="225" font-family="Arial, sans-serif" font-size="27" fill="#536170">Measure every step between discovery and business outcome.</text>
+<g font-family="Arial, sans-serif">
+<rect x="100" y="330" width="250" height="270" rx="22" fill="#ffffff" stroke="#cbd5df" stroke-width="3"/>
+<rect x="390" y="330" width="250" height="270" rx="22" fill="#ffffff" stroke="#cbd5df" stroke-width="3"/>
+<rect x="680" y="330" width="250" height="270" rx="22" fill="#ffffff" stroke="#cbd5df" stroke-width="3"/>
+<rect x="970" y="330" width="250" height="270" rx="22" fill="#ffffff" stroke="#cbd5df" stroke-width="3"/>
+<rect x="1260" y="330" width="250" height="270" rx="22" fill="#17212b"/>
+<g fill="#536170" font-size="20" font-weight="700" letter-spacing="1">
+<text x="125" y="380">01</text><text x="415" y="380">02</text><text x="705" y="380">03</text><text x="995" y="380">04</text>
+</g>
+<g fill="#17212b" font-size="30" font-weight="700">
+<text x="125" y="440">Visibility</text><text x="415" y="440">Visits</text><text x="705" y="440">Engagement</text><text x="995" y="440">Conversion</text>
+</g>
+<text x="1285" y="380" fill="#cbd5df" font-size="20" font-weight="700" letter-spacing="1">05</text>
+<text x="1285" y="440" fill="#ffffff" font-size="30" font-weight="700">Business value</text>
+<g fill="#536170" font-size="20">
+<text x="125" y="495">Mentions</text><text x="125" y="530">Cited pages</text><text x="415" y="495">AI referrals</text><text x="415" y="530">Landing pages</text><text x="705" y="495">Useful actions</text><text x="705" y="530">Product research</text><text x="995" y="495">Orders</text><text x="995" y="530">Qualified leads</text>
+</g>
+<g fill="#e5eaf0" font-size="20">
+<text x="1285" y="495">Revenue</text><text x="1285" y="530">Pipeline</text>
+</g>
+<g fill="#536170" font-size="18">
+<text x="125" y="570">Are we present?</text><text x="415" y="570">Do they click?</text><text x="705" y="570">Do they engage?</text><text x="995" y="570">Do they act?</text>
+</g>
+<text x="1285" y="570" fill="#ffffff" font-size="18">Does it pay?</text>
+<g fill="none" stroke="#7c8b99" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M355 465 H380 M370 455 L380 465 L370 475"/>
+<path d="M645 465 H670 M660 455 L670 465 L660 475"/>
+<path d="M935 465 H960 M950 455 L960 465 L950 475"/>
+<path d="M1225 465 H1250 M1240 455 L1250 465 L1240 475"/>
+</g>
+<rect x="100" y="680" width="1410" height="105" rx="18" fill="#e7edf2"/>
+<text x="140" y="725" fill="#17212b" font-size="23" font-weight="700">REPORT THESE SEPARATELY</text>
+<text x="140" y="760" fill="#536170" font-size="21">AI visibility</text>
+<text x="390" y="760" fill="#536170" font-size="21">AI referral sessions</text>
+<text x="740" y="760" fill="#536170" font-size="21">Conversion rate</text>
+<text x="1030" y="760" fill="#536170" font-size="21">Revenue per session</text>
+<text x="100" y="845" fill="#71808e" font-size="18">A framework for measurement. Results depend on your analytics setup, attribution rules and business model.</text>
+</g>
+</svg>
