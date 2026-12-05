@@ -78,6 +78,10 @@ A useful adoption measure is not simply the number of connected services. It is 
 
 Interoperability becomes meaningful when it works reliably enough that users stop thinking about which app each participant uses.
 
+## Related reading
+
+- [Perplexity on WhatsApp: the assistant that feels like a real Desi dost](https://blog.rudrakasturi.com/perplexity-now-on-whatsapp-the-assistant-that-feels-like-a-real-desi-dost/)
+
 ## Sources
 
 - [Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe](https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/) — Meta, December 4, 2026.
