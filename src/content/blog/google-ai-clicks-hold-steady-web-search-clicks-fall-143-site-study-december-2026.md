@@ -68,13 +68,7 @@ The industry results were uneven.
 |---|---:|---:|
 | B2B SaaS | +18% | -9% |
 | Ecommerce | +15% | -12% |
-| Real estate and travel | -? | -27% |
-| Health and wellness | -? | -17% |
-| Education | -? | -29% |
-| Finance | -? | -20% |
-| Home services | -? | -21% |
-
-Siege Media reported AI click growth in only two of the seven industries: B2B SaaS and ecommerce. The other five industries had a decline in median AI clicks. The table deliberately leaves those exact AI click changes blank because the headline summary does not provide them as comparable figures. The full report should be consulted before quoting individual industry values.
+Siege Media reported AI click growth in only two of the seven industries: B2B SaaS and ecommerce. The other five industries had a decline in median AI clicks. The study's published industry table provides additional comparisons for CTR, AI share of clicks and the percentage of sites where AI clicks increased, but it does not give a single median percentage change in AI clicks for every remaining industry. We should not manufacture those missing values.
 
 For ecommerce, AI features accounted for 19.1% of median Google clicks in the sample. That makes product information, buying guides and useful comparison pages worth monitoring separately from general category traffic.
 
