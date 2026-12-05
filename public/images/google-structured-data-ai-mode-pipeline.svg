@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">How structured data reaches Google AI Mode</title>
+<desc id="desc">A workflow showing Schema.org markup moving through Google crawling and processing, cleaning and filtering, and indexed entities before supporting rich results, AI Overviews and AI Mode.</desc>
+<rect width="1200" height="560" fill="#f7f9fc"/>
+<text x="60" y="64" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172033">How structured data reaches AI Mode</text>
+<text x="60" y="100" font-family="Arial,sans-serif" font-size="18" fill="#536176">A simplified recreation of the workflow shown at Search Central Live Zurich, 4 December 2026</text>
+<g font-family="Arial,sans-serif">
+<rect x="60" y="170" width="220" height="150" rx="16" fill="#e8f0fe" stroke="#5b8def" stroke-width="2"/>
+<text x="170" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#173b70">Your website</text>
+<text x="170" y="250" text-anchor="middle" font-size="18" fill="#173b70">Schema.org</text>
+<text x="170" y="278" text-anchor="middle" font-size="18" fill="#173b70">markup / JSON-LD</text>
+<path d="M280 245 H335" stroke="#52627a" stroke-width="4" fill="none"/><path d="M325 235 L337 245 L325 255" stroke="#52627a" stroke-width="4" fill="none"/>
+<rect x="340" y="170" width="220" height="150" rx="16" fill="#e8f0fe" stroke="#5b8def" stroke-width="2"/>
+<text x="450" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#173b70">Google crawl</text>
+<text x="450" y="250" text-anchor="middle" font-size="18" fill="#173b70">and processing</text>
+<text x="450" y="278" text-anchor="middle" font-size="16" fill="#536176">Markup is discovered</text>
+<path d="M560 245 H615" stroke="#52627a" stroke-width="4" fill="none"/><path d="M605 235 L617 245 L605 255" stroke="#52627a" stroke-width="4" fill="none"/>
+<rect x="620" y="170" width="220" height="150" rx="16" fill="#fff2d9" stroke="#d69a27" stroke-width="2"/>
+<text x="730" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#694600">Clean and filter</text>
+<text x="730" y="250" text-anchor="middle" font-size="18" fill="#694600">Structured facts</text>
+<text x="730" y="278" text-anchor="middle" font-size="16" fill="#795b1d">Google processing</text>
+<path d="M840 245 H895" stroke="#52627a" stroke-width="4" fill="none"/><path d="M885 235 L897 245 L885 255" stroke="#52627a" stroke-width="4" fill="none"/>
+<rect x="900" y="170" width="240" height="150" rx="16" fill="#e7f5ed" stroke="#399565" stroke-width="2"/>
+<text x="1020" y="215" text-anchor="middle" font-size="22" font-weight="700" fill="#145b39">Indexed entities</text>
+<text x="1020" y="250" text-anchor="middle" font-size="18" fill="#145b39">Structured facts</text>
+<text x="1020" y="278" text-anchor="middle" font-size="16" fill="#356b50">Available to Search</text>
+<path d="M1020 320 V375 H340 V410" stroke="#52627a" stroke-width="3" fill="none"/>
+<path d="M1020 375 H860 V410" stroke="#52627a" stroke-width="3" fill="none"/>
+<path d="M340 398 L330 410 L350 410" stroke="#52627a" stroke-width="3" fill="none"/>
+<path d="M860 398 L850 410 L870 410" stroke="#52627a" stroke-width="3" fill="none"/>
+<rect x="190" y="420" width="300" height="90" rx="14" fill="#e9e5fb" stroke="#7864c5" stroke-width="2"/>
+<text x="340" y="458" text-anchor="middle" font-size="22" font-weight="700" fill="#35276f">Rich results and panels</text>
+<text x="340" y="485" text-anchor="middle" font-size="16" fill="#51477d">Where eligible</text>
+<rect x="710" y="420" width="300" height="90" rx="14" fill="#e7f5ed" stroke="#399565" stroke-width="2"/>
+<text x="860" y="458" text-anchor="middle" font-size="22" font-weight="700" fill="#145b39">AI Overviews and AI Mode</text>
+<text x="860" y="485" text-anchor="middle" font-size="16" fill="#356b50">Can use indexed entities</text>
+</g>
+<text x="60" y="540" font-family="Arial,sans-serif" font-size="16" fill="#536176">Important: this does not mean AI Mode reads raw JSON-LD directly at the moment a user asks a question.</text>
+</svg>
