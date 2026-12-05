@@ -94,6 +94,10 @@ Google's documentation confirms eligibility. It does not provide a public breakd
 
 Until advertisers have their own data, this should be treated as a campaign eligibility update rather than evidence of a performance improvement.
 
+## Related reading
+
+- [Google is bringing ads into AI conversations](https://blog.rudrakasturi.com/google-ads-in-ai-overviews-and-ai-mode-what-advertisers-should-check/)
+
 ## Sources
 
 - [Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode](https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html) — Search Engine Roundtable.
