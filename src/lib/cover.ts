@@ -1,9 +1,16 @@
-// Generates a unique, text-free cover illustration for every post.
-// The picture depends on the post's topic (what it shows) and its slug (how it looks),
-// so no two covers are the same and none repeats the title.
+// Generates a cover illustration for every post: an abstract, text-free motif, or — for a post
+// clearly about one named brand — that brand's icon and name. Either way the picture depends on the
+// post's topic/brand (what it shows) and its slug (how it looks), so no two covers are the same.
 import type { Post } from './posts';
 import { topicOf } from './posts';
 import { BRAND_ICONS, brandFor, type BrandIcon } from './brandIcons';
+import { Resvg } from '@resvg/resvg-js';
+import path from 'node:path';
+
+// Any brand name is drawn with this bundled font, never the machine's own — the production build
+// runs in a bare Alpine container with no fonts installed, so relying on one left brand names as
+// invisible "tofu" boxes in the exported PNG (the SVG itself is fine: browsers have their own fonts).
+const FONT_FILES = ['Inter-ExtraBold.otf', 'Inter-Bold.otf'].map((f) => path.join(process.cwd(), 'src/assets/fonts', f));
 
 const PALETTES = [
   { bg: '#2340f5', fg: '#ffffff', accent: '#ff5a1f', soft: '#5d73ff' },
@@ -179,7 +186,10 @@ export function coverSvg(post: Post, forceMotif?: string): string {
     : corner < 0.66 ? `<rect x="-60" y="${300 + Math.round(rand() * 200)}" width="1320" height="${180 + Math.round(rand() * 120)}" fill="${pal.soft}" opacity=".22" transform="rotate(${-6 - Math.round(rand() * 6)} 600 500)"/>`
     : `<path d="M0 630L${300 + Math.round(rand() * 300)} 630L0 ${200 + Math.round(rand() * 200)}Z" fill="${pal.soft}" opacity=".3"/>`;
 
-  const brandKey = brandFor(post);
+  // forceMotif means this is a fixed-purpose illustration (the AppRankr cross-promo cards), not a
+  // real post — skip brand detection there, or an unrelated title word (e.g. "Google Play") would
+  // hijack it.
+  const brandKey = forceMotif ? undefined : brandFor(post);
   const mainArt = brandKey
     ? brandHero(BRAND_ICONS[brandKey])
     : `<g transform="translate(${dx} ${dy}) rotate(${rot}) scale(${flip * Number(scale)} ${scale})">${MOTIFS[motif](pal, rand)}</g>`;
@@ -192,3 +202,10 @@ ${mainArt}
 
 export const coverUrl = (post: Post): string => `/covers/${encodeURIComponent(post.slug)}.svg`;
 export const coverPngUrl = (post: Post): string => `/covers/${encodeURIComponent(post.slug)}.png`;
+
+/** PNG render of a post's cover (for social-preview og:image), with its own bundled font so a brand
+ *  name always renders — never left to whatever fonts happen to be on the machine doing the build. */
+export function coverPng(post: Post, forceMotif?: string): Buffer {
+  const svg = coverSvg(post, forceMotif);
+  return new Resvg(svg, { font: { fontFiles: FONT_FILES, loadSystemFonts: false, defaultFontFamily: 'Inter' } }).render().asPng();
+}
