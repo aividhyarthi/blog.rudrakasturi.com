@@ -98,6 +98,11 @@ The next questions are whether Hype expands to more markets, how many viewers us
 
 YouTube has announced the availability expansion. It has not published evidence that the change will produce a specific growth rate for creators.
 
+## Related reading
+
+- [YouTube, Reddit and TikTok are gaining citations in AI search](https://blog.rudrakasturi.com/ai-search-citations-social-media-youtube-reddit-tiktok-semrush-study-2026/)
+- [AI killed the click. YouTube brought it back.](https://blog.rudrakasturi.com/ai-killed-the-click-youtube-brought-it-back/)
+
 ## Sources
 
 - [Expanding hype at no cost to desktop and 60 new countries](https://support.google.com/youtube/blog/480202332/expanding-hype-at-no-cost-to-desktop-and-60-new-countries?hl=en-GB) — YouTube, December 4, 2026.
