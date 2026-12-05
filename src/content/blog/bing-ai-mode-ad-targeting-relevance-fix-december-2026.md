@@ -74,6 +74,10 @@ Microsoft's representative publicly acknowledged the reported example and said w
 
 Advertisers should therefore avoid presenting this as a confirmed systemic failure. It is a documented example of a relevance problem and a public response from Microsoft.
 
+## Related reading
+
+- [Bing AI Mode ads are becoming harder to distinguish from organic results](https://blog.rudrakasturi.com/bing-ai-mode-sponsored-ads-blend-closer-to-organic-results/)
+
 ## Sources
 
 - [Microsoft To Fix Bing AI Mode Ad Targeting Issues](https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html) — Search Engine Roundtable, December 4, 2026.
