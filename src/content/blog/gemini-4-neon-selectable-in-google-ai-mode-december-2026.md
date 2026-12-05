@@ -87,6 +87,10 @@ It is not a new Gemini 4 launch. It is not a replacement of Hydrogen. It is not 
 
 The practical change is narrower: eligible subscribers can choose another model while using AI Mode. It is a meaningful product development because it makes model choice part of the Search experience, but its impact on user behaviour and publisher traffic still needs to be measured.
 
+## Related reading
+
+- [What Gemini 4 Hydrogen means for SEO, traffic and AI visibility](https://blog.rudrakasturi.com/what-gemini-4-hydrogen-means-for-seo-traffic-and-ai-visibility/)
+
 ## Sources
 
 - [Gemini 4 Neon now available for AI Mode in Google Search](https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/) — 9to5Google, December 4, 2026.
