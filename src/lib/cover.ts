@@ -3,6 +3,7 @@
 // so no two covers are the same and none repeats the title.
 import type { Post } from './posts';
 import { topicOf } from './posts';
+import { BRAND_ICONS, brandFor, type BrandIcon } from './brandIcons';
 
 const PALETTES = [
   { bg: '#2340f5', fg: '#ffffff', accent: '#ff5a1f', soft: '#5d73ff' },
@@ -122,6 +123,33 @@ function motifFor(post: Post, rand: () => number, forced?: string): string {
   return rand() > 0.5 ? 'blocks' : 'bubbles';
 }
 
+// For a post that's clearly about one named brand, its mark + name fill the whole cover — not a small
+// corner badge — on a plain white card so the brand's own color always reads clearly regardless of the
+// post's random palette, which still shows through around the card.
+function brandHero(b: BrandIcon): string {
+  const cardW = 1000;
+  const cardH = 460;
+  const cardX = (1200 - cardW) / 2;
+  const cardY = (630 - cardH) / 2;
+  const pad = 80;
+
+  if (b.path) {
+    const iconSize = 220;
+    const iconX = cardX + pad;
+    const iconY = cardY + (cardH - iconSize) / 2;
+    const textX = iconX + iconSize + 56;
+    const maxTextW = cardX + cardW - pad - textX;
+    const fontSize = Math.min(140, Math.floor((maxTextW / b.title.length) * 1.72));
+    return `<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="56" fill="#ffffff"/>
+<g transform="translate(${iconX} ${iconY}) scale(${(iconSize / 24).toFixed(4)})"><path d="${b.path}" fill="${b.color}"/></g>
+<text x="${textX}" y="${cardY + cardH / 2 + fontSize * 0.34}" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
+  }
+
+  const fontSize = Math.min(150, Math.floor(((cardW - pad * 2) / b.title.length) * 1.72));
+  return `<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="56" fill="#ffffff"/>
+<text x="${cardX + cardW / 2}" y="${cardY + cardH / 2 + fontSize * 0.34}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
+}
+
 export function coverSvg(post: Post, forceMotif?: string): string {
   const seed = hash(post.slug);
   const rand = rng(seed);
@@ -151,9 +179,14 @@ export function coverSvg(post: Post, forceMotif?: string): string {
     : corner < 0.66 ? `<rect x="-60" y="${300 + Math.round(rand() * 200)}" width="1320" height="${180 + Math.round(rand() * 120)}" fill="${pal.soft}" opacity=".22" transform="rotate(${-6 - Math.round(rand() * 6)} 600 500)"/>`
     : `<path d="M0 630L${300 + Math.round(rand() * 300)} 630L0 ${200 + Math.round(rand() * 200)}Z" fill="${pal.soft}" opacity=".3"/>`;
 
+  const brandKey = brandFor(post);
+  const mainArt = brandKey
+    ? brandHero(BRAND_ICONS[brandKey])
+    : `<g transform="translate(${dx} ${dy}) rotate(${rot}) scale(${flip * Number(scale)} ${scale})">${MOTIFS[motif](pal, rand)}</g>`;
+
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-hidden="true">
 <rect width="1200" height="630" fill="${pal.bg}"/>${bigShape}${deco}
-<g transform="translate(${dx} ${dy}) rotate(${rot}) scale(${flip * Number(scale)} ${scale})">${MOTIFS[motif](pal, rand)}</g>
+${mainArt}
 </svg>`;
 }
 
