@@ -102,6 +102,11 @@ The event slide does not reveal every internal processing step, how frequently e
 
 The public documentation remains the operational reference for supported structured data and Search eligibility. The event material adds a useful explanation of the pipeline, but it should not be treated as a new schema requirement.
 
+## Related reading
+
+- [Does schema markup help your website get cited by AI search engines?](https://blog.rudrakasturi.com/does-schema-markup-help-ai-search-engines-cite-your-website/)
+- [Is schema useful for LLMs?](https://blog.rudrakasturi.com/is-schema-useful-for-llms-the-impact-of-schema-on-search-and-content-visibility/)
+
 ## Sources
 
 - [Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly](https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/) — Search Engine Journal, reporting on the December 4 event slide.
