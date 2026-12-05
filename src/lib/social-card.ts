@@ -27,13 +27,19 @@ export function socialCardPng(post: Post): Buffer {
   let lines = wrap(title, size, 940);
   const maxLines = 6;
   if (lines.length > maxLines) { lines = lines.slice(0, maxLines); lines[maxLines - 1] = lines[maxLines - 1].replace(/\s*\S*$/, '') + '…'; }
-  const art = Buffer.from(coverSvg(post)).toString('base64');
+  // Nested inline <svg>, not an <image data:...> of it: resvg renders a data-URI image through a
+  // separate pass that ignores the fonts loaded below, so any text in the cover (a brand's name) would
+  // silently vanish. Inlining keeps it in the same document, sharing the same font config.
+  const art = coverSvg(post).replace(
+    /^<svg[^>]*>/,
+    '<svg x="0" y="0" width="1080" height="567" viewBox="0 0 1200 630" preserveAspectRatio="xMidYMid slice">',
+  );
   const topic = topicOf(post).name.toUpperCase();
   const titleY = 800;
   const text = lines.map((l, i) => `<text x="70" y="${titleY + i * size * 1.16}" font-family="Inter" font-weight="800" font-size="${size}" fill="#ffffff">${esc(l)}</text>`).join('');
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350">
 <rect width="1080" height="1350" fill="#0b1030"/>
-<image x="0" y="0" width="1080" height="567" preserveAspectRatio="xMidYMid slice" xlink:href="data:image/svg+xml;base64,${art}"/>
+${art}
 <rect x="70" y="650" width="${topic.length * 17 + 44}" height="48" rx="24" fill="#6ee7c8"/>
 <text x="92" y="683" font-family="Inter" font-weight="800" font-size="24" letter-spacing="2" fill="#0b1030">${esc(topic)}</text>
 ${text}
