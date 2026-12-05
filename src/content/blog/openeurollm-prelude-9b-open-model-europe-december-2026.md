@@ -14,7 +14,6 @@ sources:
     url: "https://www.openeurollm.eu/prelude"
     publisher: "OpenEuroLLM"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

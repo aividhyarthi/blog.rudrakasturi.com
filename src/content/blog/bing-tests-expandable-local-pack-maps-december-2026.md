@@ -10,7 +10,6 @@ sources:
     url: "https://www.seroundtable.com/bing-local-pack-maps-expanding-42435.html"
     publisher: "Search Engine Roundtable"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

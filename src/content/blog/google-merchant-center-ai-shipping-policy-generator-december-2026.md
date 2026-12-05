@@ -14,7 +14,6 @@ sources:
     url: "https://developers.google.com/search/docs/appearance/structured-data/shipping-policy"
     publisher: "Google Search Central"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

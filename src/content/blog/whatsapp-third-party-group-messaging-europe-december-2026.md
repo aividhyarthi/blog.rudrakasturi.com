@@ -10,7 +10,6 @@ sources:
     url: "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
     publisher: "Meta"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

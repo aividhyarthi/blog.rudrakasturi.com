@@ -19,7 +19,6 @@ sources:
     publisher: "Google Search Central"
     reviewed: "2026-12-05"
 image: "/images/google-structured-data-ai-mode-pipeline.svg"
-draft: true
 playbook: false
 ---
 

@@ -15,7 +15,6 @@ sources:
     publisher: "Siege Media"
     reviewed: "2026-12-05"
 image: "/images/google-ai-clicks-143-site-study.svg"
-draft: true
 playbook: false
 ---
 

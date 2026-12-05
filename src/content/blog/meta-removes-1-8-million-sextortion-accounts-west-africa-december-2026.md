@@ -14,7 +14,6 @@ sources:
     url: "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/"
     publisher: "Meta"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

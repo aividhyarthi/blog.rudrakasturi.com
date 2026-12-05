@@ -18,7 +18,6 @@ sources:
     url: "https://help.aliyun.com/en/model-studio/qwen4-35b-a3b"
     publisher: "Alibaba Cloud"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

@@ -10,7 +10,6 @@ sources:
     url: "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
     publisher: "9to5Google"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

@@ -14,7 +14,6 @@ sources:
     url: "https://developers.google.com/search/docs/appearance/google-discover"
     publisher: "Google Search Central"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

@@ -10,7 +10,6 @@ sources:
     url: "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html"
     publisher: "Search Engine Roundtable"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

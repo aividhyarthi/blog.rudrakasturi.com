@@ -10,7 +10,6 @@ sources:
     url: "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en&preview=true"
     publisher: "TikTok Newsroom"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

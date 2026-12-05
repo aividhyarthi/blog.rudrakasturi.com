@@ -10,7 +10,6 @@ sources:
     url: "https://support.google.com/youtube/blog/480202332/expanding-hype-at-no-cost-to-desktop-and-60-new-countries?hl=en-GB"
     publisher: "YouTube"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 

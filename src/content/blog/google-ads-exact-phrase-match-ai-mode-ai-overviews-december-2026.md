@@ -14,7 +14,6 @@ sources:
     url: "https://support.google.com/google-ads/answer/18826097"
     publisher: "Google Ads Help"
     reviewed: "2026-12-05"
-draft: true
 playbook: false
 ---
 
