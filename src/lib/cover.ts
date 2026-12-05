@@ -142,12 +142,12 @@ function brandHero(b: BrandIcon): string {
     const fontSize = Math.min(140, Math.floor((maxTextW / b.title.length) * 1.72));
     return `<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="56" fill="#ffffff"/>
 <g transform="translate(${iconX} ${iconY}) scale(${(iconSize / 24).toFixed(4)})"><path d="${b.path}" fill="${b.color}"/></g>
-<text x="${textX}" y="${cardY + cardH / 2 + fontSize * 0.34}" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
+<text x="${textX}" y="${cardY + cardH / 2 + fontSize * 0.34}" font-family="Inter" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
   }
 
   const fontSize = Math.min(150, Math.floor(((cardW - pad * 2) / b.title.length) * 1.72));
   return `<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="56" fill="#ffffff"/>
-<text x="${cardX + cardW / 2}" y="${cardY + cardH / 2 + fontSize * 0.34}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
+<text x="${cardX + cardW / 2}" y="${cardY + cardH / 2 + fontSize * 0.34}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
 }
 
 export function coverSvg(post: Post, forceMotif?: string): string {
