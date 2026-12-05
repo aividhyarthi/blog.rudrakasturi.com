@@ -89,6 +89,10 @@ The reported screenshot shows a policy generation workflow in Merchant Center. I
 
 Merchants should check their own Merchant Center account and official documentation before changing their processes. The feature is worth watching, but it should not yet be described as a fully announced global rollout.
 
+## Related reading
+
+- [Shipping policy markup for merchants](https://blog.rudrakasturi.com/shipping-policy-markup-for-merchants-how-to-describe-rates-and-delivery-times-to-google/)
+
 ## Sources
 
 - [Google Merchant Center Can Generate Your Shipping Policy Using AI](https://www.seroundtable.com/google-merchant-center-generate-your-shipping-policy-42669.html) — Search Engine Roundtable, reporting on a feature spotted by Menachem Ani.
