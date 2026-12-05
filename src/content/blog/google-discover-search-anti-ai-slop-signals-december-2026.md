@@ -99,6 +99,11 @@ Until Google publishes more detail, publishers should avoid claims such as a new
 
 The important message is narrower and still significant: Google told an audience of search professionals that Discover is drawing on Search signals aimed at low value AI content. The best response is to improve originality, accuracy, editorial accountability and the quality of the complete reading experience.
 
+## Related reading
+
+- [Google Discover checklist for blogs: a 10 minute test](https://blog.rudrakasturi.com/google-discover-checklist-for-blogs-a-10-minute-test/)
+- [Why Google Discover traffic rises and falls](https://blog.rudrakasturi.com/why-google-discover-traffic-rises-and-falls-a-four-step-diagnosis-from-googles-documentation/)
+
 ## Sources
 
 - [Google Brings Search's AI Slop Signals To Discover](https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/) — Search Engine Journal, reporting on the December 4 event slides.
