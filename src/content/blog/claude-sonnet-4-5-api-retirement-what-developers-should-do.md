@@ -1,13 +1,12 @@
 ---
 title: "Claude Sonnet 4.5 Retired From the API: What Developers Need to Change"
-date: 2026-12-01T07:45:00+05:30
+date: 2026-12-06T14:00:00+05:30
 description: "Anthropic's model deprecation documentation lists Claude Sonnet 4.5 as retired on November 30, 2026. Developers should check model IDs, fallbacks and evaluation results."
 tag: "AI Models"
 tldr: "Anthropic's official model deprecation documentation lists Claude Sonnet 4.5 as retired on November 30, 2026. Teams using the model through the Claude API should verify the replacement model, update model IDs and rerun application evaluations before relying on a migration."
 categories: ["AI", "LLMs", "AI Models", "Developer Tools"]
 tags: ["Anthropic", "Claude Sonnet 4.5", "Model Deprecation", "API"]
 type: "article"
-draft: true
 sources:
   - title: "Model deprecations"
     url: "https://platform.claude.com/docs/en/about-claude/model-deprecations"

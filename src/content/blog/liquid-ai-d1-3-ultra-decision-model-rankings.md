@@ -1,13 +1,12 @@
 ---
 title: "Liquid AI Releases d1.3-ultra Decision Model With New Ranking and Extraction Skills"
-date: 2026-12-01T07:35:00+05:30
+date: 2026-12-06T16:00:00+05:30
 description: "Liquid AI says d1.3-ultra improves decision tasks and ranks first on Artificial Analysis Decision Index 2.1, adding ranking, extraction and audio timestamp capabilities."
 tag: "AI Models"
 tldr: "Liquid AI announced d1.3-ultra on November 27. The company says it improves on d1.2-ultra across an internal benchmark suite and scores 76.4 on Artificial Analysis Decision Index 2.1. The release adds ranking, richer extraction and audio span outputs."
 categories: ["AI", "LLMs", "AI Models", "Enterprise AI"]
 tags: ["Liquid AI", "d1.3-ultra", "Decision Models", "Artificial Analysis"]
 type: "article"
-draft: true
 sources:
   - title: "Liquid AI releases d1.3-ultra with rankings and audio timestamps"
     url: "https://ai.info/news/liquid-ai-d1-3-ultra-decision-model"

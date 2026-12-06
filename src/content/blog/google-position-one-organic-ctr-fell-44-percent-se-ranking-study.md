@@ -1,13 +1,12 @@
 ---
 title: "Google's No. 1 Organic Result Lost 44% of Its Click-Through Rate, SE Ranking Study Finds"
-date: 2026-12-01T07:55:00+05:30
+date: 2026-12-06T14:40:00+05:30
 description: "SE Ranking analysed Search Console data from 33,553 websites and found median CTR at Google's first organic position fell from 15.9% to 9%."
 tag: "SEO Research"
 tldr: "SE Ranking compared nearly 1.3 million monthly observations across 33,553 websites. Median CTR for non-branded queries at position one fell from 15.9% in early 2025 to 9% in mid-2026. The study does not isolate the contribution of AI Overviews, ads or other SERP changes."
 categories: ["SEO", "Google", "Research", "AI Search"]
 tags: ["Organic CTR", "Google Rankings", "SE Ranking", "SEO Forecasting"]
 type: "research"
-draft: true
 sources:
   - title: "CTR for Google’s #1 organic result fell 44% in 2026"
     url: "https://seranking.com/blog/google-organic-ctr-benchmarks/"

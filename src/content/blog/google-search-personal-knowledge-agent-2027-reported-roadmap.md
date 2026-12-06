@@ -1,13 +1,12 @@
 ---
 title: "Google Reportedly Wants Search to Become a Personal Knowledge Agent by 2027"
-date: 2026-12-01T08:10:00+05:30
+date: 2026-12-06T15:20:00+05:30
 description: "A Business Insider report says an internal roadmap shared by Google's Liz Reid describes Search becoming a more proactive personal knowledge agent from 2027."
 tag: "Google Search"
 tldr: "Business Insider reports that Google Search chief Liz Reid shared an internal roadmap describing a more personal and proactive Search experience from 2027 onward. The plan is based on an internal document reviewed by the publication and has not been announced as a public product roadmap by Google."
 categories: ["Google", "AI Search", "AI Agents", "Technology"]
 tags: ["Google Search", "Personal Knowledge Agent", "Liz Reid", "AI Agents"]
 type: "article"
-draft: true
 sources:
   - title: "Inside Google's plan to turn Search into a 'personal knowledge agent'"
     url: "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
