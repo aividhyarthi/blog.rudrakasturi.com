@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="t d">
+<title id="t">Five questions in India's AI policy consultation</title><desc id="d">Five reported areas for consultation: local accountability, government access, safety evaluations, data handling and liability.</desc>
+<rect width="1400" height="900" fill="#f7f8fb"/>
+<text x="78" y="82" font-family="Arial" font-size="24" font-weight="700" letter-spacing="3" fill="#637186">INDIA AI POLICY EXPLAINED</text>
+<text x="78" y="145" font-family="Arial" font-size="48" font-weight="700" fill="#192d46">Five questions policymakers may ask</text>
+<text x="78" y="190" font-family="Arial" font-size="22" fill="#637186">Reported consultation themes, not enacted legal requirements</text>
+<g font-family="Arial">
+<rect x="85" y="260" width="580" height="190" rx="24" fill="#fff" stroke="#d8e1eb" stroke-width="3"/>
+<circle cx="150" cy="325" r="31" fill="#e3efff"/><text x="150" y="336" text-anchor="middle" font-size="28" font-weight="700" fill="#275b96">1</text>
+<text x="205" y="320" font-size="29" font-weight="700" fill="#1b3555">Local accountability</text>
+<text x="205" y="365" font-size="21" fill="#5e6e81">Should foreign AI firms appoint</text><text x="205" y="397" font-size="21" fill="#5e6e81">a representative in India?</text>
+<rect x="735" y="260" width="580" height="190" rx="24" fill="#fff" stroke="#d8e1eb" stroke-width="3"/>
+<circle cx="800" cy="325" r="31" fill="#f1e8ff"/><text x="800" y="336" text-anchor="middle" font-size="28" font-weight="700" fill="#7048a2">2</text>
+<text x="855" y="320" font-size="29" font-weight="700" fill="#1b3555">System access</text>
+<text x="855" y="365" font-size="21" fill="#5e6e81">When and how can authorities</text><text x="855" y="397" font-size="21" fill="#5e6e81">seek access to systems or logs?</text>
+<rect x="85" y="500" width="580" height="190" rx="24" fill="#fff" stroke="#d8e1eb" stroke-width="3"/>
+<circle cx="150" cy="565" r="31" fill="#e3f4e9"/><text x="150" y="576" text-anchor="middle" font-size="28" font-weight="700" fill="#287447">3</text>
+<text x="205" y="560" font-size="29" font-weight="700" fill="#1b3555">Safety evaluations</text>
+<text x="205" y="605" font-size="21" fill="#5e6e81">Which advanced models need</text><text x="205" y="637" font-size="21" fill="#5e6e81">testing before deployment?</text>
+<rect x="735" y="500" width="580" height="190" rx="24" fill="#fff" stroke="#d8e1eb" stroke-width="3"/>
+<circle cx="800" cy="565" r="31" fill="#fff0dc"/><text x="800" y="576" text-anchor="middle" font-size="28" font-weight="700" fill="#9b6420">4</text>
+<text x="855" y="560" font-size="29" font-weight="700" fill="#1b3555">Data handling</text>
+<text x="855" y="605" font-size="21" fill="#5e6e81">Where is data processed, stored</text><text x="855" y="637" font-size="21" fill="#5e6e81">and made available to regulators?</text>
+<rect x="410" y="740" width="580" height="120" rx="24" fill="#1b3555"/>
+<circle cx="475" cy="800" r="29" fill="#ffe5e5"/><text x="475" y="811" text-anchor="middle" font-size="27" font-weight="700" fill="#a43c3c">5</text>
+<text x="535" y="792" font-size="29" font-weight="700" fill="#fff">Liability</text>
+<text x="535" y="828" font-size="20" fill="#dce7f2">Who is responsible when AI causes harm?</text>
+</g>
+</svg>

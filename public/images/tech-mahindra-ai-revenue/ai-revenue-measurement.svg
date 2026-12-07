@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="t d">
+<title id="t">How to measure AI revenue</title><desc id="d">Three enterprise AI value pools feed into a financial validation process that separates client-funded AI revenue, AI-influenced pipeline and internal productivity benefits.</desc>
+<rect width="1400" height="850" fill="#f6f8fb"/>
+<text x="75" y="80" font-family="Arial" font-size="24" font-weight="700" letter-spacing="3" fill="#637186">ENTERPRISE AI EXPLAINER</text>
+<text x="75" y="145" font-family="Arial" font-size="48" font-weight="700" fill="#172c48">From AI adoption to AI revenue</text>
+<text x="75" y="190" font-family="Arial" font-size="22" fill="#637186">A reporting approach that separates paid work from influence and internal gains</text>
+<g font-family="Arial">
+<rect x="70" y="270" width="380" height="160" rx="24" fill="#e7f0ff" stroke="#b7cce8" stroke-width="2"/>
+<text x="260" y="320" text-anchor="middle" font-size="27" font-weight="700" fill="#244f83">1. Build the Enterprise</text>
+<text x="260" y="365" text-anchor="middle" font-size="20" fill="#49627f">Consulting • AI foundations</text><text x="260" y="395" text-anchor="middle" font-size="20" fill="#49627f">Transformation</text>
+<rect x="510" y="270" width="380" height="160" rx="24" fill="#e7f5ec" stroke="#b8d8c4" stroke-width="2"/>
+<text x="700" y="320" text-anchor="middle" font-size="27" font-weight="700" fill="#28623f">2. Create Intelligence</text>
+<text x="700" y="365" text-anchor="middle" font-size="20" fill="#496b57">Enterprise intelligence</text><text x="700" y="395" text-anchor="middle" font-size="20" fill="#496b57">Agentic orchestration</text>
+<rect x="950" y="270" width="380" height="160" rx="24" fill="#fff0e2" stroke="#e4c8a7" stroke-width="2"/>
+<text x="1140" y="320" text-anchor="middle" font-size="27" font-weight="700" fill="#875522">3. Run and Scale</text>
+<text x="1140" y="365" text-anchor="middle" font-size="20" fill="#7b6549">AI operations • Trust</text><text x="1140" y="395" text-anchor="middle" font-size="20" fill="#7b6549">Assurance • Innovation</text>
+<path d="M260 430 V500 H700 M700 430 V500 M1140 430 V500 H700 V535" fill="none" stroke="#91a3b8" stroke-width="5"/>
+<rect x="300" y="535" width="800" height="105" rx="22" fill="#183657"/>
+<text x="700" y="580" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">Validate with sales, delivery and finance</text>
+<text x="700" y="615" text-anchor="middle" font-size="19" fill="#dce7f2">Client-funded work • Evidence • Reconciliation</text>
+<path d="M700 640 V680 M700 680 H250 V710 M700 680 V710 M700 680 H1150 V710" fill="none" stroke="#91a3b8" stroke-width="4"/>
+<rect x="70" y="710" width="360" height="105" rx="18" fill="#e5f3eb"/><text x="250" y="752" text-anchor="middle" font-size="23" font-weight="700" fill="#245d3d">Direct AI revenue</text><text x="250" y="785" text-anchor="middle" font-size="18" fill="#416b52">Paid client work</text>
+<rect x="520" y="710" width="360" height="105" rx="18" fill="#fff0dc"/><text x="700" y="752" text-anchor="middle" font-size="23" font-weight="700" fill="#8a5a1c">AI-influenced pipeline</text><text x="700" y="785" text-anchor="middle" font-size="18" fill="#806747">Opportunity, not booked AI revenue</text>
+<rect x="970" y="710" width="360" height="105" rx="18" fill="#edf0f5"/><text x="1150" y="752" text-anchor="middle" font-size="23" font-weight="700" fill="#44556b">Internal productivity</text><text x="1150" y="785" text-anchor="middle" font-size="18" fill="#586b81">Operational benefit</text>
+</g>
+</svg>

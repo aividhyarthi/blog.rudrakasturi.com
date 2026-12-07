@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="t d">
+<title id="t">What to watch at GITEX Global 2026</title><desc id="d">Five themes for visitors and businesses: compute infrastructure, capital, enterprise deployment, security and commercial outcomes.</desc>
+<rect width="1400" height="850" fill="#f6f8fb"/>
+<text x="75" y="80" font-family="Arial" font-size="24" font-weight="700" letter-spacing="3" fill="#647187">GITEX GLOBAL • DECEMBER 7 TO 11, 2026</text>
+<text x="75" y="145" font-family="Arial" font-size="48" font-weight="700" fill="#172d49">Look beyond the AI demo</text>
+<text x="75" y="190" font-family="Arial" font-size="22" fill="#647187">Five commercial signals worth watching at the technology event</text>
+<g font-family="Arial">
+<rect x="85" y="265" width="570" height="165" rx="24" fill="#e7f0ff" stroke="#c4d5eb" stroke-width="2"/>
+<text x="135" y="320" font-size="29" font-weight="700" fill="#234f82">01  Compute infrastructure</text><text x="135" y="365" font-size="21" fill="#4d6480">Capacity • Data centres • Power</text><text x="135" y="397" font-size="21" fill="#4d6480">Efficient model serving</text>
+<rect x="745" y="265" width="570" height="165" rx="24" fill="#f1eaff" stroke="#d9c9ee" stroke-width="2"/>
+<text x="795" y="320" font-size="29" font-weight="700" fill="#674493">02  Capital</text><text x="795" y="365" font-size="21" fill="#6b5d80">Paying customers • Renewals</text><text x="795" y="397" font-size="21" fill="#6b5d80">Repeatable business models</text>
+<rect x="85" y="475" width="570" height="165" rx="24" fill="#e8f5ec" stroke="#c5ddcd" stroke-width="2"/>
+<text x="135" y="530" font-size="29" font-weight="700" fill="#286241">03  Enterprise deployment</text><text x="135" y="575" font-size="21" fill="#506d5b">Workflow integration • Reliability</text><text x="135" y="607" font-size="21" fill="#506d5b">Human approval • Audit trail</text>
+<rect x="745" y="475" width="570" height="165" rx="24" fill="#fff0e2" stroke="#ead0b3" stroke-width="2"/>
+<text x="795" y="530" font-size="29" font-weight="700" fill="#895820">04  Security and governance</text><text x="795" y="575" font-size="21" fill="#7b674d">Permissions • Data controls</text><text x="795" y="607" font-size="21" fill="#7b674d">Testing • Incident response</text>
+<rect x="300" y="690" width="800" height="110" rx="22" fill="#183657"/>
+<text x="700" y="735" text-anchor="middle" font-size="29" font-weight="700" fill="#fff">05  Commercial outcomes</text><text x="700" y="775" text-anchor="middle" font-size="21" fill="#dce7f2">A real customer • A measurable result • A repeatable sale</text>
+</g>
+</svg>
