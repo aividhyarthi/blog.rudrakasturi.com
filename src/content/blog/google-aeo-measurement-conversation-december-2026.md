@@ -14,9 +14,6 @@ sources:
   - title: "Optimizing your website for generative AI features on Google Search"
     url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
     publisher: "Google Search Central"
-  - title: "Search Console Insights"
-    url: "https://support.google.com/webmasters/answer/163085 ಬಂಧ"
-    publisher: "Google Search Console Help"
 ---
 
 # Google Has Changed the AEO Measurement Conversation: What Website Owners Should Track Now
