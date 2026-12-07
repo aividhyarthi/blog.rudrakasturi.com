@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="t d">
+<title id="t">AI and cryptography: research, risk and response</title><desc id="d">AI can help researchers find software and cryptographic weaknesses. Responsible validation, disclosure, fixes and migration planning help protect systems.</desc>
+<rect width="1400" height="820" fill="#f5f7fa"/>
+<text x="72" y="82" font-family="Arial" font-size="25" font-weight="700" letter-spacing="3" fill="#58677a">SECURITY EXPLAINER</text>
+<text x="72" y="145" font-family="Arial" font-size="48" font-weight="700" fill="#172b45">AI is changing the cryptography debate</text>
+<text x="72" y="192" font-family="Arial" font-size="23" fill="#596a7d">Finding weaknesses faster creates both defensive value and new risks</text>
+<rect x="480" y="255" width="440" height="115" rx="24" fill="#18375b"/>
+<text x="700" y="300" text-anchor="middle" font-family="Arial" font-size="29" font-weight="700" fill="#fff">AI-assisted research</text>
+<text x="700" y="338" text-anchor="middle" font-family="Arial" font-size="19" fill="#dce8f5">Inspect code • test systems • find patterns</text>
+<path d="M700 370 V420 M700 420 H340 V465 M700 420 H1060 V465" stroke="#8da0b5" stroke-width="5" fill="none"/>
+<rect x="90" y="465" width="500" height="125" rx="22" fill="#e5f3eb" stroke="#8cc5a2" stroke-width="2"/>
+<text x="340" y="510" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#205c3a">Defensive opportunity</text>
+<text x="340" y="550" text-anchor="middle" font-family="Arial" font-size="20" fill="#345d48">Find flaws • validate • patch • strengthen</text>
+<rect x="810" y="465" width="500" height="125" rx="22" fill="#fff0e8" stroke="#e2ad8e" stroke-width="2"/>
+<text x="1060" y="510" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#91441f">Misuse risk</text>
+<text x="1060" y="550" text-anchor="middle" font-family="Arial" font-size="20" fill="#80543b">Discover weaknesses • automate harmful activity</text>
+<path d="M340 590 V645 H700 M1060 590 V645 H700 V680" stroke="#8da0b5" stroke-width="5" fill="none"/>
+<rect x="330" y="680" width="740" height="95" rx="20" fill="#18375b"/>
+<text x="700" y="720" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#fff">Responsible response</text>
+<text x="700" y="753" text-anchor="middle" font-family="Arial" font-size="19" fill="#dce8f5">Disclosure • remediation • security review • migration planning</text>
+</svg>
