@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Google AI Search is a conversation across the web</title>
+<desc id="desc">A central AI Search conversation connects five sources: original expertise, multimodal content, social and video platforms, community discussions, and Favorites and Search Profiles.</desc>
+<rect width="1440" height="900" fill="#f6f8fb"/>
+<text x="84" y="92" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#526174" letter-spacing="3">AI SEARCH EXPLAINED</text>
+<text x="84" y="158" font-family="Arial,sans-serif" font-size="54" font-weight="700" fill="#15243a">Search is becoming a conversation</text>
+<text x="84" y="205" font-family="Arial,sans-serif" font-size="25" fill="#526174">Google's five practical ways for brands to participate</text>
+<rect x="500" y="300" width="440" height="155" rx="28" fill="#172f50"/>
+<text x="720" y="363" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" fill="#ffffff">AI Search</text>
+<text x="720" y="407" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#dce8f7">A connected conversation</text>
+<g stroke="#94a8c0" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M610 455 L300 565"/><path d="M720 455 L720 565"/><path d="M830 455 L1140 565"/>
+<path d="M610 455 L470 735"/><path d="M830 455 L970 735"/>
+</g>
+<g>
+<rect x="75" y="555" width="450" height="130" rx="22" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<circle cx="130" cy="620" r="25" fill="#dcecff"/>
+<text x="130" y="629" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#235c9c">1</text>
+<text x="177" y="610" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172f50">Original expertise</text>
+<text x="177" y="648" font-family="Arial,sans-serif" font-size="19" fill="#526174">Tests, evidence and real experience</text>
+<rect x="495" y="555" width="450" height="130" rx="22" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<circle cx="550" cy="620" r="25" fill="#e6f4e9"/>
+<text x="550" y="629" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#277444">2</text>
+<text x="597" y="610" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172f50">Multimodal content</text>
+<text x="597" y="648" font-family="Arial,sans-serif" font-size="19" fill="#526174">Useful images, video and documents</text>
+<rect x="915" y="555" width="450" height="130" rx="22" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<circle cx="970" cy="620" r="25" fill="#fff0d9"/>
+<text x="970" y="629" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#98611b">3</text>
+<text x="1017" y="610" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172f50">Social and video</text>
+<text x="1017" y="648" font-family="Arial,sans-serif" font-size="19" fill="#526174">Platform-native explanations</text>
+<rect x="245" y="725" width="450" height="130" rx="22" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<circle cx="300" cy="790" r="25" fill="#f2e8ff"/>
+<text x="300" y="799" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#7142a1">4</text>
+<text x="347" y="780" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172f50">Community discussions</text>
+<text x="347" y="818" font-family="Arial,sans-serif" font-size="19" fill="#526174">Authentic answers and participation</text>
+<rect x="745" y="725" width="450" height="130" rx="22" fill="#ffffff" stroke="#d6e0eb" stroke-width="3"/>
+<circle cx="800" cy="790" r="25" fill="#ffe7e7"/>
+<text x="800" y="799" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#a43f3f">5</text>
+<text x="847" y="780" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#172f50">Favorites and profiles</text>
+<text x="847" y="818" font-family="Arial,sans-serif" font-size="19" fill="#526174">Make it easy to follow trusted sources</text>
+</g>
+</svg>
