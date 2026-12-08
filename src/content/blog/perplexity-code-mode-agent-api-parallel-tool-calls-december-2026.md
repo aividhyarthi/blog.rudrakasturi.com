@@ -7,7 +7,7 @@ tags: ["Perplexity", "Agent API", "Code Mode", "MCP", "Tool Calling", "AI Develo
 tldr: "Perplexity introduced Code Mode for its Agent API on December 3, 2026. Instead of asking the model to call tools one by one and inspect every intermediate result, the model can write a JavaScript program that runs enabled tools together, processes the outputs and returns the useful result. Perplexity reports a 31% reduction in task cost at xhigh effort on its WANDR test, alongside a score increase from 78.7% to 80.5%. These are vendor-reported benchmark results, not an independent guarantee for every workload."
 sources:
   - title: "Introducing Code Mode in the Agent API"
-    url: "https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api"
+    url: "https://www.perplexity.ai/en-GB/hub/blog/introducing-code-mode-in-the-agent-api"
     publisher: "Perplexity"
     reviewed: "2026-12-08"
   - title: "Perplexity Developers"
