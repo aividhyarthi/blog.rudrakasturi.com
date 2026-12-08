@@ -1,13 +1,13 @@
 ---
 title: "Google Discover Is Aligning More Closely With Search to Fight AI Slop. What Publishers Need to Know"
-date: 2026-12-08T08:10:00+05:30
+date: 2026-12-08T07:30:00+05:30
 description: "A Google Search Central Live presentation in Zurich reportedly showed stronger alignment between Discover and Search signals that target low-quality AI content. Here is what publishers can safely take from it."
 categories: ["Google", "SEO", "Publishing"]
 tags: ["Google Discover", "AI Slop", "Publisher SEO", "E-E-A-T", "Content Quality"]
 tldr: "A December 7 report from Search Engine Roundtable described a slide shown at Google Search Central Live in Zurich. It reportedly said Discover is aligning with Search signals that precisely target AI slop, despite an earlier description of minimal alignment with Search ranking. This is a conference-reported clarification, not a new published algorithm specification. Publishers should focus on original reporting, clear expertise, reliable sourcing, useful images and strong editorial controls rather than trying to reverse-engineer a new Discover formula."
 sources:
   - title: "Google Discover Combats AI Slop & Eligibility Gate"
-    url: "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-40673.html"
+    url: "https://www.seroundtable.com/recap-12-07-2026-42698.html"
     publisher: "Search Engine Roundtable"
     reviewed: "2026-12-08"
   - title: "Google Discover and your website"
