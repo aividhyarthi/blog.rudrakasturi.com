@@ -1,6 +1,6 @@
 ---
 title: "Google Changes Branded Query Classification in Search Console. What SEO Teams Should Do"
-date: 2026-12-08T08:00:00+05:30
+date: 2026-12-08T07:30:00+05:30
 description: "Google's December 5 precision update may reduce branded clicks and impressions in Search Console. Understand what changed, what did not, and how to protect client reporting."
 categories: ["Google", "SEO", "Analytics"]
 tags: ["Google Search Console", "Branded Queries", "SEO Reporting", "Search Analytics", "Brand Search"]
@@ -9,10 +9,6 @@ sources:
   - title: "Data anomalies in Search Console"
     url: "https://support.google.com/webmasters/answer/6211453"
     publisher: "Google Search Console Help"
-    reviewed: "2026-12-08"
-  - title: "Google Search Console precision improvements in branded query classification"
-    url: "https://www.seroundtable.com/google-search-console-precision-improvements-branded-query-classification-40674.html"
-    publisher: "Search Engine Roundtable"
     reviewed: "2026-12-08"
 image: "/images/gsc-branded-query-classification/branded-query-reporting.svg"
 draft: true
