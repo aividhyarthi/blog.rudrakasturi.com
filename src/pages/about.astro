@@ -4,14 +4,14 @@ import { SITE, COMPANIES, YEARS, mailto } from '../config';
 
 const origin = new URL(Astro.site!).origin;
 const personExtra = {
-  jobTitle: 'Global Digital & AI Leader',
-  description: 'Rudra Kasturi has spent 24+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, Snapdeal, BYJU\'s and India Today; founder, educator and advisor.',
+  jobTitle: 'Chief Strategy & AI Growth Architect',
+  description: 'Rudra Kasturi is a C-suite growth and strategy executive (CSO, CGO) with career stints at Yahoo, Amazon, Tencent, Times Group, India Today, Network18 and BYJU\'s. Founder of AI Vidhyarthi; advisor to CRED, Nykaa and Cars24.',
   knowsAbout: ['Search engine optimization', 'Answer engine optimization', 'Generative AI', 'Growth strategy', 'App store optimization'],
   affiliation: COMPANIES.map((c) => ({ '@type': 'Organization', name: c.name, url: c.url })),
 };
 ---
 
-<BaseLayout pageType="AboutPage" personExtra={personExtra} mainEntityId={`${origin}/#rudra`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About', url: '/about/' }]} title="About Rudra Kasturi | Search, AI & Growth Leader" description="Rudra Kasturi: 24+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, BYJU's and India Today. CSO, SVP, founder, educator.">
+<BaseLayout pageType="AboutPage" personExtra={personExtra} mainEntityId={`${origin}/#rudra`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About', url: '/about/' }]} title="About Rudra Kasturi | Search, AI & Growth Leader" description="Rudra Kasturi: Chief Strategy & AI Growth Architect. CSO and CGO with stints at Yahoo, Amazon, Tencent, Times Group, India Today, Network18 and BYJU's. Founder, AI Vidhyarthi. Advisor to CRED, Nykaa and Cars24.">
   <section class="hero on-blue">
     <div class="wrap hero-grid">
       <div>
@@ -22,6 +22,7 @@ const personExtra = {
           Amazon India's search foundation to driving 10X growth at Times Group and leading growth at BYJU's.
           Today I advise leadership teams on where search and AI will move their numbers.
         </p>
+        <p class="lede"><b>Chief Strategy &amp; AI Growth Architect</b> · CSO &amp; CGO · Business Consultant · Founder, AI Vidhyarthi</p>
         <div class="hero-actions">
           <a class="btn btn-mint" href="/work-with-me">Work with me</a>
           <a class="btn btn-ghost" href={mailto}>Email me</a>
@@ -37,12 +38,13 @@ const personExtra = {
   <section class="section">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><strong>500M+</strong><span>users reached</span></div>
-        <div class="stat"><strong>{YEARS}</strong><span>years in digital</span></div>
-        <div class="stat"><strong>4</strong><span>companies founded</span></div>
-        <div class="stat"><strong>3</strong><span>universities taught</span></div>
+        <div class="stat"><strong>500M+</strong><span>peak monthly users managed</span></div>
+        <div class="stat"><strong>$25M+</strong><span>business value created</span></div>
+        <div class="stat"><strong>30+</strong><span>digital units scaled</span></div>
+        <div class="stat"><strong>150+</strong><span>team led (direct and cross-functional)</span></div>
       </div>
-      <p style="margin-top: 28px; font-weight: 700;">Worked with &amp; featured at: Amazon · Yahoo · Google I/O · Times Group · BYJU's · India Today · Tencent</p>
+      <p style="margin-top: 28px; font-weight: 700;">Career built at: Yahoo! · Amazon · Tencent · Times Group / Times Internet · India Today Group · Network18 · BYJU's</p>
+      <p style="margin-top: 8px;"><b>Recognition:</b> Featured at Google I/O for PWA work on ET &amp; Gaana · Google Chrome &amp; Google Assistant Advisory Board Member · Chairman's Award, Times Group</p>
     </div>
   </section>
 
@@ -50,14 +52,43 @@ const personExtra = {
     <div class="wrap">
       <div class="section-head"><p class="label">Track record</p><h2>Every role had a number attached</h2></div>
       <div class="record">
-        <div class="record-row"><div><h3>India Today Group</h3><p class="role">Chief Strategy Officer</p></div><p>Driving AI-first transformation across editorial, distribution and monetisation. Building new revenue streams and restructuring digital infrastructure for scale.</p></div>
-        <div class="record-row"><div><h3>Times Internet</h3><p class="role">VP &amp; Head of Audience Growth</p></div><p>Led the largest SEO and audience growth transformation in the company's history. Scaled multiple properties to category-leading positions across comScore rankings.</p></div>
-        <div class="record-row"><div><h3>BYJU's</h3><p class="role">Senior Vice President, Growth</p></div><p>Led growth across India and international markets during the peak scale phase. Owned acquisition, retention and expansion strategy.</p></div>
-        <div class="record-row"><div><h3>Snapdeal</h3><p class="role">SEO Director</p></div><p>Led organic search strategy during hypergrowth, building scalable SEO systems for one of India's top e-commerce platforms.</p></div>
-        <div class="record-row"><div><h3>Amazon India</h3><p class="role">SEO Head</p></div><p>Built Amazon India's organic search presence from the ground up, establishing foundational SEO infrastructure at scale.</p></div>
-        <div class="record-row"><div><h3>Yahoo</h3><p class="role">SEO Head, India, SE Asia &amp; Middle East</p></div><p>Led search strategy across three regions, driving visibility and growth for one of the internet's defining platforms.</p></div>
+        <div class="record-row"><div><h3>Times Internet</h3><p class="role">Chief Strategy Advisor, AI &amp; Growth · Mar 2025 – Present</p></div><p>Leading AI transformation across the Times Internet portfolio: newsroom automation, AI-powered SEO, personalised paywalls, recommendation systems and multilingual content workflows. Building end-to-end AI systems across editorial, product, search and revenue.</p></div>
+        <div class="record-row"><div><h3>India Today Group</h3><p class="role">Chief Strategy Officer (CSO) · Mar 2024 – Feb 2025</p></div><p>Built content and growth initiatives to expand market share and revenue across India Today and Aaj Tak digital businesses, in India and globally.</p></div>
+        <div class="record-row"><div><h3>Times Group (Bennett, Coleman &amp; Co.)</h3><p class="role">Chief Growth Officer (CGO) · Jan 2023 – Jan 2024</p></div><p>Business Head for Digital Innovations, driving growth across the group's digital portfolio. Built and led the group's AI Labs function to automate content production and analytics.</p></div>
+        <div class="record-row"><div><h3>BYJU'S Group (BYJU'S, WhiteHat Jr, Osmo)</h3><p class="role">SVP, Global Growth · Sep 2021 – Jan 2023</p></div><p>Built the international growth architecture behind BYJU'S expansion into 12 global markets. Cut customer acquisition cost by 25% while growing the organic share of revenue significantly.</p></div>
+        <div class="record-row"><div><h3>Times Internet</h3><p class="role">VP &amp; Business Head, Growth · Aug 2016 – Sep 2021</p></div><p>Moved from AVP and SEO Head to VP and Business Head for Organic Growth and New Content Initiatives. Owned SEO and organic growth for 20+ flagship properties (Times of India, Times Now, Navbharat Times, GadgetsNow, ET, Gaana and more) and grew SEO traffic 250 to 600% across the portfolio. Took Navbharat Times to 10x user growth and GadgetsNow to 11x in users and sessions, ranking No. 2 in comScore. Forged monetisation partnerships with Google and Microsoft.</p></div>
+        <div class="record-row"><div><h3>Snapdeal Group (Snapdeal, FreeCharge, Exclusively, Shopo)</h3><p class="role">Group Growth Head (SEO Director / AVP) · Feb 2015 – Jul 2016</p></div><p>Oversaw organic visibility and search systems across the group's sites. Reduced marketing dependency by 30% through integrated content and performance frameworks.</p></div>
+        <div class="record-row"><div><h3>Amazon India</h3><p class="role">Growth Head, Amazon.in &amp; Junglee.com · Oct 2012 – Jan 2015</p></div><p>Owned India's launch-to-purchase organic growth strategy, scaling millions of new users in the first year. Designed India's first vernacular, trust-led acquisition framework, later adopted as a model across the organisation.</p></div>
+        <div class="record-row"><div><h3>Yahoo!</h3><p class="role">Head, Audience Growth, APAC &amp; MENA · Jan 2007 – Oct 2012</p></div><p>Directed regional growth across 9 countries in India, South-East Asia and the Middle East. Delivered 3x audience expansion and established India as Yahoo!'s APAC growth hub.</p></div>
       </div>
-      <p class="advisory"><b>Advisory and consulting:</b> Tencent Group (growth consultant), CRED (advisor), Antler India (growth advisor), Haptik Group (advisor), Tasva, Aditya Birla (consultant).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Advisory &amp; consulting</p><h2>Who I advise today</h2></div>
+      <div class="cols-3">
+        <div class="col"><h3>CRED</h3><p>Strategy &amp; Growth Advisor. Organic and referral-led acquisition playbooks.</p></div>
+        <div class="col"><h3>Nykaa</h3><p>AI Strategy Advisor. AEO and AI visibility across ChatGPT, Gemini and AI Overviews.</p></div>
+        <div class="col"><h3>Cars24 Group</h3><p>Strategic Advisor. Building growth and driving AI across Cars24 Group sites, including Team BHP.</p></div>
+        <div class="col"><h3>Tencent (Joox)</h3><p>Growth Partner, South-East Asia, for Joox new initiatives.</p></div>
+        <div class="col"><h3>Antler India</h3><p>Growth Advisor. Mentoring portfolio founders on AI adoption, product-market fit and zero-to-one growth.</p></div>
+        <div class="col"><h3>Times Internet</h3><p>Chief Strategy Advisor. AI-led growth and content transformation (current stint).</p></div>
+      </div>
+      <h3 style="margin: 40px 0 12px;">Ventures and earlier engagements</h3>
+      <ul class="advisory-list">
+        <li><b>AI Vidhyarthi</b>, Founder &amp; CEO. Grassroots AI-literacy initiative for Tier 2 and 3 India; 2,000+ learners in year one.</li>
+        <li><b>Best Fresh Fries</b>, Co-Founder (exited, Sep 2021 – Jan 2024). Built and exited India's first premium fries QSR within two years, profitably.</li>
+        <li><b>Scale Climate Action</b>, Co-Founder (May 2023 – Jun 2024). Global initiative connecting individuals and organisations to climate projects.</li>
+        <li><b>Network18</b> (CNN-News18, News18 Vernacular), Strategy Consultant, Video (Jun – Oct 2025).</li>
+        <li><b>Sportskeeda</b> (Nazara Group), Strategic Advisor, Global Audience Growth (Jun – Nov 2025). Grew international audience and doubled international ad revenue.</li>
+        <li><b>Pickyourtrail</b>, Strategy &amp; Growth Advisor (Dec 2023 – Sep 2024). Designed hybrid travel discovery and booking funnels.</li>
+        <li><b>Interakt</b>, Growth Advisor (Apr 2021 – Mar 2023). Scaled WhatsApp-led SaaS adoption and SMB pipeline.</li>
+        <li><b>WhiteHat Jr</b>, Growth Advisory (Jan – Mar 2021).</li>
+        <li><b>Earthiness</b>, Partner, Digital Growth &amp; Brand Strategy (Jun 2023 – May 2024). Ayurvedic skincare line; digital commerce and GCC market entry.</li>
+      </ul>
+      <p class="advisory">Earlier advisory also included Haptik Group, Tasva and Aditya Birla.</p>
     </div>
   </section>
 

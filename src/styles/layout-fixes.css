@@ -39,3 +39,7 @@
   .lead-grid > .top-stories { align-self: stretch; }
   .top-promos { position: sticky; top: 84px; }
 }
+
+/* About: ventures list */
+.advisory-list { list-style: disc; padding-left: 1.2em; display: grid; gap: 10px; }
+.advisory-list li { line-height: 1.55; }
