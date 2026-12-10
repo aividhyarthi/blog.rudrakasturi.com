@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780">
+  <rect width="1200" height="780" fill="#f5f7fb"/>
+  <text x="40" y="50" font-family="Arial" font-size="28" font-weight="bold" fill="#17243a">What a Single ChatGPT Query Actually Costs</text>
+  <text x="40" y="78" font-family="Arial" font-size="15" fill="#50607a">OpenAI's July 2026 sample, measured across real traffic — not a hypothetical model</text>
+
+  <!-- Electricity panel -->
+  <rect x="40" y="110" width="540" height="300" rx="14" fill="#dce8ff"/>
+  <text x="65" y="145" font-family="Arial" font-size="20" font-weight="bold" fill="#17243a">Electricity per query</text>
+  <text x="65" y="195" font-family="Arial" font-size="15" fill="#1f3a66">Median</text>
+  <text x="300" y="195" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">0.33 Wh</text>
+  <text x="440" y="195" font-family="Arial" font-size="13" fill="#50607a">~15 sec of TV</text>
+  <text x="65" y="235" font-family="Arial" font-size="15" fill="#1f3a66">Average</text>
+  <text x="300" y="235" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">2.9 Wh</text>
+  <text x="440" y="235" font-family="Arial" font-size="13" fill="#50607a">~2 min of TV</text>
+  <text x="65" y="275" font-family="Arial" font-size="15" fill="#1f3a66">90th percentile</text>
+  <text x="300" y="275" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">2.7 Wh</text>
+  <text x="440" y="275" font-family="Arial" font-size="13" fill="#50607a">~2 min of TV</text>
+  <line x1="65" y1="300" x2="555" y2="300" stroke="#b7c9ef" stroke-width="1"/>
+  <text x="65" y="335" font-family="Arial" font-size="14" fill="#1f3a66">1 min of a 1,000W microwave =</text>
+  <text x="65" y="360" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">51 median queries, or ~6 average queries</text>
+  <text x="65" y="390" font-family="Arial" font-size="13" fill="#50607a">Source: OpenAI, "How much water and electricity does AI use?", Dec 9, 2026</text>
+
+  <!-- Water panel -->
+  <rect x="620" y="110" width="540" height="300" rx="14" fill="#d8f0e5"/>
+  <text x="645" y="145" font-family="Arial" font-size="20" font-weight="bold" fill="#17243a">Water at the data center</text>
+  <text x="645" y="195" font-family="Arial" font-size="15" fill="#1b5e3f">Median</text>
+  <text x="880" y="195" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">0.002 mL</text>
+  <text x="1010" y="195" font-family="Arial" font-size="13" fill="#50607a">a sesame-seed drop</text>
+  <text x="645" y="235" font-family="Arial" font-size="15" fill="#1b5e3f">Average</text>
+  <text x="880" y="235" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">0.97 mL</text>
+  <text x="1010" y="235" font-family="Arial" font-size="13" fill="#50607a">~1/5 teaspoon</text>
+  <text x="645" y="275" font-family="Arial" font-size="15" fill="#1b5e3f">90th percentile</text>
+  <text x="880" y="275" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">1.0 mL</text>
+  <text x="1010" y="275" font-family="Arial" font-size="13" fill="#50607a">~1/5 teaspoon</text>
+  <line x1="645" y1="300" x2="1135" y2="300" stroke="#a8d9bf" stroke-width="1"/>
+  <text x="645" y="335" font-family="Arial" font-size="14" fill="#1b5e3f">A half-liter bottle of water =</text>
+  <text x="645" y="360" font-family="Arial" font-size="15" font-weight="bold" fill="#17243a">~250,000 median queries, or 500 at p90</text>
+  <text x="645" y="390" font-family="Arial" font-size="13" fill="#50607a">Water for generating the electricity (US-only) is separate and larger: ~11 mL avg</text>
+
+  <!-- Scale panel -->
+  <rect x="40" y="440" width="1120" height="180" rx="14" fill="#fce9d7"/>
+  <text x="65" y="475" font-family="Arial" font-size="20" font-weight="bold" fill="#17243a">Why the "bottle of water per email" claim doesn't hold up</text>
+  <text x="65" y="510" font-family="Arial" font-size="15" fill="#5c3b1e">Early public estimates assumed a 100-word email cost a full bottle of water and a 5-second AI video</text>
+  <text x="65" y="535" font-family="Arial" font-size="15" fill="#5c3b1e">cost an hour of microwave use. OpenAI's own July 2026 measurement, using real request logs across</text>
+  <text x="65" y="560" font-family="Arial" font-size="15" fill="#5c3b1e">roughly a quarter of its inference capacity, puts the median query closer to a sesame-seed drop of water</text>
+  <text x="65" y="585" font-family="Arial" font-size="15" fill="#5c3b1e">and 15 seconds of a TV running — three to five orders of magnitude below the viral numbers.</text>
+
+  <!-- Efficiency bar -->
+  <rect x="40" y="650" width="1120" height="100" rx="14" fill="#17243a"/>
+  <text x="65" y="685" font-family="Arial" font-size="16" fill="#ffffff" font-weight="bold">March → July 2026, same company, same model family:</text>
+  <text x="65" y="715" font-family="Arial" font-size="16" fill="#ffffff">Average electricity per query fell 27%. Average water per query fell 49%. Each query carried more tokens, not fewer.</text>
+</svg>
