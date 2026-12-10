@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640"><rect width="1200" height="640" fill="#f5f7fb"/><text x="70" y="70" font-family="Arial" font-size="32" font-weight="700" fill="#17243a">ChatGPT's commerce funnel, today</text><text x="70" y="106" font-family="Arial" font-size="19" fill="#526078">And the two points where a brand can win back the sale</text>
+
+<rect x="70" y="150" width="260" height="140" rx="20" fill="#dce8ff"/><text x="200" y="200" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#18345f">Shopper asks</text><text x="200" y="230" text-anchor="middle" font-family="Arial" font-size="17" fill="#18345f">ChatGPT for a</text><text x="200" y="255" text-anchor="middle" font-family="Arial" font-size="17" fill="#18345f">product recommendation</text>
+
+<path d="M330 220H410" stroke="#64748b" stroke-width="5" fill="none"/><path d="M395 205L413 220L395 235" stroke="#64748b" stroke-width="5" fill="none"/>
+
+<rect x="420" y="150" width="260" height="140" rx="20" fill="#fce9d7"/><text x="550" y="200" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#75401d">"Shop at" button</text><text x="550" y="230" text-anchor="middle" font-family="Arial" font-size="17" fill="#75401d">Default: big-box retailer</text><text x="550" y="255" text-anchor="middle" font-family="Arial" font-size="15" fill="#8a5425">(Best Buy, Walmart, Target)</text>
+
+<path d="M680 220H760" stroke="#64748b" stroke-width="5" fill="none"/><path d="M745 205L763 220L745 235" stroke="#64748b" stroke-width="5" fill="none"/>
+
+<rect x="770" y="150" width="260" height="140" rx="20" fill="#d8f0e5"/><text x="900" y="195" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#15533c">83% more revenue</text><text x="900" y="225" text-anchor="middle" font-family="Arial" font-size="17" fill="#15533c">per visit vs. average</text><text x="900" y="255" text-anchor="middle" font-family="Arial" font-size="15" fill="#1c6b4c">traffic (Adobe, Sept data)</text>
+
+<rect x="140" y="350" width="440" height="130" rx="20" fill="#17243a"/><text x="360" y="395" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#ffffff">Win-back point #1</text><text x="360" y="425" text-anchor="middle" font-family="Arial" font-size="17" fill="#cbd5f0">Fix your retailer listing so</text><text x="360" y="450" text-anchor="middle" font-family="Arial" font-size="17" fill="#cbd5f0">ChatGPT can point to YOUR page</text>
+
+<rect x="620" y="350" width="440" height="130" rx="20" fill="#17243a"/><text x="840" y="395" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#ffffff">Win-back point #2</text><text x="840" y="425" text-anchor="middle" font-family="Arial" font-size="17" fill="#cbd5f0">Set up ChatGPT Wallet / agentic</text><text x="840" y="450" text-anchor="middle" font-family="Arial" font-size="17" fill="#cbd5f0">checkout before competitors do</text>
+
+<path d="M360 290V350" stroke="#64748b" stroke-width="5" fill="none" stroke-dasharray="6,6"/><path d="M840 290V350" stroke="#64748b" stroke-width="5" fill="none" stroke-dasharray="6,6"/>
+
+<rect x="330" y="530" width="540" height="70" rx="16" fill="#eef2ff"/><text x="600" y="572" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#17243a">2.3 AI-referred visits per 100 organic visits, and rising</text></svg>
