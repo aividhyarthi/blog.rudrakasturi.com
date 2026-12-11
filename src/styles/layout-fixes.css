@@ -1,5 +1,5 @@
 /* Anything marked hidden stays hidden, whatever its display style. */
-.install-bar[hidden], .app-chip[hidden], .btn-pill[hidden], .floater[hidden], .drawer-scrim[hidden], [data-push-li][hidden] { display: none !important; }
+.install-bar[hidden], .push-sheet[hidden], .app-chip[hidden], .btn-pill[hidden], .floater[hidden], .drawer-scrim[hidden], [data-push-li][hidden] { display: none !important; }
 
 /* Homepage lead: third-party units (for example AdSense auto-placed "Discover more" boxes) must never widen
    the lead column, squeeze "Top stories" or push the headline out of view. */
@@ -169,3 +169,13 @@
 
 /* In-text links added automatically */
 .prose a.in-link { text-decoration-color: rgba(35, 64, 245, .45); text-underline-offset: 3px; }
+
+/* Installed app: notification ask */
+.push-sheet { position: fixed; left: 12px; right: 12px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 70; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px; background: #fff; color: #111; border: 1px solid #e5e5e5; border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,.18); max-width: 460px; margin: 0 auto; }
+.push-sheet img { border-radius: 10px; border: 1px solid #eee; }
+.push-sheet-txt { flex: 1; min-width: 180px; display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
+.push-sheet-txt span { color: #555; font-size: 13px; }
+.push-sheet-btns { display: flex; gap: 8px; width: 100%; }
+.push-sheet-btns button { flex: 1; padding: 11px; border-radius: 10px; font-weight: 700; font-size: 15px; cursor: pointer; border: 1px solid #111; }
+.push-yes { background: #111; color: #fff; }
+.push-no { background: #fff; color: #111; }
