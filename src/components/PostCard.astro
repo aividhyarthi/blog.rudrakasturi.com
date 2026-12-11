@@ -7,7 +7,7 @@ const topic = topicOf(post);
 
 <article class={`card ${topicColor(topic.slug)}`}>
   <a href={`/${post.slug}/`} class="card-img" tabindex="-1" aria-hidden="true">
-    <img src={coverUrl(post)} alt="" loading="lazy" width="1200" height="630" />
+    <img src={coverUrl(post)} alt={post.data.title} loading="lazy" width="1200" height="630" />
   </a>
   <p class="entry-kicker"><a href={`/category/${topic.slug}/`}>{topic.name}</a><span>{formatDate(post.data.date)}</span></p>
   <h3><a href={`/${post.slug}/`}>{post.data.title}</a></h3>

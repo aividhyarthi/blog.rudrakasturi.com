@@ -19,6 +19,6 @@ const when = post.data.date.toLocaleDateString('en-US', { month: 'short', day: '
     <p class="entry-meta">{readingTime(post)} min read</p>
   </div>
   <a href={`/${post.slug}/`} class="entry-thumb" tabindex="-1" aria-hidden="true">
-    <img src={coverUrl(post)} alt="" loading="lazy" width="1200" height="630" />
+    <img src={coverUrl(post)} alt={post.data.title} loading="lazy" width="1200" height="630" />
   </a>
 </article>

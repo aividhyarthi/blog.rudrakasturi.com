@@ -1,3 +1,6 @@
+/* Anything marked hidden stays hidden, whatever its display style. */
+.install-bar[hidden], .app-chip[hidden], .btn-pill[hidden], .floater[hidden], .drawer-scrim[hidden], [data-push-li][hidden] { display: none !important; }
+
 /* Homepage lead: third-party units (for example AdSense auto-placed "Discover more" boxes) must never widen
    the lead column, squeeze "Top stories" or push the headline out of view. */
 @media (min-width: 901px) {
@@ -39,3 +42,91 @@
   .lead-grid > .top-stories { align-self: stretch; }
   .top-promos { position: sticky; top: 84px; }
 }
+
+/* =========================================================================
+   Mobile header, drawer, topic strip, floater, install bar (TOI-style)
+   ========================================================================= */
+.burger, .m-cta { display: none; }
+.cat-strip { display: none; }
+.burger { width: 40px; height: 40px; border: 0; background: none; padding: 9px 8px; cursor: pointer; flex-direction: column; justify-content: space-between; border-radius: 8px; }
+.burger span { display: block; height: 2.5px; background: var(--ink); border-radius: 2px; }
+.burger:hover { background: var(--sky, #eef2ff); }
+
+@media (max-width: 900px) {
+  .masthead { position: sticky; top: 0; }
+  .masthead-in { flex-wrap: nowrap; min-height: 56px; gap: 10px; }
+  .masthead .nav { display: none; }
+  .burger { display: flex; flex: 0 0 auto; }
+  .masthead .brand { flex: 1 1 auto; font-size: 1.12rem; white-space: nowrap; }
+  .m-cta { display: inline-block; background: var(--cobalt); color: #fff; font-weight: 700; font-size: .82rem; padding: 8px 12px; border-radius: 8px; text-decoration: none; white-space: nowrap; }
+  .cat-strip { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; padding: 0 16px; border-top: 1px solid var(--line); background: #fff; -webkit-overflow-scrolling: touch; }
+  .cat-strip::-webkit-scrollbar { display: none; }
+  .cat-strip a { flex: 0 0 auto; padding: 11px 0 9px; font-weight: 600; font-size: .92rem; color: var(--text); text-decoration: none; border-bottom: 3px solid transparent; }
+  .cat-strip a.active { color: var(--ink); border-bottom-color: var(--orange); }
+}
+
+.drawer-lock, .drawer-lock body { overflow: hidden; }
+.drawer-scrim { position: fixed; inset: 0; background: rgba(11, 16, 48, .45); z-index: 90; }
+.drawer { position: fixed; top: 0; left: 0; bottom: 0; width: min(340px, 86vw); background: #fff; z-index: 91; transform: translateX(-102%); transition: transform .28s ease; display: flex; flex-direction: column; box-shadow: 8px 0 40px rgba(11, 16, 48, .25); visibility: hidden; }
+.drawer.open { transform: none; visibility: visible; }
+.drawer-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.drawer-close { width: 38px; height: 38px; border: 0; background: none; font-size: 1.8rem; line-height: 1; cursor: pointer; border-radius: 50%; color: var(--ink); }
+.drawer-close:hover { background: var(--sky, #eef2ff); }
+.drawer-welcome { display: flex; gap: 12px; align-items: center; padding: 14px 16px; background: #f5f7ff; border-bottom: 1px solid var(--line); }
+.drawer-welcome img { border-radius: 50%; object-fit: cover; width: 44px; height: 44px; }
+.drawer-welcome b { display: block; font-size: .92rem; color: var(--ink); }
+.drawer-welcome small { color: var(--soft); font-size: .78rem; }
+.drawer-list { list-style: none; margin: 0; padding: 6px 0; overflow-y: auto; flex: 1; }
+.drawer-list a, .drawer-list button { display: flex; align-items: center; gap: 14px; width: 100%; padding: 12px 18px; font: inherit; font-weight: 600; font-size: .98rem; color: var(--ink); text-decoration: none; background: none; border: 0; cursor: pointer; text-align: left; }
+.drawer-list a:hover, .drawer-list button:hover { background: #f5f7ff; }
+.drawer-list a.on { color: var(--cobalt); background: #eef2ff; }
+.drawer-sep { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 6px; }
+.d-ico { width: 22px; text-align: center; font-size: 1.05rem; color: var(--soft); }
+.d-dot { width: 10px; height: 10px; border-radius: 50%; margin: 0 6px; flex: 0 0 auto; }
+.drawer-foot { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: linear-gradient(90deg, #fff0ea, #eef2ff); font-weight: 700; color: var(--ink); font-size: .92rem; }
+.drawer-foot span { flex: 1; }
+.btn-pill { border: 0; background: var(--orange, #ff5a1f); color: #fff; font: inherit; font-weight: 700; font-size: .86rem; padding: 9px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.drawer-foot .btn-pill + .btn-pill { background: var(--cobalt); }
+@media (prefers-reduced-motion: reduce) { .drawer { transition: none; } }
+
+/* Floating promo tab on the right edge, like a news app's "Money" floater */
+.floater { position: fixed; right: 0; top: 42%; z-index: 55; transform: translateX(110%); transition: transform .35s ease; }
+.floater.show { transform: none; }
+.floater-link { display: grid; gap: 2px; width: 150px; padding: 12px 14px 12px 16px; background: linear-gradient(135deg, #2540f5, #7b3df0); color: #fff; text-decoration: none; border-radius: 14px 0 0 14px; box-shadow: -6px 10px 30px rgba(37, 64, 245, .35); }
+.floater-tag { justify-self: start; background: #fff; color: #2540f5; font-size: .64rem; font-weight: 800; letter-spacing: .06em; padding: 2px 7px; border-radius: 999px; }
+.floater-link b { font-size: .98rem; line-height: 1.2; }
+.floater-link small { font-size: .74rem; line-height: 1.3; opacity: .92; }
+.floater-x { position: absolute; top: -9px; left: -9px; width: 24px; height: 24px; border-radius: 50%; border: 2px solid #fff; background: var(--ink); color: #fff; font-size: .95rem; line-height: 1; cursor: pointer; }
+@media (max-width: 760px) {
+  .floater { top: auto; bottom: 150px; }
+  .floater-link { width: 116px; padding: 9px 10px 9px 12px; }
+  .floater-link small { display: none; }
+  .floater-link b { font-size: .86rem; }
+}
+@media (prefers-reduced-motion: reduce) { .floater { transition: none; } }
+
+/* Install bar (phones) */
+.install-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 58; display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: linear-gradient(90deg, #fff0ea, #fff); border-top: 1px solid var(--line); box-shadow: 0 -6px 24px rgba(11, 16, 48, .12); transition: transform .3s ease; }
+.install-bar.tucked { transform: translateY(110%); }
+.install-bar img { border-radius: 9px; }
+.install-bar span { flex: 1; line-height: 1.2; }
+.install-bar b { display: block; font-size: .92rem; color: var(--ink); }
+.install-bar small { font-size: .78rem; color: var(--soft); }
+.install-x { border: 0; background: none; font-size: 1.5rem; color: var(--soft); cursor: pointer; padding: 0 4px; }
+
+/* Under the article image: preferred source + app chips */
+.post-hero { margin-bottom: 0; }
+.hero-actions-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 4px; }
+.pref-src { display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 10px; background: #fdeeee; border: 1px solid #f6caca; color: var(--ink); font-size: .88rem; font-weight: 600; text-decoration: none; }
+.pref-src:hover { background: #fbe1e1; }
+.app-chip { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; border: 0; background: #e11d2a; color: #fff; font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
+.app-chip-bell { background: var(--cobalt); }
+@media (max-width: 480px) { .pref-src { font-size: .8rem; padding: 8px 10px; } }
+
+/* In-article "Also read" box */
+.prose .also-read { margin: 1.6em 0; padding: 14px 18px; border-left: 4px solid var(--orange); background: #fff7f3; border-radius: 0 12px 12px 0; }
+.prose .also-read-label { margin: 0 0 6px; font-family: var(--sans); font-size: .74rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); }
+.prose .also-read ul { margin: 0; padding-left: 1.1em; }
+.prose .also-read li { margin: 4px 0; font-family: var(--sans); font-size: .98rem; font-weight: 700; line-height: 1.35; }
+.prose .also-read a { color: var(--ink); text-decoration: none; }
+.prose .also-read a:hover { color: var(--cobalt); text-decoration: underline; }

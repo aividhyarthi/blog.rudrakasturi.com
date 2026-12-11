@@ -80,9 +80,19 @@ export const AUTHORS: Author[] = [
     skin: '#a56a45', hair: '#2b1a10', shirt: '#14213d', bg: '#d9ecff', style: 'bald', beard: true },
 ];
 
+// Explainers are published under Rudra's own name. A post counts as an explainer when any of its
+// categories or tags contains "Explainer" (e.g. "Explainers"). Every other post keeps its AI contributor.
+export const RUDRA: Author = {
+  slug: 'rudra-kasturi', name: 'Rudra Kasturi', role: 'Founder, Rudra Kasturi Inc. · 24+ years in search', topics: [],
+  bio: 'Rudra Kasturi has spent 24+ years in search and growth, with senior roles at Amazon, Yahoo, Times Internet, India Today and BYJU\'s. He writes about SEO, AEO and AI search.',
+  knows: ['SEO', 'Answer engine optimization', 'AI search', 'App store optimization', 'Growth strategy'],
+  interests: [], beyondDesk: [],
+  skin: '', hair: '', shirt: '', bg: '', style: 'short',
+};
+
 // Authors with no photo yet; they keep the illustrated avatar until one is supplied.
 export const NO_PHOTO = ['elena-petrova', 'marcus-bell'];
-export const avatarPath = (slug: string) => (NO_PHOTO.includes(slug) ? `/authors/${slug}.svg` : `/images/authors/${slug}.jpg`);
+export const avatarPath = (slug: string) => slug === RUDRA.slug ? '/images/rudra-googleio.jpeg' : (NO_PHOTO.includes(slug) ? `/authors/${slug}.svg` : `/images/authors/${slug}.jpg`);
 
 export const authorBySlug = (slug: string) => AUTHORS.find((a) => a.slug === slug)!;
 
@@ -97,7 +107,13 @@ function hash(s: string): number {
 }
 
 // Each article gets one author from the desk that covers its main topic (stable between builds).
+export const isExplainer = (post: Post) =>
+  [...post.data.categories, ...post.data.tags].some((t) => /explainer/i.test(t));
+
 export function authorOf(post: Post): Author {
+  return isExplainer(post) ? RUDRA : personaOf(post);
+}
+export function personaOf(post: Post): Author {
   const pool = authorsForTopic(topicOf(post).slug);
   const list = pool.length ? pool : AUTHORS;
   return list[hash(post.slug) % list.length];

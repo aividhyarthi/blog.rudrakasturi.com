@@ -45,7 +45,7 @@ const home = [
     <div class="wrap lead-grid">
       <article class={`lead ${topicColor(topicOf(featured).slug)}`}>
         <a class="lead-img" href={`/${featured.slug}/`} tabindex="-1" aria-hidden="true">
-          <img src={coverUrl(featured)} alt="" width="1200" height="630" fetchpriority="high" />
+          <img src={coverUrl(featured)} alt={featured.data.title} width="1200" height="630" fetchpriority="high" />
         </a>
         <p class="entry-kicker"><a href={`/category/${topicOf(featured).slug}/`}>{topicOf(featured).name}</a><span>{formatDate(featured.data.date)}</span></p>
         <h2><a href={`/${featured.slug}/`}>{featured.data.title}</a></h2>
@@ -62,7 +62,7 @@ const home = [
         <div class="home-tab-panel" id="panel-latest">
           {latestTab.map((p) => (
             <article class={`top-row ${topicColor(topicOf(p).slug)}`}>
-              <a href={`/${p.slug}/`} class="top-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt="" loading="lazy" width="1200" height="630" /></a>
+              <a href={`/${p.slug}/`} class="top-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt={p.data.title} loading="lazy" width="1200" height="630" /></a>
               <div>
                 <p class="entry-kicker"><a href={`/category/${topicOf(p).slug}/`}>{topicOf(p).name}</a><span>{formatDate(p.data.date)}</span></p>
                 <h3><a href={`/${p.slug}/`}>{p.data.title}</a></h3>
@@ -73,7 +73,7 @@ const home = [
         <div class="home-tab-panel" id="panel-top">
           {topStoriesTab.map((p) => (
             <article class={`top-row ${topicColor(topicOf(p).slug)}`}>
-              <a href={`/${p.slug}/`} class="top-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt="" loading="lazy" width="1200" height="630" /></a>
+              <a href={`/${p.slug}/`} class="top-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt={p.data.title} loading="lazy" width="1200" height="630" /></a>
               <div>
                 <p class="entry-kicker"><a href={`/category/${topicOf(p).slug}/`}>{topicOf(p).name}</a><span>{formatDate(p.data.date)}</span></p>
                 <h3><a href={`/${p.slug}/`}>{p.data.title}</a></h3>

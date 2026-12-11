@@ -16,7 +16,7 @@ const tool = TOOLS.find((t) => t.name === 'AppRankr')!;
       {APPRANKR_POSTS.map((p) => (
         <article class="card c1">
           <a href={utm(p.url, 'blog-card')} class="card-img" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src={`/covers/ext-${p.id}.svg`} alt="" loading="lazy" width="1200" height="630" />
+            <img src={`/covers/ext-${p.id}.svg`} alt={p.title} loading="lazy" width="1200" height="630" />
           </a>
           <p class="entry-kicker"><a href={utm(tool.url, 'blog-card')} rel="noopener">AppRankr Blog</a></p>
           <h3><a href={utm(p.url, 'blog-card')} rel="noopener">{p.title}</a></h3>

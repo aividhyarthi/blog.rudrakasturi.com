@@ -1,0 +1,156 @@
+---
+// Site-wide extras, modelled on big news apps (TOI style):
+//  - mobile slide-out menu (drawer) opened from the hamburger in the header
+//  - a small floating promo tab on the right edge (dismissible)
+//  - an "Install the app" bar at the bottom on phones (only when the browser can install the site)
+//  - "Get alerts" push notifications through OneSignal, once PUSH is switched on in config.ts
+import { SECTIONS } from '../lib/posts';
+import { TOOLS, PUSH, NEWSLETTER, utm } from '../config';
+const audit = TOOLS.find((t) => t.name === 'AIPageAudit');
+const path = Astro.url.pathname;
+const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0f9d6b', google: '#ff5a1f', youtube: '#e11d48', forums: '#14213d' };
+---
+
+<div class="drawer-scrim" id="drawer-scrim" hidden></div>
+<nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+  <div class="drawer-head">
+    <a href="/" class="brand">Rudra Kasturi <em>Inc.</em></a>
+    <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu">&times;</button>
+  </div>
+  <div class="drawer-welcome">
+    <img src="/images/rudra-googleio.jpeg" alt="Rudra Kasturi" width="44" height="44" loading="lazy" />
+    <div>
+      <b>SEO, AEO &amp; AI search, explained</b>
+      <small>24+ years in search · ex-Amazon, Yahoo, Times</small>
+    </div>
+  </div>
+  <ul class="drawer-list">
+    <li><a href="/" class:list={[{ on: path === '/' }]}><span class="d-ico">⌂</span>Home</a></li>
+    <li><a href="/blog/" class:list={[{ on: path.startsWith('/blog') }]}><span class="d-ico">☰</span>Latest articles</a></li>
+    {SECTIONS.map((s) => (
+      <li><a href={`/category/${s.slug}/`} class:list={[{ on: path.startsWith(`/category/${s.slug}/`) }]}><span class="d-dot" style={`background:${dots[s.slug] ?? '#2540f5'}`}></span>{s.name}</a></li>
+    ))}
+    <li class="drawer-sep"><a href="/ai-seo-gpt-by-rudra-kasturi/"><span class="d-ico">✦</span>AI SEO GPT</a></li>
+    {TOOLS.map((t) => <li><a href={utm(t.url, 'drawer')} rel="noopener"><span class="d-ico">↗</span>{t.name}</a></li>)}
+    <li class="drawer-sep"><a href="/about/"><span class="d-ico">☺</span>About Rudra</a></li>
+    <li><a href="/work-with-me/"><span class="d-ico">✉</span>Work with me</a></li>
+    <li><a href="/contact/"><span class="d-ico">☎</span>Contact</a></li>
+    <li data-push-li hidden><button type="button" data-push-subscribe><span class="d-ico">🔔</span>Get new-post alerts</button></li>
+  </ul>
+  <div class="drawer-foot">
+    <span>Stay updated with Rudra</span>
+    <button type="button" class="btn-pill" data-open-install hidden>Get App</button>
+    {NEWSLETTER.enabled && <button type="button" class="btn-pill" data-open-newsletter>Subscribe</button>}
+  </div>
+</nav>
+
+{audit && (
+  <aside class="floater" id="floater" hidden>
+    <a href={utm(audit.url, 'floater')} rel="noopener" class="floater-link">
+      <span class="floater-tag">FREE</span>
+      <b>AI Page Audit</b>
+      <small>Is your page ready for AI answers?</small>
+    </a>
+    <button type="button" class="floater-x" aria-label="Hide">&times;</button>
+  </aside>
+)}
+
+<div class="install-bar" id="install-bar" hidden>
+  <img src="/icon-192.png" alt="" width="36" height="36" />
+  <span><b>Rudra Kasturi</b><small>Install the app for quick access</small></span>
+  <button type="button" class="btn-pill" data-open-install>Get App</button>
+  <button type="button" class="install-x" aria-label="Close">&times;</button>
+</div>
+
+{PUSH.enabled && PUSH.oneSignalAppId && (
+  <>
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+    <script is:inline define:vars={{ appId: PUSH.oneSignalAppId }}>
+      window.OneSignalDeferred = window.OneSignalDeferred || [];
+      OneSignalDeferred.push(async function (OneSignal) {
+        // Own folder and scope so it never clashes with the site's /sw.js (install support).
+        await OneSignal.init({ appId: appId, serviceWorkerPath: 'push/OneSignalSDKWorker.js', serviceWorkerParam: { scope: '/push/' } });
+        window.rkPush = OneSignal;
+        document.dispatchEvent(new CustomEvent('rk:push-ready'));
+      });
+    </script>
+  </>
+)}
+
+<script>
+  const store = {
+    get: (k: string) => { try { return localStorage.getItem(k); } catch { return null; } },
+    set: (k: string, v: string) => { try { localStorage.setItem(k, v); } catch {} },
+  };
+  const recent = (k: string, days: number) => { const t = Number(store.get(k) || 0); return t > 0 && Date.now() - t < days * 864e5; };
+
+  // ---- Drawer ----
+  const drawer = document.getElementById('drawer')!;
+  const scrim = document.getElementById('drawer-scrim')!;
+  const openDrawer = (open: boolean) => {
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    scrim.hidden = !open;
+    document.documentElement.classList.toggle('drawer-lock', open);
+    document.querySelectorAll('[data-drawer-open]').forEach((b) => b.setAttribute('aria-expanded', String(open)));
+  };
+  document.querySelectorAll('[data-drawer-open]').forEach((b) => b.addEventListener('click', () => openDrawer(true)));
+  document.querySelectorAll('[data-drawer-close]').forEach((b) => b.addEventListener('click', () => openDrawer(false)));
+  scrim.addEventListener('click', () => openDrawer(false));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') openDrawer(false); });
+  document.querySelectorAll('[data-open-newsletter]').forEach((b) => b.addEventListener('click', () => {
+    openDrawer(false);
+    document.dispatchEvent(new CustomEvent('rk:open-newsletter'));
+  }));
+
+  // ---- Floater (right edge) ----
+  const floater = document.getElementById('floater');
+  if (floater && !recent('rk-floater-closed', 7)) {
+    setTimeout(() => { floater.hidden = false; requestAnimationFrame(() => floater.classList.add('show')); }, 4000);
+    floater.querySelector('.floater-x')!.addEventListener('click', () => { floater.hidden = true; store.set('rk-floater-closed', String(Date.now())); });
+  }
+
+  // ---- Install the app (PWA) ----
+  const standalone = matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone;
+  const bar = document.getElementById('install-bar')!;
+  const ua = navigator.userAgent;
+  const ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  let deferred: any = null;
+  const installButtons = () => document.querySelectorAll<HTMLElement>('[data-open-install]');
+  const canInstall = () => !standalone && (deferred || ios);
+  const refresh = () => {
+    installButtons().forEach((b) => (b.hidden = !canInstall()));
+    const phone = matchMedia('(max-width: 760px)').matches;
+    bar.hidden = !(canInstall() && phone && !recent('rk-install-closed', 14));
+  };
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; refresh(); });
+  addEventListener('appinstalled', () => { deferred = null; store.set('rk-install-closed', String(Date.now())); refresh(); });
+  document.addEventListener('click', async (e) => {
+    const b = (e.target as Element).closest('[data-open-install]');
+    if (!b) return;
+    if (deferred) { deferred.prompt(); await deferred.userChoice.catch(() => {}); deferred = null; refresh(); }
+    else if (ios) alert('To install: tap the Share button, then "Add to Home Screen".');
+  });
+  bar.querySelector('.install-x')!.addEventListener('click', () => { store.set('rk-install-closed', String(Date.now())); refresh(); });
+  // The sign-up card and the install bar both sit at the bottom: never show them together.
+  document.addEventListener('rk:popup-open', () => bar.classList.add('tucked'));
+  document.addEventListener('rk:popup-close', () => bar.classList.remove('tucked'));
+  setTimeout(refresh, 2500);
+
+  // ---- New-post alerts (OneSignal) ----
+  const showPush = () => {
+    const p = (window as any).rkPush;
+    if (!p || !('Notification' in window) || Notification.permission === 'denied') return;
+    const subscribed = p.User?.PushSubscription?.optedIn;
+    document.querySelectorAll<HTMLElement>('[data-push-subscribe]').forEach((b) => (b.hidden = !!subscribed));
+    document.querySelectorAll<HTMLElement>('[data-push-li]').forEach((li) => (li.hidden = !!subscribed));
+  };
+  document.addEventListener('rk:push-ready', showPush);
+  document.addEventListener('click', async (e) => {
+    const b = (e.target as Element).closest('[data-push-subscribe]');
+    const p = (window as any).rkPush;
+    if (!b || !p) return;
+    try { await p.Notifications.requestPermission(); } catch {}
+    showPush();
+  });
+</script>

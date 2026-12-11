@@ -25,7 +25,7 @@ const appr = TOOLS.find((t) => t.name === 'AppRankr')!;
     <ul class="mini">
       {latest.map((p) => (
         <li>
-          <a href={`/${p.slug}/`} class="mini-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt="" loading="lazy" width="120" height="63" /></a>
+          <a href={`/${p.slug}/`} class="mini-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt={p.data.title} loading="lazy" width="120" height="63" /></a>
           <div><a href={`/${p.slug}/`}>{p.data.title}</a><small>{topicOf(p).name} · {formatDate(p.data.date)}</small></div>
         </li>
       ))}

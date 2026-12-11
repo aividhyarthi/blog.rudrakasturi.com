@@ -125,7 +125,8 @@ export async function buildArticleBlocks(o: {
   const { title, description, date, updated, tldr, sources } = post.data;
   const abs = (u: string) => new URL(u, origin).href;
   const orgId = `${origin}/#organization`;
-  const personId = `${origin}/authors/${author.slug}/#person`;
+  const isRudra = author.slug === 'rudra-kasturi';
+  const personId = isRudra ? `${origin}/#rudra` : `${origin}/authors/${author.slug}/#person`;
 
   const logo = { '@type': 'ImageObject', '@id': `${origin}/#logo`, url: abs('/logo.png'), contentUrl: abs('/logo.png'), width: 512, height: 512, encodingFormat: 'image/png', caption: 'Rudra Kasturi Inc. logo' };
   const organization = {
@@ -134,9 +135,11 @@ export async function buildArticleBlocks(o: {
   };
   const avatar = { '@type': 'ImageObject', url: abs(avatarPath(author.slug)), contentUrl: abs(avatarPath(author.slug)), width: 480, height: 480, encodingFormat: avatarPath(author.slug).endsWith('.svg') ? 'image/svg+xml' : 'image/jpeg', caption: `Portrait of ${author.name}` };
   const person = {
-    '@type': 'Person', '@id': personId, name: author.name, jobTitle: author.role, url: abs(`/authors/${author.slug}/`),
+    '@type': 'Person', '@id': personId, name: author.name, jobTitle: isRudra ? 'Founder, Rudra Kasturi Inc.' : author.role,
+    url: abs(isRudra ? '/about/' : `/authors/${author.slug}/`),
     image: avatar, knowsAbout: author.knows,
-    description: `${author.name} is an AI author persona in the Rudra Kasturi Inc. contributor desk. ${author.bio} Editorial accountability sits with Rudra Kasturi Inc.`,
+    ...(isRudra ? { sameAs: [SITE.linkedin], email: SITE.email, worksFor: { '@type': 'Organization', name: 'Rudra Kasturi Inc.', url: `${origin}/` } } : {}),
+    description: isRudra ? author.bio : `${author.name} is an AI author persona in the Rudra Kasturi Inc. contributor desk. ${author.bio} Editorial accountability sits with Rudra Kasturi Inc.`,
   };
 
   // Images: the cover first, then every image in the article body, each with its size.

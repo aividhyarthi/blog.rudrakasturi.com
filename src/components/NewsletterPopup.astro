@@ -12,7 +12,7 @@ import { NEWSLETTER } from '../config';
 <script>
   // A slide-in card, not a full-screen overlay, so it never blocks the article.
   const popup = document.getElementById('nl-popup')!;
-  const SNOOZE_DAYS = 14;
+  const SNOOZE_DAYS = 7;
   const read = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
   const write = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch {} };
 
@@ -22,33 +22,46 @@ import { NEWSLETTER } from '../config';
     return t > 0 && Date.now() - t < SNOOZE_DAYS * 864e5;
   };
 
+  const open = () => {
+    popup.hidden = false;
+    requestAnimationFrame(() => popup.classList.add('open'));
+    document.dispatchEvent(new CustomEvent('rk:popup-open'));
+  };
+  // The "Subscribe" buttons (menu, floater) open it any time, even after it was closed.
+  document.addEventListener('rk:open-newsletter', open);
+  popup.querySelector('.nl-close')!.addEventListener('click', () => {
+    popup.classList.remove('open');
+    write('rk-popup-closed', String(Date.now()));
+    document.dispatchEvent(new CustomEvent('rk:popup-close'));
+    setTimeout(() => (popup.hidden = true), 300);
+  });
+
   if (!snoozed()) {
     let shown = false;
     const show = () => {
       if (shown || snoozed()) return;
       shown = true;
-      popup.hidden = false;
-      requestAnimationFrame(() => popup.classList.add('open'));
+      open();
     };
     const hide = () => {
       popup.classList.remove('open');
       write('rk-popup-closed', String(Date.now()));
+      document.dispatchEvent(new CustomEvent('rk:popup-close'));
       setTimeout(() => (popup.hidden = true), 300);
     };
 
     const onScroll = () => {
       const max = document.documentElement.scrollHeight - innerHeight;
-      if (max > 0 && scrollY / max > 0.45) show();
+      if (max > 0 && scrollY / max > 0.3) show();
     };
     addEventListener('scroll', onScroll, { passive: true });
-    setTimeout(show, 45000);
+    setTimeout(show, 20000);
     // Desktop exit intent, after the reader has been here for a while
     const opened = Date.now();
     document.addEventListener('mouseout', (e) => {
       if (e.clientY <= 0 && !e.relatedTarget && Date.now() - opened > 10000) show();
     });
 
-    popup.querySelector('.nl-close')!.addEventListener('click', hide);
     addEventListener('keydown', (e) => { if (e.key === 'Escape' && popup.classList.contains('open')) hide(); });
     document.addEventListener('rk:subscribed', () => setTimeout(hide, 3500));
   }

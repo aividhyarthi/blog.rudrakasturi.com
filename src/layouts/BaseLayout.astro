@@ -1,6 +1,9 @@
 ---
 import { SITE, COMPANIES, TOOLS, utm } from '../config';
 import { SECTIONS } from '../lib/posts';
+import SiteChrome from '../components/SiteChrome.astro';
+import NewsletterPopup from '../components/NewsletterPopup.astro';
+import { NEWSLETTER } from '../config';
 
 interface Crumb { name: string; url: string }
 interface Props {
@@ -138,7 +141,9 @@ const robots = noindex
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MK5HNN7X" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <header class="masthead">
       <div class="wrap masthead-in">
+        <button type="button" class="burger" data-drawer-open aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
         <a href="/" class="brand">Rudra Kasturi <em>Inc.</em></a>
+        <a href="/work-with-me/" class="m-cta">Work with me</a>
         <nav class="nav" aria-label="Main">
           {SECTIONS.map((sec) => (
             <a href={`/category/${sec.slug}/`} class:list={[{ active: currentPath.startsWith(`/category/${sec.slug}/`) }]}>{sec.name}</a>
@@ -153,6 +158,12 @@ const robots = noindex
           <a href="/work-with-me/" class="nav-cta">Work with me</a>
         </nav>
       </div>
+      <nav class="cat-strip" aria-label="Topics">
+        <a href="/" class:list={[{ active: currentPath === '/' }]}>Latest</a>
+        {SECTIONS.map((sec) => <a href={`/category/${sec.slug}/`} class:list={[{ active: currentPath.startsWith(`/category/${sec.slug}/`) }]}>{sec.name}</a>)}
+        <a href="/companies/">Tools</a>
+        <a href="/about/">About</a>
+      </nav>
     </header>
 
     <main>
@@ -224,7 +235,8 @@ const robots = noindex
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
       });
     </script>
-    </footer>
+    <SiteChrome />
+    {NEWSLETTER.enabled && <NewsletterPopup />}
   </body>
 </html>
 

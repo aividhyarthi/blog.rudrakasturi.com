@@ -50,6 +50,18 @@ export function newsletterConfig(): { mode: 'ajax' | 'post'; action: string } {
   return { mode: 'ajax', action: `https://formsubmit.co/ajax/${SITE.email}` };
 }
 
+// Google "Preferred sources": readers who tap this see your articles more often in Top Stories.
+export const PREFERRED_SOURCE_URL = 'https://www.google.com/preferences/source?q=blog.rudrakasturi.com';
+
+// Push notifications ("new post" alerts) through OneSignal (free).
+// 1. Sign up at onesignal.com > New app > Web > "Typical site", site URL https://blog.rudrakasturi.com
+// 2. Paste the App ID below and set enabled: true. The bell button and alerts switch on by themselves.
+// 3. In OneSignal > Messages > Automated > RSS-to-push, use https://blog.rudrakasturi.com/rss.xml (one digest a day is best).
+export const PUSH = {
+  enabled: false,
+  oneSignalAppId: '',
+};
+
 // Posts from the AppRankr blog, shown as cross-promotion. Each card links to apprankr.in.
 export const APPRANKR_POSTS = [
   { id: 'creative-assets', title: "Apple's New App Store Creative Assets: A Discovery Surface Beyond Screenshots", url: 'https://www.apprankr.in/blog/apple-app-store-creative-assets', blurb: 'What Apple\'s new visual placements mean for your listing, and what to audit once they ship.' },
