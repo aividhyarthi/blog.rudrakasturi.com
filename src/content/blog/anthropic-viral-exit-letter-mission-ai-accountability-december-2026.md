@@ -1,5 +1,5 @@
 ---
-title: "Anthropic’s Viral Exit Letter Raises a Bigger Question About AI’s Mission"
+title: "“We Promised to Cure Cancer, But Built AI Agents That Could Take Away Our Jobs”: Viral Exit Post Accuses Anthropic of Abandoning Its Mission"
 description: "A viral post attributed to Ryan Rodemoyer accuses Anthropic of drifting from its public mission. But his employment claim remains unverified, making this a story about AI accountability as much as AI ambition."
 date: "2026-12-11"
 author: "Rudra Kasturi"
@@ -9,7 +9,7 @@ draft: true
 image: "/images/anthropic-exit-letter/anthropic-mission-accountability.svg"
 ---
 
-# Anthropic’s Viral Exit Letter Raises a Bigger Question About AI’s Mission
+# “We Promised to Cure Cancer, But Built AI Agents That Could Take Away Our Jobs”: Viral Exit Post Accuses Anthropic of Abandoning Its Mission
 
 A post circulating on social media has put Anthropic under an uncomfortable spotlight. The author, identified in reports as Ryan Rodemoyer, says he is leaving the company after four years and argues that the AI industry has moved away from its promise to use powerful technology for humanity’s benefit.
 
