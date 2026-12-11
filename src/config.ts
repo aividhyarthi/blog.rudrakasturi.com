@@ -74,8 +74,8 @@ export const PREFERRED_SOURCE_URL = 'https://www.google.com/preferences/source?q
 // 2. Paste the App ID below and set enabled: true. The bell button and alerts switch on by themselves.
 // 3. In OneSignal > Messages > Automated > RSS-to-push, use https://blog.rudrakasturi.com/rss.xml (one digest a day is best).
 export const PUSH = {
-  enabled: false,
-  oneSignalAppId: '',
+  enabled: true,
+  oneSignalAppId: 'f575cf5e-2bc1-4197-a964-78837db256b0',
 };
 
 // Posts from the AppRankr blog, shown as cross-promotion. Each card links to apprankr.in.
