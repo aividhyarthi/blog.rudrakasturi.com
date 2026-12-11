@@ -1,0 +1,73 @@
+name: Push alert for new posts
+
+# Every hour this checks the live RSS feed. If articles went live since the last alert,
+# it sends ONE push notification through OneSignal (newest article; mentions how many are new).
+# Needs the repository secret ONESIGNAL_REST_API_KEY (OneSignal > Settings > API keys and IDs).
+
+on:
+  schedule:
+    - cron: '25 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: push-new-posts
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Load last alerted article
+        uses: actions/cache/restore@v4
+        with:
+          path: .last-pushed
+          key: last-pushed-${{ github.run_id }}
+          restore-keys: last-pushed-
+
+      - name: Check feed and send alert
+        env:
+          APP_ID: f575cf5e-2bc1-4197-a964-78837db256b0
+          API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, urllib.request, html
+          req = urllib.request.Request('https://blog.rudrakasturi.com/rss.xml', headers={'User-Agent': 'rk-push-bot'})
+          xml = urllib.request.urlopen(req, timeout=30).read().decode('utf-8')
+          items = []
+          for it in re.findall(r'<item>(.*?)</item>', xml, re.S)[:30]:
+              t = re.search(r'<title>(.*?)</title>', it, re.S); l = re.search(r'<link>(.*?)</link>', it, re.S)
+              if t and l:
+                  title = html.unescape(re.sub(r'^<!\[CDATA\[|\]\]>$', '', t.group(1).strip()))
+                  items.append((title, l.group(1).strip()))
+          if not items: print('feed empty'); raise SystemExit
+          last = open('.last-pushed').read().strip() if os.path.exists('.last-pushed') else ''
+          links = [l for _, l in items]
+          if not os.environ.get('API_KEY'):
+              print('ONESIGNAL_REST_API_KEY secret not set; only remembering the newest article')
+          elif not last:
+              print('first run: remembering', links[0], 'without sending')
+          elif last == links[0]:
+              print('nothing new')
+          else:
+              new = links.index(last) if last in links else 1
+              title, link = items[0]
+              heading = 'New on Rudra Kasturi' if new <= 1 else f'{new} new articles on Rudra Kasturi'
+              body = json.dumps({
+                  'app_id': os.environ['APP_ID'],
+                  'included_segments': ['Total Subscriptions'],
+                  'target_channel': 'push',
+                  'headings': {'en': heading},
+                  'contents': {'en': title[:180]},
+                  'url': link + ('&' if '?' in link else '?') + 'utm_source=onesignal&utm_medium=push&utm_campaign=new-post',
+                  'chrome_web_icon': 'https://blog.rudrakasturi.com/icon-192.png',
+              }).encode()
+              r = urllib.request.Request('https://api.onesignal.com/notifications', data=body, method='POST',
+                  headers={'Content-Type': 'application/json', 'Authorization': 'Key ' + os.environ['API_KEY']})
+              print(urllib.request.urlopen(r, timeout=30).read().decode())
+          open('.last-pushed', 'w').write(links[0])
+          EOF
+
+      - name: Remember last alerted article
+        uses: actions/cache/save@v4
+        with:
+          path: .last-pushed
+          key: last-pushed-${{ github.run_id }}
