@@ -1,3 +1,4 @@
+import { noDashesFull } from '../../plugins/dashes.mjs';
 // Builds schema.org JSON-LD for article pages. Each entity is output as its own <script> block
 // (Article, Person, BreadcrumbList, Organization, ImageObject, Table, FAQPage), so validators list
 // every one of them. Everything is taken from what is visible on the page.
@@ -164,7 +165,7 @@ export async function buildArticleBlocks(o: {
   }));
   const faq = bodyFaq(post.body);
   const modified = updated ?? date;
-  const text = plainText(post.body);
+  const text = noDashesFull(plainText(post.body));
 
   const article = {
     '@type': 'Article', '@id': `${pageUrl}#article`, url: pageUrl,
@@ -194,7 +195,7 @@ export async function buildArticleBlocks(o: {
   if (faq.length >= 2) {
     blocks.push({
       '@type': 'FAQPage', '@id': `${pageUrl}#faq`, url: pageUrl, name: title, inLanguage: 'en',
-      mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: faq.map((f) => ({ '@type': 'Question', name: noDashesFull(f.q), acceptedAnswer: { '@type': 'Answer', text: noDashesFull(f.a) } })),
     });
   }
   return blocks;

@@ -1,0 +1,160 @@
+{
+  "_note": "In-text links. The first mention of each phrase in an article links to the article on the right (max 4 per post, never to itself, never inside headings or existing links). Add or change rows freely. caseSensitive is for short acronyms like AEO.",
+  "max": 4,
+  "links": [
+    {
+      "phrase": "answer engine optimization",
+      "slug": "what-is-aeo-answer-engine-optimisation-across-google-ai-overviews-ai-mode-chatgpt-gemini-and-perplexity"
+    },
+    {
+      "phrase": "answer engine optimisation",
+      "slug": "what-is-aeo-answer-engine-optimisation-across-google-ai-overviews-ai-mode-chatgpt-gemini-and-perplexity"
+    },
+    {
+      "phrase": "AEO",
+      "slug": "what-is-aeo-answer-engine-optimisation-across-google-ai-overviews-ai-mode-chatgpt-gemini-and-perplexity",
+      "caseSensitive": true
+    },
+    {
+      "phrase": "generative engine optimization",
+      "slug": "aeo-geo-ai-seo-what-the-terms-mean-and-what-google-actually-says"
+    },
+    {
+      "phrase": "GEO",
+      "slug": "aeo-geo-ai-seo-what-the-terms-mean-and-what-google-actually-says",
+      "caseSensitive": true
+    },
+    {
+      "phrase": "AI Overviews",
+      "slug": "ai-overviews-and-ai-mode-what-google-says-you-need-and-a-team-checklist-for-seo-and-aeo"
+    },
+    {
+      "phrase": "AI Mode",
+      "slug": "ai-overviews-and-ai-mode-what-google-says-you-need-and-a-team-checklist-for-seo-and-aeo",
+      "caseSensitive": true
+    },
+    {
+      "phrase": "llms.txt",
+      "slug": "do-you-need-an-llms-txt-file-what-google-has-said"
+    },
+    {
+      "phrase": "schema markup",
+      "slug": "does-schema-markup-help-ai-search-engines-cite-your-website"
+    },
+    {
+      "phrase": "structured data",
+      "slug": "general-structured-data-guidelines-as-a-pre-release-qa-checklist-for-seo-and-aeo-teams"
+    },
+    {
+      "phrase": "internal linking",
+      "slug": "how-does-internal-linking-help-seo-a-simple-guide"
+    },
+    {
+      "phrase": "internal links",
+      "slug": "how-does-internal-linking-help-seo-a-simple-guide"
+    },
+    {
+      "phrase": "Core Web Vitals",
+      "slug": "to-do-list-to-pass-the-new-core-web-vitals"
+    },
+    {
+      "phrase": "technical SEO",
+      "slug": "the-secret-superpower-every-seo-needs-technical-seo"
+    },
+    {
+      "phrase": "robots.txt",
+      "slug": "googles-crawlers-and-fetchers-which-obey-robots-txt-and-which-do-not-a-decision-table"
+    },
+    {
+      "phrase": "canonical URL",
+      "slug": "canonical-urls-for-a-blog-three-signals-and-six-mistakes-to-avoid"
+    },
+    {
+      "phrase": "XML sitemap",
+      "slug": "xml-sitemaps-for-a-blog-what-to-include-and-how-to-submit"
+    },
+    {
+      "phrase": "Google Discover",
+      "slug": "google-discover-checklist-for-blogs-a-10-minute-test"
+    },
+    {
+      "phrase": "spam policies",
+      "slug": "google-spam-policies-in-plain-english-a-self-audit-for-your-site-in-four-groups"
+    },
+    {
+      "phrase": "core update",
+      "slug": "google-december-2026-core-update-personalised-search-context"
+    },
+    {
+      "phrase": "Search Console",
+      "slug": "google-search-console-adds-ai-clicks-ctr-query-groups"
+    },
+    {
+      "phrase": "featured snippets",
+      "slug": "featured-snippets-what-you-can-and-cannot-control-and-how-to-opt-out-with-nosnippet-and-max-snippet"
+    },
+    {
+      "phrase": "ChatGPT search",
+      "slug": "chatgpt-search-a-game-changer-for-editors-publishers-and-beyond"
+    },
+    {
+      "phrase": "Perplexity",
+      "slug": "how-perplexity-decides-which-sources-to-cite",
+      "caseSensitive": true
+    },
+    {
+      "phrase": "Reddit",
+      "slug": "reddit-and-ai-answers-what-the-citation-data-actually-says",
+      "caseSensitive": true
+    },
+    {
+      "phrase": "YouTube SEO",
+      "slug": "how-to-do-youtube-seo-for-youtube-shorts-simple-tips-with-examples"
+    },
+    {
+      "phrase": "Instagram search",
+      "slug": "how-to-rank-your-brand-or-topic-in-instagram-search"
+    },
+    {
+      "phrase": "AI citations",
+      "slug": "how-to-measure-ai-citation-consistency-chatgpt-gemini-perplexity-2026"
+    },
+    {
+      "phrase": "AI search visibility",
+      "slug": "a-practical-checklist-for-ai-search-visibility"
+    },
+    {
+      "phrase": "AI search",
+      "slug": "a-practical-checklist-for-ai-search-visibility"
+    },
+    {
+      "phrase": "zero-click",
+      "slug": "zero-click-what-it-is-and-why-it-is-changing-google-seo-and-marketing"
+    },
+    {
+      "phrase": "query fan-out",
+      "slug": "query-fan-out-in-ai-search-what-it-is-how-it-works"
+    },
+    {
+      "phrase": "app store optimization",
+      "slug": "aso-vs-seo-vs-aeo-vs-geo-one-plan-for-apps-and-websites"
+    },
+    {
+      "phrase": "ASO",
+      "slug": "aso-vs-seo-vs-aeo-vs-geo-one-plan-for-apps-and-websites",
+      "caseSensitive": true
+    },
+    {
+      "phrase": "brand mentions",
+      "slug": "ai-brand-mentions-vs-ai-citations-recommendations-2026"
+    },
+    {
+      "phrase": "share of voice",
+      "slug": "how-to-calculate-ai-citation-share-brand-mention-rate-share-of-voice-2026"
+    },
+    {
+      "phrase": "agentic commerce",
+      "slug": "chatgpt-wallet-agentic-commerce"
+    }
+  ]
+}

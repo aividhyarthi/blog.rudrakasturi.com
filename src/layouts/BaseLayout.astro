@@ -237,6 +237,53 @@ const robots = noindex
     </script>
     <SiteChrome />
     {NEWSLETTER.enabled && <NewsletterPopup />}
+    <script is:inline>
+    /* Outbound link tracking.
+       1) Every click on a link to another site sends a GA event "outbound_click" (via GTM dataLayer)
+          with link_domain, link_url, link_text and placement (where on the page it was clicked).
+       2) Links to Rudra's own sites get UTM tags, so AI Page Audit / AppRankr analytics show this blog as the source. */
+    (function () {
+      var OWN = /(^|\.)(aipageaudit\.com|apprankr\.in|rudrakasturi\.com|appstudiox\.com)$/i;
+      var HOST = location.hostname;
+      function placement(a) {
+        var map = [['#floater','floater'],['#drawer','mobile-menu'],['#install-bar','install-bar'],['.also-read','article-also-read'],
+          ['.prose','article-body'],['.sidebar','sidebar'],['.post-hero','article-hero'],['.share','share'],
+          ['header','header'],['footer','footer'],['.apprankr, [class*="apprankr"]','apprankr-row'],['main','page']];
+        for (var i = 0; i < map.length; i++) { if (a.closest(map[i][0])) return map[i][1]; }
+        return 'page';
+      }
+      function tag(a) {
+        try {
+          var u = new URL(a.href, location.href);
+          if (!/^https?:$/.test(u.protocol) || u.hostname === HOST) return null;
+          if (OWN.test(u.hostname) && !u.searchParams.has('utm_source')) {
+            u.searchParams.set('utm_source', 'blog.rudrakasturi.com');
+            u.searchParams.set('utm_medium', 'referral');
+            u.searchParams.set('utm_campaign', placement(a));
+            u.searchParams.set('utm_content', location.pathname.replace(/^\/|\/$/g, '') || 'home');
+            a.href = u.toString();
+          }
+          return u;
+        } catch (e) { return null; }
+      }
+      function onClick(e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a) return;
+        var u = tag(a);
+        if (!u) return;
+        (window.dataLayer = window.dataLayer || []).push({
+          event: 'outbound_click',
+          link_domain: u.hostname.replace(/^www\./, ''),
+          link_url: u.origin + u.pathname,
+          link_text: (a.textContent || a.getAttribute('aria-label') || '').trim().slice(0, 100),
+          placement: placement(a),
+          page_path: location.pathname
+        });
+      }
+      document.addEventListener('click', onClick, true);
+      document.addEventListener('auxclick', onClick, true);
+    })();
+    </script>
   </body>
 </html>
 
