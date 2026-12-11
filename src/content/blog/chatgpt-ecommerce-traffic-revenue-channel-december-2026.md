@@ -1,14 +1,12 @@
 ---
 title: "ChatGPT Shoppers Convert at Nearly Double the Rate. Most of That Money Still Goes to Walmart."
-date: 2026-12-10T15:50:00+05:30
+date: 2026-12-11T09:50:00+05:30
 description: "Adobe's numbers say AI-referred shoppers are the best traffic ecommerce has ever had. WISLR's numbers say the retailer that benefits by default usually isn't the brand being recommended. Both are true at once, and the gap between them is the actual opportunity."
 tag: "AI Commerce"
 tldr: "Adobe's September 2026 data put AI-referred shoppers at 83% more revenue per visit and a 90% higher conversion rate than average traffic, up 71% year on year. WISLR's independent test of ChatGPT's 'Shop at' buttons found 56% point to big-box retailers and 5% to the brand itself — unless the brand's own page was already one of ChatGPT's cited sources, in which case the brand's odds jump roughly sixfold. Shopify has built a 0.3%-plus commission layer directly into AI shopping discovery, and ChatGPT Wallet is the furthest edge of a shift from recommendation to completed purchase. The traffic is real. The question the data actually answers is who captures it, and right now the answer is mostly not the brand being named."
 categories: ["Ecommerce", "AI Commerce", "AEO"]
 tags: ["ChatGPT Shopping", "Shop at Buttons", "ChatGPT Wallet", "Shopify", "AI Referral Traffic"]
-image: "/images/chatgpt-commerce-channel/shopper-funnel.svg"
-draft: true
-sources:
+image: "/images/chatgpt-commerce-channel/shopper-funnel.svg"sources:
   - title: "AI traffic drives 83% more revenue per visit for retailers: Adobe"
     url: "https://searchengineland.com/ai-traffic-drives-more-revenue-per-visit-adobe-499713"
     publisher: "Search Engine Land"

@@ -1,14 +1,12 @@
 ---
 title: "'We Don't Control Our Volunteers' Is About to Become a Legal Problem"
-date: 2026-12-10T18:20:00+05:30
+date: 2026-12-11T12:20:00+05:30
 description: "Three of our own pieces, written a year apart with no plan to connect them, trace India's actual path from a polling-methodology question to a government paper asking exactly who is liable when an AI system causes harm. The gap Bihar exposed in 2025 now has a name and a ministry working on it."
 tag: "AI Policy"
 tldr: "In 2024, after exit polls missed badly in Haryana and Maharashtra, the question we asked was about polling methodology and data-driven strategy — not AI specifically. By mid-2025, Bihar's election answered a sharper and more frightening question: AI voice clones, a dead leader's avatar, and 500-variant micro-targeting were operating at scale with no legal requirement to disclose any of it, and the standard defense when caught was 'we don't control our volunteers.' By December 2026, a reported MeitY consultation paper is asking, among other things, exactly who is legally responsible when an AI system causes harm — the precise question Bihar's defense was built to dodge. This traces the arc in the actual language each piece used at the time, not a retrofitted narrative."
 categories: ["AI Policy", "Elections", "India"]
 tags: ["India AI Law", "Elections", "Deepfakes", "Political Strategy", "MeitY"]
-image: "/images/india-ai-election-timeline/timeline.svg"
-draft: true
-sources:
+image: "/images/india-ai-election-timeline/timeline.svg"sources:
   - title: "On India's AI law agenda: Should foreign firms face additional obligations?"
     url: "https://indianexpress.com/article/business/artificial-intelligence-law-agenda-india-foreign-firms-additional-obligations-10992553/"
     publisher: "The Indian Express"

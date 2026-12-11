@@ -1,14 +1,12 @@
 ---
 title: "Four Companies, One Stack: What the December Agent Announcements Actually Mean"
-date: 2026-12-10T15:00:00+05:30
+date: 2026-12-11T09:00:00+05:30
 description: "Anthropic, Google, Cursor and Red Hat each shipped an enterprise AI feature within 48 hours of each other in early December. None of them talked to each other. All four are describing the same underlying problem from different corners of it."
 tag: "Enterprise AI"
 tldr: "Between December 7 and 9, 2026, four unrelated companies shipped four enterprise AI features that, read together, map onto one stack: a way to stop rebuilding the same AI tool twice (Anthropic), a way to let an agent actually run a workflow instead of a human stitching it together by hand (Google), a way to let more than one person work with that agent at once (Cursor), and a way to stop any of it from touching something it shouldn't (Red Hat). None of this was coordinated. The order these four problems get solved in most organizations is a reasonable predictor of where that organization actually is in its AI maturity, and regulators in sectors like banking are already signaling they want the last one solved first, not last."
 categories: ["Enterprise AI", "AI Agents", "AI Strategy"]
 tags: ["Claude Explore", "Gemini Agent", "Cursor Cloud Agents", "Red Hat AI", "Enterprise Software"]
-image: "/images/enterprise-agent-stack/stack-comparison.svg"
-draft: true
-sources:
+image: "/images/enterprise-agent-stack/stack-comparison.svg"sources:
   - title: "Find and build on artifacts your coworkers share"
     url: "https://claude.com/resources/articles/explore-artifacts"
     publisher: "Anthropic"

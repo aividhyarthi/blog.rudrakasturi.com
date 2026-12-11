@@ -1,14 +1,12 @@
 ---
 title: "Google AI Mode Now Books the Plumber For You. That Changes What 'Ranking' Means."
-date: 2026-12-10T16:40:00+05:30
+date: 2026-12-11T10:40:00+05:30
 description: "Robby Stein's own emergency plumbing story is the clearest evidence yet that local search is quietly turning into a booking terminal. A local business that isn't verified, structurally findable and bookable online is now invisible at three separate checkpoints before a human ever hears its name."
 tag: "Local SEO"
 tldr: "Google's Robby Stein described opening AI Mode during a home plumbing emergency, describing the problem, and booking a plumber directly through it, with AI Mode comparing local pricing and reviews itself. That is now live in the US for home services through Angi, Thumbtack, Housecall Pro and Jobber. Separately, ChatGPT verification is a distinct system from Google's, a dealership-inventory pilot is adding live stock data to Business Profile, and Google's spam policy explicitly names city-pages-that-funnel-to-one-page as doorway abuse. A local business now has to clear three independent checkpoints before a customer ever reaches a human: AI platform verification, structural findability, and bookability. Missing any one of them means never making the shortlist at all."
 categories: ["Local SEO", "AEO", "Small Business"]
 tags: ["Local Business", "Google Business Profile", "ChatGPT Verification", "AI Mode", "Local SEO Checklist"]
-image: "/images/local-business-ai-search/checklist.svg"
-draft: true
-sources:
+image: "/images/local-business-ai-search/checklist.svg"sources:
   - title: "Google AI Mode adds home services booking links"
     url: "https://searchengineland.com/google-ai-mode-adds-home-services-booking-links-500603"
     publisher: "Search Engine Land"

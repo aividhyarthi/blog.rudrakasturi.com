@@ -1,14 +1,12 @@
 ---
 title: "Your LinkedIn Post Beats Your Company Page 3 to 1 in AI Answers. Here's the Catch."
-date: 2026-12-10T17:30:00+05:30
+date: 2026-12-11T11:30:00+05:30
 description: "Individual LinkedIn profiles get cited three times more often than company pages in AI search answers. That sounds like a clean mandate for personal branding. It isn't, because the entire category of platform the citation came from is swinging by 50-plus percent in opposite directions on Google and ChatGPT within the same eight months."
 tag: "Personal Brand"
 tldr: "Semrush found LinkedIn appearing in 11% of 325,000 B2B prompts across ChatGPT, AI Mode and Perplexity. Meltwater's analysis of 9.5 million AI citations put LinkedIn second only to YouTube in B2B contexts, with individual member profiles accounting for 75% of LinkedIn citations against 25% for company pages. That's real and specific. What it doesn't prove is that posting causes recommendation — and a broader Semrush study of 18 social platforms found citations to that whole category rose 52% on Google's AI products and fell 44% on ChatGPT in the same eight-month window, which means the ground a personal-brand strategy stands on is moving faster than any single strategy can account for."
 categories: ["Personal Brand", "AEO", "Creator Economy"]
 tags: ["LinkedIn", "AI Citations", "Personal Branding", "AI Share of Voice", "B2B Content"]
-image: "/images/linkedin-ai-citations/citation-shift-chart.svg"
-draft: true
-sources:
+image: "/images/linkedin-ai-citations/citation-shift-chart.svg"sources:
   - title: "We Analyzed 89K LinkedIn URLs Cited in AI Search: Here's What Drives Visibility"
     url: "https://www.semrush.com/blog/linkedin-ai-visibility-study/"
     publisher: "Semrush"
