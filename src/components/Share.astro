@@ -2,17 +2,29 @@
 // Share buttons for articles: WhatsApp, X, LinkedIn, copy link, and an Instagram-ready image.
 const { url, title, slug, where = 'top' } = Astro.props as { url: string; title: string; slug: string; where?: 'top' | 'bottom' };
 const enc = encodeURIComponent;
+const ICON = {
+  wa: '<path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6 0-5.9 4.8-10.6 10.7-10.6s10.7 4.8 10.7 10.6S21.9 26.4 16 26.4zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4.1.8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>',
+  x: '<path fill="currentColor" d="M23.7 4h4.2l-9.2 10.5L29.5 28h-8.4l-6.6-8.6L7 28H2.8l9.8-11.2L2.3 4h8.6l6 7.9L23.7 4zm-1.5 21.6h2.3L9.6 6.3H7.1l15.1 19.3z"/>',
+  li: '<path fill="currentColor" d="M6.9 11.6h4.6V26H6.9V11.6zM9.2 4.5c1.5 0 2.7 1.2 2.7 2.7S10.7 9.9 9.2 9.9 6.5 8.7 6.5 7.2s1.2-2.7 2.7-2.7zM14.4 11.6h4.4v2h.1c.6-1.2 2.1-2.4 4.4-2.4 4.7 0 5.5 3.1 5.5 7V26h-4.6v-6.9c0-1.7 0-3.8-2.3-3.8s-2.7 1.8-2.7 3.7v7h-4.6V11.6z"/>',
+  fb: '<path fill="currentColor" d="M18.5 29V17.2h4l.6-4.6h-4.6V9.7c0-1.3.4-2.2 2.3-2.2h2.4V3.4c-.4-.1-1.9-.2-3.5-.2-3.5 0-5.9 2.1-5.9 6v3.4h-4v4.6h4V29h4.7z"/>',
+  ig: '<path fill="currentColor" d="M16 5.9c3.3 0 3.7 0 5 .1 3.3.1 4.9 1.7 5 5 .1 1.3.1 1.7.1 5s0 3.7-.1 5c-.1 3.3-1.7 4.9-5 5-1.3.1-1.7.1-5 .1s-3.7 0-5-.1c-3.3-.1-4.9-1.7-5-5-.1-1.3-.1-1.7-.1-5s0-3.7.1-5c.1-3.3 1.7-4.9 5-5 1.3-.1 1.7-.1 5-.1zM16 3.6c-3.4 0-3.8 0-5.1.1-4.5.2-7 2.7-7.2 7.2C3.6 12.2 3.6 12.6 3.6 16s0 3.8.1 5.1c.2 4.5 2.7 7 7.2 7.2 1.3.1 1.7.1 5.1.1s3.8 0 5.1-.1c4.5-.2 7-2.7 7.2-7.2.1-1.3.1-1.7.1-5.1s0-3.8-.1-5.1c-.2-4.5-2.7-7-7.2-7.2-1.3-.1-1.7-.1-5.1-.1zm0 6c-3.5 0-6.4 2.9-6.4 6.4s2.9 6.4 6.4 6.4 6.4-2.9 6.4-6.4-2.9-6.4-6.4-6.4zm0 10.5c-2.3 0-4.1-1.8-4.1-4.1s1.8-4.1 4.1-4.1 4.1 1.8 4.1 4.1-1.8 4.1-4.1 4.1zm6.6-12.3c-.8 0-1.5.7-1.5 1.5s.7 1.5 1.5 1.5 1.5-.7 1.5-1.5-.7-1.5-1.5-1.5z"/>',
+  copy: '<path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M13.5 18.5a5 5 0 0 0 7.1 0l4-4a5 5 0 0 0-7.1-7.1l-1.2 1.2M18.5 13.5a5 5 0 0 0-7.1 0l-4 4a5 5 0 0 0 7.1 7.1l1.2-1.2"/>',
+  more: '<path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M16 4v15M10 10l6-6 6 6M7 17v9h18v-9"/>',
+};
+const svg = (k: keyof typeof ICON) => `<svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true">${ICON[k]}</svg>`;
 const links = [
-  { name: 'WhatsApp', href: `https://wa.me/?text=${enc(`${title} ${url}`)}`, cls: 'wa' },
-  { name: 'X', href: `https://x.com/intent/post?text=${enc(title)}&url=${enc(url)}`, cls: 'x' },
-  { name: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`, cls: 'li' },
+  { name: 'WhatsApp', href: `https://wa.me/?text=${enc(`${title} ${url}`)}`, cls: 'wa' as const },
+  { name: 'X', href: `https://x.com/intent/post?text=${enc(title)}&url=${enc(url)}`, cls: 'x' as const },
+  { name: 'LinkedIn', href: `https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`, cls: 'li' as const },
+  { name: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`, cls: 'fb' as const },
 ];
 ---
 <div class={`share share-${where}`} data-url={url} data-title={title} data-card={`/social/${slug}.png`}>
   <span class="share-label">Share</span>
-  {links.map((l) => <a class={`share-btn ${l.cls}`} href={l.href} target="_blank" rel="noopener noreferrer">{l.name}</a>)}
-  <button type="button" class="share-btn ig" data-ig>Instagram</button>
-  <button type="button" class="share-btn copy" data-copy>Copy link</button>
+  {links.map((l) => <a class={`share-ico ${l.cls}`} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={`Share on ${l.name}`} title={`Share on ${l.name}`} set:html={svg(l.cls)} />)}
+  <button type="button" class="share-ico ig" data-ig aria-label="Share on Instagram" title="Share on Instagram" set:html={svg('ig')} />
+  <button type="button" class="share-ico copy" data-copy aria-label="Copy link" title="Copy link" set:html={svg('copy')} />
+  <button type="button" class="share-ico more" data-native aria-label="More ways to share" title="More ways to share" hidden set:html={svg('more')} />
   <span class="share-status" role="status" aria-live="polite"></span>
 </div>
 
@@ -23,6 +35,12 @@ const links = [
     const status = box.querySelector<HTMLElement>('.share-status')!;
     const say = (m: string) => { status.textContent = m; setTimeout(() => (status.textContent = ''), 5000); };
     const url = box.dataset.url!, title = box.dataset.title!, card = box.dataset.card!;
+
+    const native = box.querySelector<HTMLButtonElement>('[data-native]')!;
+    if (navigator.share) {
+      native.hidden = false;
+      native.addEventListener('click', () => navigator.share({ title, url }).catch(() => {}));
+    }
 
     box.querySelector('[data-copy]')!.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(url); say('Link copied.'); }

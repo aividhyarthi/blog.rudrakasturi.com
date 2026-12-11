@@ -1,5 +1,7 @@
 ---
-import { APPRANKR_POSTS, TOOLS, utm } from '../config';
+import { TOOLS, utm } from '../config';
+import { getAppRankrPosts } from '../lib/apprankr';
+const APPRANKR_POSTS = (await getAppRankrPosts()).slice(0, 5);
 const tool = TOOLS.find((t) => t.name === 'AppRankr')!;
 ---
 

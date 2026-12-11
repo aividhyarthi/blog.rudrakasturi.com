@@ -148,3 +148,34 @@ export function sourceLine(post: Post): string | null {
   const names = [...new Set(post.data.sources.map((s) => s.publisher))];
   return names.length ? names.slice(0, 2).join(' & ') : null;
 }
+
+// ---- "Popular searches": resolve each keyword to the best article on the site ----
+const STOP = new Set(['the', 'a', 'an', 'of', 'in', 'for', 'to', 'and', 'what', 'is', 'how', 'vs', 'on', 'your', 'get', 'with']);
+const stem = (w: string) => w.replace(/(ing|ed|es|s)$/, '');
+const words = (s: string) => s.toLowerCase().split(/[^\p{L}\p{N}.]+/u).filter((w) => w && !STOP.has(w)).map(stem);
+export function searchLinks(posts: Post[], keywords: string[], exclude = ''): { label: string; href: string }[] {
+  const index = posts.filter((p) => p.slug !== exclude).map((p) => ({ p, w: new Set(words(p.data.title)), len: p.data.title.length }));
+  const used = new Set<string>();
+  const out: { label: string; href: string }[] = [];
+  for (const entry of keywords) {
+    const [kw, pin] = entry.split('=>').map((x) => x.trim());
+    if (pin) {
+      // Pinned keyword: link straight to the chosen article (skipped if it is the current page or not published)
+      const p = posts.find((x) => x.slug === pin);
+      if (p && p.slug !== exclude && !used.has(p.slug)) { used.add(p.slug); out.push({ label: kw, href: `/${p.slug}/` }); }
+      continue;
+    }
+    const kws = words(kw);
+    if (!kws.length) continue;
+    let best: Post | undefined; let bestScore = -1;
+    for (const { p, w, len } of index) {
+      if (used.has(p.slug)) continue;
+      const ratio = kws.filter((x) => w.has(x)).length / kws.length;
+      if (ratio < 0.65) continue; // most of the keyword must be in the title
+      const score = ratio * 1000 - len; // more of the keyword first, then the most focused (shortest) title; newest wins ties
+      if (score > bestScore) { best = p; bestScore = score; }
+    }
+    if (best) { used.add(best.slug); out.push({ label: kw, href: `/${best.slug}/` }); }
+  }
+  return out;
+}

@@ -23,6 +23,8 @@ interface Props {
 }
 const { title, description, label, heading, lede, posts, current = 1, total = 1, base, trail = [], totalCount = posts.length, noindex = false, contributors } = Astro.props as Props;
 
+const catSlugMatch = base.match(/^\/category\/([^/]+)\//);
+const listTopic = catSlugMatch ? { slug: catSlugMatch[1], name: trail[trail.length - 1]?.name ?? heading } : undefined;
 const origin = new URL(Astro.site!).origin;
 const pageUrl = new URL(Astro.url.pathname, origin).href;
 const crumbs = [{ name: 'Home', url: '/' }, ...trail, ...(current > 1 ? [{ name: `Page ${current}`, url: Astro.url.pathname }] : [])];
@@ -55,6 +57,6 @@ const itemList = {
       <Pagination current={current} total={total} base={base} />
       <div style="height: 64px"></div>
     </div>
-    <Sidebar />
+    <Sidebar topic={listTopic} listing />
   </div>
 </BaseLayout>

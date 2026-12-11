@@ -45,7 +45,7 @@ function pick(slug) {
     .map((p) => ({ p, score: p.terms.filter((t) => mine.has(t)).length }))
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score || b.p.date - a.p.date)
-    .slice(0, 2)
+    .slice(0, 4)
     .map((x) => x.p);
 }
 
@@ -60,11 +60,14 @@ export default function rehypeAlsoRead() {
     if (!related.length) return;
     const paras = tree.children.map((n, i) => [n, i]).filter(([n]) => n.type === 'element' && n.tagName === 'p');
     if (paras.length < 4) return;
-    const at = paras[2][1] + 1;
-    const box = el('aside', { className: ['also-read'] }, [
+    const box = (items) => el('aside', { className: ['also-read'] }, [
       el('p', { className: ['also-read-label'] }, [text('Also read')]),
-      el('ul', {}, related.map((r) => el('li', {}, [el('a', { href: `/${r.slug}/` }, [text(r.title)])]))),
+      el('ul', {}, items.map((r) => el('li', {}, [el('a', { href: `/${r.slug}/` }, [text(r.title)])]))),
     ]);
-    tree.children.splice(at, 0, box);
+    // Second box about two-thirds of the way down, for longer articles (insert the later one first).
+    if (related.length > 2 && paras.length >= 9) {
+      tree.children.splice(paras[Math.floor(paras.length * 0.66)][1] + 1, 0, box(related.slice(2, 4)));
+    }
+    tree.children.splice(paras[2][1] + 1, 0, box(related.slice(0, 2)));
   };
 }

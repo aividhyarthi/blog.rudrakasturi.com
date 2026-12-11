@@ -130,3 +130,39 @@
 .prose .also-read li { margin: 4px 0; font-family: var(--sans); font-size: .98rem; font-weight: 700; line-height: 1.35; }
 .prose .also-read a { color: var(--ink); text-decoration: none; }
 .prose .also-read a:hover { color: var(--cobalt); text-decoration: underline; }
+
+/* Share: round brand-colour icons */
+.share { gap: 10px; }
+.share-ico { width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; border: 0; color: #fff; cursor: pointer; text-decoration: none; transition: transform .15s ease, filter .15s ease; }
+.share-ico:hover { transform: translateY(-2px); filter: brightness(1.08); }
+.share-ico:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.share-ico.wa { background: #25d366; }
+.share-ico.x { background: #000; }
+.share-ico.li { background: #0a66c2; }
+.share-ico.fb { background: #1877f2; }
+.share-ico.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); }
+.share-ico.copy { background: #eef2ff; color: var(--ink); }
+.share-ico.more { background: #eef2ff; color: var(--ink); }
+.share-ico[hidden] { display: none !important; }
+
+/* Sidebar: popular-search chips and "more in" link */
+.chips-search a { font-weight: 600; }
+.chips-search a span { color: var(--soft); font-size: .9em; }
+.box-more { margin-top: 10px; font-size: .92rem; }
+.box-topic { border-color: var(--cobalt); }
+
+/* Home: compact "Browse by topic" grid (replaces six long carousels) */
+.topic-blocks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.topic-block { background: #fff; border: 2px solid var(--ink); border-radius: 14px; padding: 20px 22px; display: flex; flex-direction: column; }
+.topic-block h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-size: 1.3rem; margin: 0 0 10px; padding-bottom: 10px; border-bottom: 2px solid var(--line); }
+.topic-block h3 a { color: var(--ink); text-decoration: none; }
+.topic-block h3 small { font-size: .78rem; font-weight: 600; color: var(--soft); }
+.topic-block ul { list-style: none; margin: 0 0 12px; padding: 0; flex: 1; }
+.topic-block li { padding: 9px 0; border-bottom: 1px solid var(--line); }
+.topic-block li:last-child { border-bottom: 0; }
+.topic-block li a { color: var(--ink); font-weight: 700; line-height: 1.35; text-decoration: none; }
+.topic-block li a:hover { color: var(--cobalt); }
+@media (max-width: 1000px) { .topic-blocks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .topic-blocks { grid-template-columns: 1fr; } }
+.home-searches { padding-top: 40px; padding-bottom: 40px; }
+.home-searches .chips a { padding: 9px 14px; }

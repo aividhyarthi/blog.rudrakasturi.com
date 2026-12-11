@@ -1,10 +1,10 @@
 // Cover art for the AppRankr cross-promotion cards.
 import type { APIRoute } from 'astro';
-import { APPRANKR_POSTS } from '../../config';
+import { getAppRankrPosts } from '../../lib/apprankr';
 import { coverSvg } from '../../lib/cover';
 
-export function getStaticPaths() {
-  return APPRANKR_POSTS.map((p) => ({ params: { id: p.id }, props: { p } }));
+export async function getStaticPaths() {
+  return (await getAppRankrPosts()).map((p) => ({ params: { id: p.id }, props: { p } }));
 }
 
 export const GET: APIRoute = ({ props }) => {

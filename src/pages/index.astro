@@ -1,29 +1,35 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostEntry from '../components/PostEntry.astro';
-import Carousel from '../components/Carousel.astro';
-import AuditBanner from '../components/AuditBanner.astro';
-import AppRankrSection from '../components/AppRankrSection.astro';
 import Subscribe from '../components/Subscribe.astro';
 import PostCard from '../components/PostCard.astro';
-import { APPRANKR_POSTS, utm } from '../config';
+import { utm } from '../config';
+import { getAppRankrPosts } from '../lib/apprankr';
 import { getTags } from '../lib/posts';
-import WelcomeModal from '../components/WelcomeModal.astro';
-import { getAllPosts, readingTime, topicOf, topicColor, formatDate, pickPosts, SECTIONS, inSection } from '../lib/posts';
+import { getAllPosts, readingTime, topicOf, topicColor, formatDate, pickPosts, SECTIONS, inSection, searchLinks } from '../lib/posts';
 import { coverUrl } from '../lib/cover';
-import { SITE, TOOLS, TOP_STORIES, START_HERE, YEARS, NEWSLETTER, mailto } from '../config';
+import { SITE, TOOLS, TOP_STORIES, START_HERE, YEARS, NEWSLETTER, POPULAR_SEARCHES, mailto } from '../config';
 
 const all = await getAllPosts();
+const APPRANKR_POSTS = await getAppRankrPosts();
 const researched = all.filter((p) => p.data.sources.length > 0);
 const featured = researched[0] ?? all[0];
 // True reverse-chronological order, so the homepage is stable and predictable (no topic-mixing shuffle).
 const rest = all.filter((p) => p.slug !== featured.slug);
 const latestTab = rest.slice(0, 3); // "Latest News" tab, default
 const topStoriesTab = pickPosts(all, TOP_STORIES, [featured.slug]).slice(0, 3); // "Top Stories" tab (editor's picks)
-const latest = rest.slice(3, 12); // grid below the tabs
+const latest = rest.slice(3, 9); // grid below the tabs: two rows
 const appr = TOOLS.find((t) => t.name === 'AppRankr')!;
 const tool = TOOLS[0]; // main feed
-const rails = SECTIONS.map((sec) => ({ name: sec.name, slug: sec.slug, posts: all.filter((p) => inSection(p, sec)).slice(0, 9) })).filter((r) => r.posts.length >= 3);
+// "Browse by topic": three fresh headlines per section, never repeating a post already shown above.
+const shown = new Set([featured, ...latestTab, ...latest].map((p) => p.slug));
+const topicBlocks = SECTIONS.map((sec) => {
+  const inSec = all.filter((p) => inSection(p, sec));
+  const posts = inSec.filter((p) => !shown.has(p.slug)).slice(0, 3);
+  posts.forEach((p) => shown.add(p.slug));
+  return { name: sec.name, slug: sec.slug, count: inSec.length, posts };
+}).filter((b) => b.posts.length > 0);
+const homeSearches = searchLinks(all, [...new Set([...POPULAR_SEARCHES.default, ...POPULAR_SEARCHES.seo.slice(0, 4), ...POPULAR_SEARCHES.aeo.slice(0, 4), ...POPULAR_SEARCHES.llms.slice(0, 3), ...POPULAR_SEARCHES.google.slice(0, 3), ...POPULAR_SEARCHES.youtube.slice(0, 2)])]);
 const start = START_HERE.map((slug) => all.find((p) => p.slug === slug)).filter((p) => p !== undefined);
 const origin = new URL(Astro.site!).origin;
 const home = [
@@ -109,29 +115,14 @@ const home = [
   <section class="feed">
     <div class="wrap">
       <div class="section-head">
-        <p class="label">More to read</p>
-        <h2>More from the blog</h2>
+        <p class="label">Latest</p>
+        <h2>Fresh from the blog</h2>
       </div>
       <div class="card-grid">
         {latest.map((p) => <PostCard post={p} />)}
       </div>
       <p class="more"><a class="link-arrow" href="/blog/">All {all.length} articles &rarr;</a></p>
 
-      <div class="widget-row">
-        <section class="widget">
-          <p class="label">App store insights</p>
-          <ul>
-            {APPRANKR_POSTS.slice(0, 3).map((p) => <li><a href={utm(p.url, 'home-widget')} rel="noopener">{p.title}</a></li>)}
-          </ul>
-          <a class="link-arrow" href={utm(appr.url, 'home-widget')} rel="noopener">More on AppRankr &rarr;</a>
-        </section>
-        <section class="widget widget-tool">
-          <p class="label">Free tool</p>
-          <h3>{tool.name}</h3>
-          <p>{tool.blurb}</p>
-          <a class="btn" href={utm(tool.url, 'home-widget')} rel="noopener">Try it &rarr;</a>
-        </section>
-      </div>
     </div>
   </section>
 
@@ -154,17 +145,39 @@ const home = [
     </section>
   )}
 
-  {rails.map((r, i) => (
-    <section class:list={['section', { 'section-sky': i % 2 === 0 }]}>
+  <section class="section section-sky">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Browse by topic</p>
+        <h2>Pick what you care about</h2>
+      </div>
+      <div class="topic-blocks">
+        {topicBlocks.map((b) => (
+          <section class="topic-block">
+            <h3><a href={`/category/${b.slug}/`}>{b.name}</a><small>{b.count} articles</small></h3>
+            <ul>
+              {b.posts.map((p) => <li><a href={`/${p.slug}/`}>{p.data.title}</a></li>)}
+            </ul>
+            <a class="link-arrow" href={`/category/${b.slug}/`}>All {b.name} &rarr;</a>
+          </section>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {homeSearches.length > 0 && (
+    <section class="section home-searches">
       <div class="wrap">
-        <Carousel label="Topic" title={r.name} href={`/category/${r.slug}/`} posts={r.posts} />
+        <div class="section-head">
+          <p class="label">Popular searches</p>
+          <h2>What readers look for</h2>
+        </div>
+        <div class="chips chips-search">
+          {homeSearches.map((k) => <a href={k.href}><span aria-hidden="true">&#8981;</span> {k.label}</a>)}
+        </div>
       </div>
     </section>
-  ))}
-
-  <div class="wrap" style="padding-top: 24px; padding-bottom: 56px;"><AuditBanner medium="home" /></div>
-
-  <AppRankrSection />
+  )}
 
   {NEWSLETTER.enabled && (
     <section class="section section-tint" id="subscribe">
@@ -181,5 +194,4 @@ const home = [
       <a class="btn btn-ghost" href={mailto}>Email {SITE.email}</a>
     </div>
   </section>
-  <WelcomeModal />
 </BaseLayout>

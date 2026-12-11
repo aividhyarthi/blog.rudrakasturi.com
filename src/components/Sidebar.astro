@@ -1,15 +1,23 @@
 ---
-import { getAllPosts, getSections, getTags, topicOf, formatDate } from '../lib/posts';
+import { getAllPosts, getSections, topicOf, formatDate, searchLinks, SECTIONS, inSection } from '../lib/posts';
 import { coverUrl } from '../lib/cover';
 import Subscribe from './Subscribe.astro';
-import { NEWSLETTER, START_HERE, TOOLS, APPRANKR_POSTS, utm } from '../config';
+import { NEWSLETTER, START_HERE, TOOLS, POPULAR_SEARCHES, utm } from '../config';
+import { getAppRankrPosts } from '../lib/apprankr';
 
-const { exclude = '' } = Astro.props as { exclude?: string };
+const { exclude = '', topic, listing = false } = Astro.props as { exclude?: string; topic?: { name: string; slug: string }; listing?: boolean };
 const all = await getAllPosts();
-const latest = all.filter((p) => p.slug !== exclude).slice(0, 5);
+const sec = topic ? SECTIONS.find((s) => s.slug === topic.slug) : undefined;
+// "More in <category>": same menu section, or same category for posts outside the six sections
+const inTopic = topic && !listing
+  ? all.filter((p) => p.slug !== exclude && (sec ? inSection(p, sec) : topicOf(p).slug === topic.slug)).slice(0, 5)
+  : [];
+const shownInTopic = new Set(inTopic.map((p) => p.slug));
+const latest = all.filter((p) => p.slug !== exclude && !shownInTopic.has(p.slug)).slice(0, 5);
+const searches = searchLinks(all, POPULAR_SEARCHES[sec?.slug ?? 'default'] ?? POPULAR_SEARCHES.default, exclude);
 const must = START_HERE.map((s) => all.find((p) => p.slug === s)).filter((p) => p && p.slug !== exclude).slice(0, 5) as typeof all;
 const topics = getSections(all);
-const tags = getTags(all, 4).slice(0, 18);
+const APPRANKR_POSTS = await getAppRankrPosts();
 const appr = TOOLS.find((t) => t.name === 'AppRankr')!;
 ---
 
@@ -17,6 +25,30 @@ const appr = TOOLS.find((t) => t.name === 'AppRankr')!;
   {NEWSLETTER.enabled && (
     <section class="box box-news">
       <Subscribe variant="box" />
+    </section>
+  )}
+
+  {inTopic.length > 0 && (
+    <section class="box box-topic">
+      <h3>More in {topic!.name}</h3>
+      <ul class="mini">
+        {inTopic.map((p) => (
+          <li>
+            <a href={`/${p.slug}/`} class="mini-thumb" tabindex="-1" aria-hidden="true"><img src={coverUrl(p)} alt={p.data.title} loading="lazy" width="120" height="63" /></a>
+            <div><a href={`/${p.slug}/`}>{p.data.title}</a><small>{formatDate(p.data.date)}</small></div>
+          </li>
+        ))}
+      </ul>
+      <p class="box-more"><a class="link-arrow" href={`/category/${topic!.slug}/`}>All {topic!.name} articles &rarr;</a></p>
+    </section>
+  )}
+
+  {searches.length > 0 && (
+    <section class="box">
+      <h3>Popular searches{topic ? ` in ${topic.name}` : ''}</h3>
+      <div class="chips chips-tight chips-search">
+        {searches.map((k) => <a href={k.href}><span aria-hidden="true">&#8981;</span> {k.label}</a>)}
+      </div>
     </section>
   )}
 
@@ -46,12 +78,6 @@ const appr = TOOLS.find((t) => t.name === 'AppRankr')!;
     </div>
   </section>
 
-  <section class="box">
-    <h3>Popular tags</h3>
-    <div class="chips chips-tight">
-      {tags.map((t) => <a href={`/tag/${t.slug}/`}>{t.name} <small>{t.count}</small></a>)}
-    </div>
-  </section>
 
   <section class="box">
     <h3>App store insights</h3>
