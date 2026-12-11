@@ -1,5 +1,5 @@
 ---
-title: "Microsoft’s 1,000% Copilot Culture: The Human Cost of the AI Race"
+title: "Microsoft’s Copilot Chief Says Building a Competitive AI Assistant Requires a Level of Commitment Some Employees Didn’t Sign Up For"
 description: "Microsoft Copilot chief Jacob Andreou says building a competitive AI assistant needs people who are 1,000% committed. The remark, made as a large voluntary buyout programme closes, raises questions about work, ambition and burnout in the AI industry."
 date: "2026-12-11"
 author: "Rudra Kasturi"
@@ -9,7 +9,7 @@ draft: true
 image: "/images/microsoft-copilot-work-culture/copilot-work-culture.svg"
 ---
 
-# Microsoft’s 1,000% Copilot Culture: The Human Cost of the AI Race
+# Microsoft’s Copilot Chief Says Building a Competitive AI Assistant Requires a Level of Commitment Some Employees Didn’t Sign Up For
 
 Building a competitive AI assistant is no longer just a product challenge. It is becoming a test of how much time, energy and commitment a company expects from the people building it.
 
