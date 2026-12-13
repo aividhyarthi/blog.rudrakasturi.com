@@ -1,6 +1,6 @@
 ---
 title: "OpenAI Adds Organisation Level Controls for Text Watermarking"
-date: 2026-12-13T07:26:00+05:30
+date: 2026-12-13T10:00:00+05:30
 description: "OpenAI's December 11 API update lets eligible organisations manage text watermarking settings centrally, with project level overrides."
 categories: ["OpenAI", "AI", "Technology", "Content Governance"]
 tags: ["Text Watermarking", "Content Provenance", "OpenAI API", "AI Governance", "Admin API"]
@@ -14,7 +14,6 @@ sources:
     url: "https://openai.com/index/eu-text-provenance/"
     publisher: "OpenAI"
     reviewed: "2026-12-13"
-draft: true
 playbook: false
 ---
 

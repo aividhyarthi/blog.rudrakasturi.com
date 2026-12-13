@@ -1,6 +1,6 @@
 ---
 title: "Google Updates UGC Fresh Data Eligibility for Forums and Q&A Platforms"
-date: 2026-12-13T07:25:00+05:30
+date: 2026-12-13T09:10:00+05:30
 description: "Google's December 11 documentation update says public creator profiles are optional for forums and Q&A platforms, while unique creator attribution remains essential."
 categories: ["Google", "SEO", "AEO", "Community"]
 tags: ["UGC Fresh Data Program", "Forums", "Q&A", "QAPage", "Google Search"]
@@ -14,7 +14,6 @@ sources:
     url: "https://developers.google.com/search/docs/appearance/ugc-fresh-data-program"
     publisher: "Google Search Central"
     reviewed: "2026-12-13"
-draft: true
 playbook: false
 ---
 

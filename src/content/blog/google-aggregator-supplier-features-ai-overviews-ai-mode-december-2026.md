@@ -1,6 +1,6 @@
 ---
 title: "Google Brings Aggregator and Supplier Features Into AI Overviews and AI Mode"
-date: 2026-12-13T07:28:00+05:30
+date: 2026-12-13T11:40:00+05:30
 description: "Google's December 4 documentation update confirms aggregator and direct supplier features can appear in AI Overviews and AI Mode, with important regional limits."
 categories: ["Google", "SEO", "AEO", "Ecommerce"]
 tags: ["Google AI Overviews", "AI Mode", "Aggregator Feature", "Supplier Feature", "Marketplaces", "Vertical Search"]
@@ -18,7 +18,6 @@ sources:
     url: "https://developers.google.com/search/docs/appearance/supplier-feature"
     publisher: "Google Search Central"
     reviewed: "2026-12-13"
-draft: true
 playbook: false
 ---
 

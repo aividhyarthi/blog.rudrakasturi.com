@@ -1,6 +1,6 @@
 ---
 title: "Perplexity's Agent API Can Now Browse and Interact With Websites"
-date: 2026-12-13T07:27:00+05:30
+date: 2026-12-13T10:50:00+05:30
 description: "Perplexity has added a Chromium browser to its Agent API, allowing agents to navigate pages, interact with forms and read dynamic website content."
 categories: ["Perplexity", "AI Agents", "AEO", "Technology"]
 tags: ["Perplexity Agent API", "Browser Agents", "Chromium", "Accessibility Tree", "Website Automation"]
@@ -14,7 +14,6 @@ sources:
     url: "https://docs.perplexity.ai/"
     publisher: "Perplexity"
     reviewed: "2026-12-13"
-draft: true
 playbook: false
 ---
 
