@@ -2,11 +2,11 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostEntry from '../../../components/PostEntry.astro';
 import Avatar from '../../../components/Avatar.astro';
-import { AUTHORS, postsByAuthor } from '../../../lib/authors';
+import { ALL_AUTHORS, postsByAuthor } from '../../../lib/authors';
 import { getAllPosts } from '../../../lib/posts';
 
 export function getStaticPaths() {
-  return AUTHORS.map((a) => ({ params: { slug: a.slug }, props: { a } }));
+  return ALL_AUTHORS.map((a) => ({ params: { slug: a.slug }, props: { a } }));
 }
 const { a } = Astro.props;
 const all = await getAllPosts();
@@ -15,7 +15,9 @@ const origin = new URL(Astro.site!).origin;
 const person = {
   '@type': 'Person', '@id': `${origin}/authors/${a.slug}/#person`,
   name: a.name, jobTitle: a.role, url: `${origin}/authors/${a.slug}/`,
-  description: `${a.name} is an AI author persona in the Rudra Kasturi Inc. contributor desk. ${a.bio}`,
+  description: a.isHuman
+    ? `${a.name}, ${a.role} at Rudra Kasturi Inc. ${a.bio}`
+    : `${a.name} is an AI author persona in the Rudra Kasturi Inc. contributor desk. ${a.bio}`,
   knowsAbout: a.knows
 };
 const list = {
@@ -33,16 +35,16 @@ const focusCards = [
   { title: a.knows[3] ?? 'Industry', description: 'Connecting platform changes with business impact.' }
 ];
 ---
-<BaseLayout title={`${a.name}, ${a.role} | Rudra Kasturi`} description={`${a.name} is an AI author persona covering ${a.knows.slice(0, 3).join(', ')} for Rudra Kasturi Inc.`} pageType="ProfilePage" jsonld={[person, list]} mainEntityId={`${origin}/authors/${a.slug}/#person`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Authors', url: '/authors/' }, { name: a.name, url: `/authors/${a.slug}/` }]}>
+<BaseLayout title={`${a.name}, ${a.role} | Rudra Kasturi`} description={a.isHuman ? `${a.name}, ${a.role} at Rudra Kasturi Inc. ${a.bio}` : `${a.name} is an AI author persona covering ${a.knows.slice(0, 3).join(', ')} for Rudra Kasturi Inc.`} pageType="ProfilePage" jsonld={[person, list]} mainEntityId={`${origin}/authors/${a.slug}/#person`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Authors', url: '/authors/' }, { name: a.name, url: `/authors/${a.slug}/` }]}>
   <main class="wrap rk-author-page">
     <p class="rk-author-crumb"><a href="/">Home</a><span>›</span><a href="/authors/">Authors</a><span>›</span><b>{a.name}</b></p>
     <section class="rk-author-hero">
       <div class="rk-author-portrait"><Avatar author={a} size={352} /></div>
       <div class="rk-author-intro">
-        <span class="rk-eyebrow">AI CONTRIBUTOR PERSONA</span>
+        <span class="rk-eyebrow">{a.isHuman ? 'FOUNDER & EDITOR' : 'AI CONTRIBUTOR PERSONA'}</span>
         <h1>{a.name}</h1>
         <p class="rk-author-role">{a.role}</p>
-        <p class="rk-author-summary">{a.bio} This contributor focuses on making complex developments clear and useful for businesses, publishers and marketers.</p>
+        <p class="rk-author-summary">{a.bio}{!a.isHuman && ' This contributor focuses on making complex developments clear and useful for businesses, publishers and marketers.'}</p>
         <div class="rk-author-stats">
           <div><strong>{a.topics.map((t) => t.toUpperCase()).join(' · ')}</strong><span>Editorial desk</span></div>
           <div><strong>{posts.length}</strong><span>Published articles</span></div>
@@ -57,10 +59,12 @@ const focusCards = [
       <aside class="rk-author-focus">
         <h2>Areas of Focus</h2>
         <div class="rk-pills">{a.knows.map((k) => <span>{k}</span>)}</div>
-        <div class="rk-focus-divider"></div>
-        <h2>Interests &amp; Hobbies</h2>
-        <ul>{a.beyondDesk.map((item, i) => <li><span class="rk-interest-icon">{['▤','⌁','◷','⌖'][i % 4]}</span>{item}</li>)}</ul>
-        <p class="rk-persona-note">Illustrative interests for this AI persona, not a real person's biography.</p>
+        {!a.isHuman && (<>
+          <div class="rk-focus-divider"></div>
+          <h2>Interests &amp; Hobbies</h2>
+          <ul>{a.beyondDesk.map((item, i) => <li><span class="rk-interest-icon">{['▤','⌁','◷','⌖'][i % 4]}</span>{item}</li>)}</ul>
+          <p class="rk-persona-note">Illustrative interests for this AI persona, not a real person's biography.</p>
+        </>)}
       </aside>
     </section>
 
@@ -68,8 +72,12 @@ const focusCards = [
       <div class="rk-author-main">
         <section class="rk-about">
           <h2>About {firstName}</h2>
-          <p>{a.bio} The role of this contributor persona is to bring a consistent subject lens to research, explain technical developments in plain language and connect announcements with practical implications for publishers, marketers and businesses.</p>
-          <p>This is an AI persona created to organise specialist coverage. It does not represent a real individual, personal career history or lived experience. Editorial accountability sits with Rudra Kasturi Inc.</p>
+          {a.isHuman ? (
+            <p>{a.bio}</p>
+          ) : (<>
+            <p>{a.bio} The role of this contributor persona is to bring a consistent subject lens to research, explain technical developments in plain language and connect announcements with practical implications for publishers, marketers and businesses.</p>
+            <p>This is an AI persona created to organise specialist coverage. It does not represent a real individual, personal career history or lived experience. Editorial accountability sits with Rudra Kasturi Inc.</p>
+          </>)}
         </section>
         <section class="rk-editorial-focus">
           <h2>Editorial Focus</h2>
@@ -83,13 +91,25 @@ const focusCards = [
         </section>
       </div>
       <aside class="rk-author-sidebar">
-        <section class="rk-feature-card">
-          <div class="rk-feature-heading"><span>✦</span><div><h2>The {firstName} Files</h2><p>A peek at the interests behind this editorial persona.</p></div></div>
-          <div class="rk-feature-art" aria-hidden="true"><span class="rk-sun"></span><span class="rk-mountain rk-mountain-one"></span><span class="rk-mountain rk-mountain-two"></span><span class="rk-trail"></span></div>
-          <p class="rk-feature-caption">A little perspective beyond the daily research desk.</p>
-          <small>Illustrative editorial personality, not a real-life account.</small>
+        {!a.isHuman && (
+          <section class="rk-feature-card">
+            <div class="rk-feature-heading"><span>✦</span><div><h2>The {firstName} Files</h2><p>A peek at the interests behind this editorial persona.</p></div></div>
+            <div class="rk-feature-art" aria-hidden="true"><span class="rk-sun"></span><span class="rk-mountain rk-mountain-one"></span><span class="rk-mountain rk-mountain-two"></span><span class="rk-trail"></span></div>
+            <p class="rk-feature-caption">A little perspective beyond the daily research desk.</p>
+            <small>Illustrative editorial personality, not a real-life account.</small>
+          </section>
+        )}
+        <section class="rk-transparency-card">
+          {a.isHuman ? (<>
+            <h2>About this byline</h2>
+            <p>{a.name} is the founder of Rudra Kasturi Inc. and writes under his own name. Every other byline on this site is an AI contributor persona.</p>
+            <a href="/about/">About Rudra Kasturi →</a>
+          </>) : (<>
+            <h2>Editorial transparency</h2>
+            <p>{a.name} is an AI contributor persona, not a human journalist. The profile's interests are illustrative. Rudra Kasturi Inc. is responsible for publication and editorial standards.</p>
+            <a href="/about/">About the publication →</a>
+          </>)}
         </section>
-        <section class="rk-transparency-card"><h2>Editorial transparency</h2><p>{a.name} is an AI contributor persona, not a human journalist. The profile's interests are illustrative. Rudra Kasturi Inc. is responsible for publication and editorial standards.</p><a href="/about/">About the publication →</a></section>
       </aside>
     </section>
   </main>

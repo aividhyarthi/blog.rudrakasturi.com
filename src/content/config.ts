@@ -24,6 +24,8 @@ const blog = defineCollection({
     draft: z.boolean().default(false),
     // true = listed automatically at the bottom of the AEO and GEO playbook page.
     playbook: z.boolean().default(false),
+    // Author slug override, e.g. "rudra-kasturi". Omit to let the editorial desk assign an AI contributor persona.
+    author: z.string().optional(),
   }),
 });
 

@@ -15,7 +15,20 @@ export interface Author {
   skin: string; hair: string; shirt: string; bg: string;
   style: 'short' | 'long' | 'bun' | 'curly' | 'bald';
   glasses?: boolean; beard?: boolean;
+  isHuman?: boolean; // true for a real person (currently just the founder); skips the AI-persona framing and avatar generator
+  photo?: string; // real photo path, used instead of the generated avatar when isHuman is true
 }
+
+// The site's one real, named author. Posts opt into this byline with `author: "rudra-kasturi"`
+// in their frontmatter; everything else keeps the AI contributor rotation below.
+export const RUDRA: Author = {
+  slug: 'rudra-kasturi', name: 'Rudra Kasturi', role: 'Founder & Editor', topics: [],
+  bio: "24+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, Snapdeal, BYJU's and India Today; founder, educator and advisor.",
+  knows: ['SEO', 'AEO', 'AI Search', 'Growth'],
+  interests: [], beyondDesk: [],
+  skin: '', hair: '', shirt: '', bg: '', style: 'short',
+  isHuman: true, photo: '/images/rudra-googleio.jpeg',
+};
 
 export const AUTHORS: Author[] = [
   { slug: 'aarav-menon', name: 'Aarav Menon', role: 'Technical SEO Analyst', topics: ['seo'],
@@ -82,9 +95,14 @@ export const AUTHORS: Author[] = [
 
 // Authors with no photo yet; they keep the illustrated avatar until one is supplied.
 export const NO_PHOTO = ['elena-petrova', 'marcus-bell'];
-export const avatarPath = (slug: string) => (NO_PHOTO.includes(slug) ? `/authors/${slug}.svg` : `/images/authors/${slug}.jpg`);
+export const avatarPath = (slug: string) => (
+  slug === RUDRA.slug ? RUDRA.photo! : NO_PHOTO.includes(slug) ? `/authors/${slug}.svg` : `/images/authors/${slug}.jpg`
+);
 
-export const authorBySlug = (slug: string) => AUTHORS.find((a) => a.slug === slug)!;
+// Every author with a profile page: the AI contributor desk plus the one real author.
+export const ALL_AUTHORS: Author[] = [...AUTHORS, RUDRA];
+
+export const authorBySlug = (slug: string) => ALL_AUTHORS.find((a) => a.slug === slug)!;
 
 export function authorsForTopic(topicSlug: string): Author[] {
   return AUTHORS.filter((a) => a.topics.includes(topicSlug));
@@ -96,8 +114,11 @@ function hash(s: string): number {
   return h;
 }
 
-// Each article gets one author from the desk that covers its main topic (stable between builds).
+// A post can pin itself to a real author via frontmatter `author: "<slug>"`. Otherwise it
+// gets one AI contributor persona from the desk that covers its main topic (stable between builds).
 export function authorOf(post: Post): Author {
+  const override = (post.data as { author?: string }).author;
+  if (override === RUDRA.slug) return RUDRA;
   const pool = authorsForTopic(topicOf(post).slug);
   const list = pool.length ? pool : AUTHORS;
   return list[hash(post.slug) % list.length];
