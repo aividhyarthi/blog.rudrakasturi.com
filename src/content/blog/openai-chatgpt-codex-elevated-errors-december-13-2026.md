@@ -15,7 +15,6 @@ sources:
     publisher: "OpenAI"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 OpenAI reported elevated error rates affecting ChatGPT and Codex on December 13, 2026. The incident also affected ChatGPT Work, Dots, Codex on the web, Codex API, the command-line interface and the VS Code extension.

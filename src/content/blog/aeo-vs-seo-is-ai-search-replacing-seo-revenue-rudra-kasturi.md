@@ -2,8 +2,7 @@
 title: "AEO vs SEO: Is AI Search Replacing the Revenue That Search Built?"
 description: "AI referrals can convert well, but the latest research shows they are still far smaller than organic search. Rudra Kasturi examines the economics of SEO, PPC and AEO, what the numbers say today, and what businesses should prepare for next."
 author: "Rudra Kasturi"
-date: "2026-12-14"
-draft: true
+date: 2026-12-14T08:40:00+05:30
 tags:
   - SEO
   - AEO
@@ -11,11 +10,24 @@ tags:
   - AI Search
   - Digital Marketing
   - Revenue
+sources:
+  - title: "ChatGPT Referrals to E-Commerce Websites: How Do LLMs Compare Against Traditional Channels?"
+    url: "https://pubsonline.informs.org/doi/10.1287/mksc.2025.0489"
+    publisher: "Marketing Science"
+    reviewed: "2026-12-14"
+  - title: "AI traffic and US retail performance"
+    url: "https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday"
+    publisher: "Adobe"
+    reviewed: "2026-12-14"
+  - title: "AI Referral Traffic Benchmark 2026"
+    url: "https://www.seoworks.co.uk/downloads/ai-referral-traffic-benchmark/"
+    publisher: "The SEO Works"
+    reviewed: "2026-12-14"
+  - title: "The Impact of Google AI Overviews on Publisher Traffic and User Experience: Evidence from a Field Experiment"
+    url: "https://papers.ssrn.com/sol3/papers.cfm?abstractid=6513059"
+    publisher: "SSRN"
+    reviewed: "2026-12-14"
 ---
-
-# AEO vs SEO: Is AI Search Replacing the Revenue That Search Built?
-
-**By Rudra Kasturi**
 
 Every few years, digital marketing discovers a new shortcut to customer attention.
 

@@ -1,6 +1,6 @@
 ---
 title: "From Citation Selection to Citation Absorption: A Better Way to Measure GEO"
-date: 2026-12-14T09:40:00+05:30
+date: 2026-12-14T12:50:00+05:30
 description: "A 2026 research paper proposes measuring not only which pages AI search cites, but also how much their information is absorbed into generated answers."
 categories: ["AEO", "GEO", "SEO", "Research"]
 tags: ["Citation Absorption", "GEO Measurement", "AI Search", "Research", "Content Visibility"]
@@ -11,7 +11,6 @@ sources:
     publisher: "arXiv"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 An AI search engine may cite ten pages in an answer, but that does not mean all ten pages influenced the answer equally. One source may provide the central explanation. Another may support a single fact. A third may appear in the citation list without contributing much visible information.

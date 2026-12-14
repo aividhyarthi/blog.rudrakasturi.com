@@ -11,7 +11,6 @@ sources:
     publisher: "Group-IB"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 A new threat intelligence report from cybersecurity company Group-IB describes how attackers used an AI agent during intrusions against financial organisations. In one investigation, Group-IB says it recovered the agent's logs from an attacker's server and found that the agent had spent 54 hours inside a financial company, generated more than 2,000 attack templates and approximately 400 scripts, and reached 15.6 million records.

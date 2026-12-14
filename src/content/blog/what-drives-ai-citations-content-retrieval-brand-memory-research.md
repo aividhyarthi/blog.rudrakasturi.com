@@ -1,6 +1,6 @@
 ---
 title: "What Drives AI Citations: Content, Retrieval or Brand Memory?"
-date: 2026-12-14T09:20:00+05:30
+date: 2026-12-14T11:10:00+05:30
 description: "A study of 158,099 AI answers and 468,037 citations finds retrieval explains more citation variation than measured page properties within a website."
 categories: ["AEO", "GEO", "SEO", "Research"]
 tags: ["AI Citations", "Retrieval", "Brand Visibility", "Generative Search", "Research"]
@@ -11,7 +11,6 @@ sources:
     publisher: "arXiv"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 A brand can appear in an AI answer without its website being cited. A page can be well written and still never enter the set of sources an AI search system considers. These are two different visibility problems.

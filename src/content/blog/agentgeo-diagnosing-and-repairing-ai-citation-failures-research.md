@@ -1,6 +1,6 @@
 ---
 title: "AgentGEO Research: Diagnose Why AI Search Does Not Cite Your Page"
-date: 2026-12-14T09:00:00+05:30
+date: 2026-12-14T09:30:00+05:30
 description: "A Virginia Tech and Zhejiang University research paper proposes diagnosing citation failures before rewriting pages. Here is what AgentGEO tests and what publishers can learn."
 categories: ["AEO", "GEO", "SEO", "Research"]
 tags: ["AgentGEO", "AI Citations", "Generative Engine Optimization", "Research", "Content Strategy"]
@@ -15,7 +15,6 @@ sources:
     publisher: "Search Engine Land"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 A page can be useful, accurate and well written and still fail to appear in an AI-generated answer. The usual response is to rewrite the page, add more statistics, insert FAQs or increase the word count.

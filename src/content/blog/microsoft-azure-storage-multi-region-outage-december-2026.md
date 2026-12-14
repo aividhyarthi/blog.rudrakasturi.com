@@ -11,7 +11,6 @@ sources:
     publisher: "Microsoft"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 Microsoft is working to restore Azure Storage infrastructure after an incident disrupted a subset of storage resources across multiple regions. The company says the issue began at approximately 17:30 UTC on December 13, 2026, and that services depending on the affected storage infrastructure may also experience disruption.

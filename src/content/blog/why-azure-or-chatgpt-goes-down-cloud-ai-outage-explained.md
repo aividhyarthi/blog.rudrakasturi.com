@@ -1,6 +1,6 @@
 ---
 title: "Why Does Azure Go Down or GPT Stop Working? What Actually Happens Behind an Outage"
-date: 2026-12-14T12:00:00+05:30
+date: 2026-12-14T14:30:00+05:30
 description: "A plain-English explainer of cloud and AI outages: how failures travel through servers, storage, APIs and model services, how engineers detect them and how recovery works."
 categories: ["Cloud Computing", "Artificial Intelligence", "Technology", "Explainers"]
 tags: ["Azure Outage", "ChatGPT Outage", "Cloud Infrastructure", "Site Reliability Engineering", "Incident Response", "AI Infrastructure"]
@@ -19,7 +19,6 @@ sources:
     publisher: "The Register"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 When Azure goes down or ChatGPT stops responding, the experience looks simple: a page does not load, a prompt fails, a file cannot be opened or an application displays an error.

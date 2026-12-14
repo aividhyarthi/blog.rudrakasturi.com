@@ -1,6 +1,6 @@
 ---
 title: "Answer Bubbles: Research Finds AI Search Can Create Different Information Realities"
-date: 2026-12-14T09:30:00+05:30
+date: 2026-12-14T12:00:00+05:30
 description: "An EMNLP 2026 study of 11,000 queries finds source-selection biases across AI search systems and raises questions about publisher visibility and answer reliability."
 categories: ["AI Research", "AEO", "GEO", "Media"]
 tags: ["Answer Bubbles", "EMNLP 2026", "AI Search", "Source Diversity", "Publisher Visibility"]
@@ -11,7 +11,6 @@ sources:
     publisher: "Association for Computational Linguistics, Findings of EMNLP 2026"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 When two people ask the same question to different AI search systems, they may not see the same sources, the same evidence or even the same level of uncertainty.

@@ -1,6 +1,6 @@
 ---
 title: "Google AI Overview Links Rose to 71%, Then Fell to 15%. What Changed?"
-date: 2026-12-14T12:00:00+05:30
+date: 2026-12-14T13:40:00+05:30
 description: "Peec AI's tracking shows a sharp rise and fall in external links inside Google AI Overviews. Here is what the numbers show, what they do not prove, and what publishers and SEO teams should measure next."
 categories: ["SEO", "AEO", "Google Search", "AI Search", "Research"]
 tags: ["Google AI Overviews", "Peec AI", "External Links", "Inline Links", "AEO", "GEO", "Search Console", "Publisher Traffic"]
@@ -23,7 +23,6 @@ sources:
     publisher: "Google Search Central"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 Google AI Overviews appeared to be opening more doors to the web. Then the numbers moved in the opposite direction.

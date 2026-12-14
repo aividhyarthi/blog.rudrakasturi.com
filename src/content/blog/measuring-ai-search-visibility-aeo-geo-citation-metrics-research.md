@@ -1,6 +1,6 @@
 ---
 title: "AI Search Visibility Scores Can Mislead: A Research Guide to Measuring Citations"
-date: 2026-12-14T09:10:00+05:30
+date: 2026-12-14T10:20:00+05:30
 description: "A November 2026 arXiv paper explains why AI citation rates are difficult to compare and why AEO and GEO reporting needs repeated measurements."
 categories: ["AEO", "GEO", "SEO", "Research"]
 tags: ["AI Search Measurement", "Citation Rate", "AEO Metrics", "GEO Metrics", "Research"]
@@ -11,7 +11,6 @@ sources:
     publisher: "arXiv"
     reviewed: "2026-12-14"
 playbook: false
-draft: true
 ---
 
 A brand's AI visibility score may rise from 20% to 35% in a monthly report. It is tempting to conclude that the brand has become more visible across AI search. But what if the second report used different questions, a different capture method or a different mix of engines?
