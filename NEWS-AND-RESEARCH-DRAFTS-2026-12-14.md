@@ -26,6 +26,12 @@ This bundle contains eight unpublished editorial drafts: three news stories and 
 - Answer Bubbles: Findings of EMNLP 2026, ACL Anthology 2026.findings-emnlp.8. Findings are tied to the study's five systems and 11,000-query sample.
 - Citation absorption: arXiv paper 2604.25707, April 28, 2026. Treat its dataset findings as descriptive and do not imply that page length alone causes greater influence.
 
+## Additional explainer
+
+[Why Azure or ChatGPT goes down: what happens behind a cloud and AI outage](src/content/blog/why-azure-or-chatgpt-goes-down-cloud-ai-outage-explained.md)
+
+This is a separate evergreen explainer, not a ninth item in the three-news/five-research package. It distinguishes the confirmed Azure Host Agent issue from the OpenAI elevated-error incident, explains the service layers, detection, mitigation and recovery, and avoids claiming a causal connection.
+
 ## Draft links
 
 ### News
