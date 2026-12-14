@@ -1,4 +1,3 @@
-import { noDashesFull as noDashes } from '../../plugins/dashes.mjs';
 import { defineCollection, z } from 'astro:content';
 
 const blog = defineCollection({
@@ -7,7 +6,7 @@ const blog = defineCollection({
     title: z.string(), // titles are never altered
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    description: z.string().default('').transform((v) => noDashes(v)),
+    description: z.string().default(''),
     tag: z.string().optional(), // legacy single tag
     categories: z.array(z.string()).default([]), // WordPress categories
     tags: z.array(z.string()).default([]), // WordPress tags
@@ -17,7 +16,7 @@ const blog = defineCollection({
     // Old WordPress address of this post, e.g. /2023/05/12/my-post/
     legacyPath: z.string().optional(),
     // One-paragraph summary shown at the top of the article.
-    tldr: z.string().optional().transform((v) => (v ? noDashes(v) : v)),
+    tldr: z.string().optional(),
     // Where the story comes from. Every researched article must list its sources.
     sources: z
       .array(z.object({ title: z.string(), url: z.string().url(), publisher: z.string(), reviewed: z.string().optional() }))
