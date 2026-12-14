@@ -4,7 +4,7 @@ import { defineCollection, z } from 'astro:content';
 const blog = defineCollection({
   type: 'content',
   schema: z.object({
-    title: z.string().transform((v) => noDashes(v)),
+    title: z.string(), // titles are never altered
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     description: z.string().default('').transform((v) => noDashes(v)),
