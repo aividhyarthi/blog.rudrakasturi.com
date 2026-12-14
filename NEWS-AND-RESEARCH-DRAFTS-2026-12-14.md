@@ -46,6 +46,12 @@ This is a separate evergreen explainer, not a ninth item in the three-news/five-
 7. [Answer Bubbles: source diversity and information exposure](src/content/blog/answer-bubbles-ai-search-source-diversity-emnlp-2026.md)
 8. [Citation selection versus citation absorption](src/content/blog/from-citation-selection-to-citation-absorption-geo-measurement-research.md)
 
+## Additional AEO analysis
+
+[Google AI Overview links rose to 71%, then fell to 15%: what changed?](src/content/blog/google-ai-overview-external-links-71-percent-to-15-percent-peec-ai-analysis.md)
+
+This is a separate draft based on the two Peec AI charts supplied for review and corroborating reporting from Search Engine Roundtable, Search Engine Journal and Google. It distinguishes link presence from citations, clicks and traffic, and flags that the September and December chart labels are not identical. The article includes image references for the two supplied screenshots; the image files still need to be added to `public/images` using the referenced filenames before the images render on the live site.
+
 ## Publication checklist
 
 - Recheck Azure and OpenAI status pages immediately before publication.
