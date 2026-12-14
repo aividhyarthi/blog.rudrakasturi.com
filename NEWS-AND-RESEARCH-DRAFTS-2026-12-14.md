@@ -1,0 +1,51 @@
+# AI, Cloud and AEO Research Drafts for Review: 14 December 2026
+
+This bundle contains eight unpublished editorial drafts: three news stories and five research explainers. All eight articles have `draft: true` in their frontmatter and are not approved for publication.
+
+## Editorial status
+
+| # | Type | Story | Status |
+|---|---|---|---|
+| 1 | News | Microsoft Azure Storage multi-region outage | Draft; update live recovery status before publishing |
+| 2 | News | OpenAI elevated errors affecting ChatGPT and Codex | Draft; verify incident resolution before publishing |
+| 3 | News / security | Group-IB report on AI-assisted financial intrusions | Draft; report was published December 10, not within the December 13–14 24-hour window |
+| 4 | Research | AgentGEO diagnoses and repairs AI citation failures | Draft; distinguish benchmark results from live platform guarantees |
+| 5 | Research | Measuring AI Search visibility and citation metrics | Draft; explain measurement limitations |
+| 6 | Research | What drives AI citations: retrieval, content and brand memory | Draft; attribute dataset and findings to the paper |
+| 7 | Research | Answer Bubbles and source selection bias in AI-mediated search | Draft; avoid generalising beyond the study sample |
+| 8 | Research | Citation selection versus citation absorption | Draft; distinguish descriptive findings from causal claims |
+
+## Source verification and editorial cautions
+
+- Azure: Microsoft's live status page is the primary source. The incident began at approximately 17:30 UTC on December 13. Host Agent (RDAgent) failures and indications of memory corruption are confirmed by Microsoft. The underlying root cause remains unconfirmed. Recovery percentages are time-sensitive.
+- OpenAI: the official incident page records elevated errors on December 13 and a mitigation at 21:56 UTC. The status was monitoring with degraded performance at the time of the captured record. Refresh the live page before publication.
+- Group-IB: the company's official press release is dated December 10, 2026. It describes an investigation and reports 54 financial organisations and one case involving 54 hours and 15.6 million records. Attribute all figures to Group-IB. Do not present this as a December 14 announcement or independently audited total.
+- AgentGEO: arXiv paper 2603.09296 was first posted March 10, 2026 and revised later. Its abstract reports over 40% relative improvement in citation rates with about 5% of content modified, compared with 25% for baselines. Results depend on the authors' benchmark and experiments.
+- AI search visibility measurement: arXiv paper 2611.36697, November 26, 2026. The authors explicitly say the paper makes no claim about the effect of GEO actions.
+- What drives AI citations: arXiv paper 2610.15033, October 10, 2026. Its reported 32% versus 2.8% comparison relates to variation explained by retrieval versus measured page properties in the study's analysis, not a universal ranking formula.
+- Answer Bubbles: Findings of EMNLP 2026, ACL Anthology 2026.findings-emnlp.8. Findings are tied to the study's five systems and 11,000-query sample.
+- Citation absorption: arXiv paper 2604.25707, April 28, 2026. Treat its dataset findings as descriptive and do not imply that page length alone causes greater influence.
+
+## Draft links
+
+### News
+1. [Microsoft Azure Storage outage](src/content/blog/microsoft-azure-storage-multi-region-outage-december-2026.md)
+2. [OpenAI ChatGPT and Codex elevated errors](src/content/blog/openai-chatgpt-codex-elevated-errors-december-13-2026.md)
+3. [Group-IB AI agent financial intrusion report](src/content/blog/group-ib-ai-agent-financial-intrusion-54-hours-15-million-records.md)
+
+### Research
+4. [AgentGEO: diagnosing citation failures](src/content/blog/agentgeo-diagnosing-and-repairing-ai-citation-failures-research.md)
+5. [Measuring AI Search visibility](src/content/blog/measuring-ai-search-visibility-aeo-geo-citation-metrics-research.md)
+6. [What drives AI citations](src/content/blog/what-drives-ai-citations-content-retrieval-brand-memory-research.md)
+7. [Answer Bubbles: source diversity and information exposure](src/content/blog/answer-bubbles-ai-search-source-diversity-emnlp-2026.md)
+8. [Citation selection versus citation absorption](src/content/blog/from-citation-selection-to-citation-absorption-geo-measurement-research.md)
+
+## Publication checklist
+
+- Recheck Azure and OpenAI status pages immediately before publication.
+- Confirm whether any new status update changes the incident state.
+- Add internal links to relevant existing AI, SEO and newsroom articles after reviewing the live site structure.
+- Add original illustrations and social cards after editorial approval.
+- Keep research dates, preprint dates, revision dates and conference publication dates distinct.
+- Do not remove `draft: true` until each article has been fact-checked and approved.
+- Nothing in this bundle authorises publication.
