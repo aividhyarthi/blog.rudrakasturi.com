@@ -61,3 +61,10 @@ This is a separate draft based on the two Peec AI charts supplied for review and
 - Keep research dates, preprint dates, revision dates and conference publication dates distinct.
 - Do not remove `draft: true` until each article has been fact-checked and approved.
 - Nothing in this bundle authorises publication.
+
+
+## AEO versus SEO revenue analysis
+
+[AEO vs SEO: Is AI Search Replacing the Revenue That Search Built?](src/content/blog/aeo-vs-seo-is-ai-search-replacing-seo-revenue-rudra-kasturi.md)
+
+By Rudra Kasturi. Research-led comparison of the 973-site Marketing Science ecommerce study, Adobe's 2026 US retail data, The SEO Works' 95-site GA4 benchmark, and the ISB–Carnegie Mellon AI Overviews field experiment. The article distinguishes conversion efficiency from traffic scale and revenue replacement, includes an explicitly illustrative revenue model, and argues for protecting SEO while building and measuring AEO. Draft remains unpublished.
