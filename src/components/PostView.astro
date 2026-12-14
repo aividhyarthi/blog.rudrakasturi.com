@@ -7,11 +7,13 @@ import ConsultingCTA from './ConsultingCTA.astro';
 import Sidebar from './Sidebar.astro';
 import AuditBanner from './AuditBanner.astro';
 import Subscribe from './Subscribe.astro';
+import Paywall from './Paywall.astro';
 import Avatar from './Avatar.astro';
 import Share from './Share.astro';
 import { authorOf } from '../lib/authors';
 import { SITE, NEWSLETTER, PREFERRED_SOURCE_URL } from '../config';
 import { buildArticleBlocks } from '../lib/schema';
+import { requiresSubscription } from '../lib/posts';
 
 const { post, related, series = [] } = Astro.props as { post: Post; related: Post[]; series?: Post[] };
 const { Content } = await post.render();
@@ -19,6 +21,7 @@ const { title, description, date, updated, type, tldr, sources } = post.data;
 const topic = topicOf(post);
 const author = authorOf(post);
 const isRudra = author.slug === 'rudra-kasturi';
+const gated = requiresSubscription(post, isRudra);
 const label = { article: 'Article', research: 'Research', 'case-study': 'Case study' }[type];
 
 // ---- schema.org Article ----
@@ -32,7 +35,7 @@ const crumbs = [
 ];
 // Article, Person, BreadcrumbList, Organization, ImageObject, Table and FAQPage, each in its own block.
 const articleBlocks = await buildArticleBlocks({
-  post, origin, pageUrl, author, topic, crumbs,
+  post, origin, pageUrl, author, topic, crumbs, gated,
   tags: tagsOf(post).map((x) => x.name), coverPng: coverPngUrl(post), minutes: readingTime(post),
 });
 ---
@@ -80,7 +83,14 @@ const articleBlocks = await buildArticleBlocks({
         </div>
       </figure>
       {tldr && <div class="tldr"><b>SUMMARY</b><p>{tldr}</p></div>}
-      <article class="prose"><Content /></article>
+      {gated ? (
+        <div class="gated-article">
+          <article class="prose" data-gated="true"><Content /></article>
+          <Paywall />
+        </div>
+      ) : (
+        <article class="prose"><Content /></article>
+      )}
       {series.length > 0 && (
         <section class="prose">
           <h2>Newest guides in this playbook</h2>

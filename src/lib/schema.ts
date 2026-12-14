@@ -120,9 +120,9 @@ interface Topic { name: string; slug: string }
 
 export async function buildArticleBlocks(o: {
   post: Post; origin: string; pageUrl: string; author: Author; topic: Topic; tags: string[];
-  crumbs: Crumb[]; coverPng: string; minutes: number;
+  crumbs: Crumb[]; coverPng: string; minutes: number; gated?: boolean;
 }): Promise<Record<string, unknown>[]> {
-  const { post, origin, pageUrl, author, topic, tags, crumbs, coverPng, minutes } = o;
+  const { post, origin, pageUrl, author, topic, tags, crumbs, coverPng, minutes, gated = false } = o;
   const { title, description, date, updated, tldr, sources } = post.data;
   const abs = (u: string) => new URL(u, origin).href;
   const orgId = `${origin}/#organization`;
@@ -178,7 +178,8 @@ export async function buildArticleBlocks(o: {
     timeRequired: `PT${minutes}M`,
     articleSection: topic.name,
     keywords: [...new Set([topic.name, ...tags])].slice(0, 8).join(', '),
-    inLanguage: 'en', isAccessibleForFree: true,
+    inLanguage: 'en', isAccessibleForFree: !gated,
+    ...(gated ? { hasPart: { '@type': 'WebPageElement', isAccessibleForFree: false, cssSelector: '.prose[data-gated]' } } : {}),
     datePublished: date.toISOString(), dateModified: modified.toISOString(),
     image: images, thumbnailUrl: abs(coverPng),
     author: person,

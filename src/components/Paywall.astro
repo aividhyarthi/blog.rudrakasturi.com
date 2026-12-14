@@ -1,0 +1,19 @@
+---
+import Subscribe from './Subscribe.astro';
+---
+
+<div class="paywall-gate">
+  <p class="paywall-kicker">Subscriber-only from here</p>
+  <Subscribe variant="inline" heading={false} />
+</div>
+
+<script>
+  const KEY = 'rk-subscribed';
+  const unlock = () => document.querySelectorAll('.gated-article').forEach((el) => el.classList.add('unlocked'));
+  let subscribed = false;
+  try {
+    subscribed = localStorage.getItem(KEY) === '1';
+  } catch {}
+  if (subscribed) unlock();
+  document.addEventListener('rk:subscribed', unlock);
+</script>

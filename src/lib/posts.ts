@@ -74,6 +74,19 @@ export function topicOf(post: Post): { name: string; slug: string } {
   return cat ? { name: cat, slug: catSlug(cat) } : { name: 'Perspectives', slug: 'perspectives' };
 }
 
+// Subscriber-gated articles: only Rudra Kasturi's own explainers/guides (posts carrying his byline,
+// never an AI contributor persona), published from this date on. Anything Google-related stays free
+// even then. Posts from before this date, and every AI-persona-authored post, are never gated.
+const PAYWALL_START = new Date('2026-12-15T00:00:00+05:30');
+
+export function requiresSubscription(post: Post, isRudraByline: boolean): boolean {
+  if (!isRudraByline) return false;
+  if (post.data.date < PAYWALL_START) return false;
+  const terms = [...post.data.categories, ...post.data.tags];
+  if (topicOf(post).slug === 'google' || terms.some((t) => /google/i.test(t))) return false;
+  return true;
+}
+
 export function getSections(posts: Post[]) {
   return SECTIONS.map((s) => ({ name: s.name, slug: s.slug, count: posts.filter((p) => inSection(p, s)).length }));
 }
