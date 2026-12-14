@@ -1,7 +1,7 @@
 ---
 title: "AEO vs SEO: Is AI Search Replacing the Revenue That Search Built?"
 description: "AI referrals can convert well, but the latest research shows they are still far smaller than organic search. Rudra Kasturi examines the economics of SEO, PPC and AEO, what the numbers say today, and what businesses should prepare for next."
-author: "Rudra Kasturi"
+author: "rudra-kasturi"
 date: 2026-12-14T08:40:00+05:30
 tags:
   - SEO

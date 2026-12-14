@@ -15,6 +15,8 @@ export interface Author {
   skin: string; hair: string; shirt: string; bg: string;
   style: 'short' | 'long' | 'bun' | 'curly' | 'bald';
   glasses?: boolean; beard?: boolean;
+  isHuman?: boolean; // true for a real person (currently just the founder); skips the AI-persona framing and avatar generator
+  photo?: string; // real photo path, used instead of the generated avatar when isHuman is true
 }
 
 export const AUTHORS: Author[] = [
@@ -80,21 +82,28 @@ export const AUTHORS: Author[] = [
     skin: '#a56a45', hair: '#2b1a10', shirt: '#14213d', bg: '#d9ecff', style: 'bald', beard: true },
 ];
 
-// Explainers are published under Rudra's own name. A post counts as an explainer when any of its
-// categories or tags contains "Explainer" (e.g. "Explainers"). Every other post keeps its AI contributor.
+// Explainers are published under Rudra's own name, same as any post that opts in explicitly via
+// frontmatter `author: "rudra-kasturi"`. A post counts as an explainer when any of its categories
+// or tags contains "Explainer" (e.g. "Explainers"). Every other post keeps its AI contributor.
 export const RUDRA: Author = {
   slug: 'rudra-kasturi', name: 'Rudra Kasturi', role: 'Founder, Rudra Kasturi Inc. · 24+ years in search', topics: [],
   bio: 'Rudra Kasturi has spent 24+ years in search and growth, with senior roles at Amazon, Yahoo, Times Internet, India Today and BYJU\'s. He writes about SEO, AEO and AI search.',
   knows: ['SEO', 'Answer engine optimization', 'AI search', 'App store optimization', 'Growth strategy'],
   interests: [], beyondDesk: [],
   skin: '', hair: '', shirt: '', bg: '', style: 'short',
+  isHuman: true, photo: '/images/rudra-googleio.jpeg',
 };
 
 // Authors with no photo yet; they keep the illustrated avatar until one is supplied.
 export const NO_PHOTO = ['elena-petrova', 'marcus-bell'];
-export const avatarPath = (slug: string) => slug === RUDRA.slug ? '/images/rudra-googleio.jpeg' : (NO_PHOTO.includes(slug) ? `/authors/${slug}.svg` : `/images/authors/${slug}.jpg`);
+export const avatarPath = (slug: string) => (
+  slug === RUDRA.slug ? RUDRA.photo! : NO_PHOTO.includes(slug) ? `/authors/${slug}.svg` : `/images/authors/${slug}.jpg`
+);
 
-export const authorBySlug = (slug: string) => AUTHORS.find((a) => a.slug === slug)!;
+// Every author with a profile page: the AI contributor desk plus the one real author.
+export const ALL_AUTHORS: Author[] = [...AUTHORS, RUDRA];
+
+export const authorBySlug = (slug: string) => ALL_AUTHORS.find((a) => a.slug === slug)!;
 
 export function authorsForTopic(topicSlug: string): Author[] {
   return AUTHORS.filter((a) => a.topics.includes(topicSlug));
@@ -106,13 +115,18 @@ function hash(s: string): number {
   return h;
 }
 
-// Each article gets one author from the desk that covers its main topic (stable between builds).
 export const isExplainer = (post: Post) =>
   [...post.data.categories, ...post.data.tags].some((t) => /explainer/i.test(t));
 
+// Rudra gets the byline when a post is tagged as an explainer, or when it opts in explicitly via
+// frontmatter `author: "rudra-kasturi"`. Otherwise each article gets one AI contributor persona
+// from the desk that covers its main topic (stable between builds).
 export function authorOf(post: Post): Author {
-  return isExplainer(post) ? RUDRA : personaOf(post);
+  const override = (post.data as { author?: string }).author;
+  if (isExplainer(post) || override === RUDRA.slug) return RUDRA;
+  return personaOf(post);
 }
+
 export function personaOf(post: Post): Author {
   const pool = authorsForTopic(topicOf(post).slug);
   const list = pool.length ? pool : AUTHORS;

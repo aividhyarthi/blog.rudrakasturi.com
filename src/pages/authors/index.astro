@@ -1,15 +1,17 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Avatar from '../../components/Avatar.astro';
-import { AUTHORS, postsByAuthor } from '../../lib/authors';
+import { AUTHORS, RUDRA, postsByAuthor } from '../../lib/authors';
 import { getAllPosts } from '../../lib/posts';
 import { SITE } from '../../config';
 const all = await getAllPosts();
 const origin = new URL(Astro.site!).origin;
-const list = { '@type': 'ItemList', '@id': `${origin}/authors/#itemlist`, name: 'Contributors', numberOfItems: AUTHORS.length,
-  itemListElement: AUTHORS.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.name, url: `${origin}/authors/${a.slug}/` })) };
+const list = { '@type': 'ItemList', '@id': `${origin}/authors/#itemlist`, name: 'Contributors', numberOfItems: AUTHORS.length + 1,
+  itemListElement: [{ ...RUDRA, slug: '__about__' }, ...AUTHORS].map((a, i) => ({
+    '@type': 'ListItem', position: i + 1, name: a.name, url: a.slug === '__about__' ? `${origin}/about/` : `${origin}/authors/${a.slug}/`,
+  })) };
 ---
-<BaseLayout title="Our Contributors | Rudra Kasturi" description="Meet the specialist AI contributor personas covering SEO, AEO, AI search, LLMs, Google, YouTube and community discovery at Rudra Kasturi." pageType="CollectionPage" jsonld={[list]} mainEntityId={`${origin}/authors/#itemlist`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Contributors', url: '/authors/' }]}>
+<BaseLayout title="Our Contributors | Rudra Kasturi" description="Rudra Kasturi writes under his own name; a desk of specialist AI contributor personas covers SEO, AEO, AI search, LLMs, Google, YouTube and community discovery." pageType="CollectionPage" jsonld={[list]} mainEntityId={`${origin}/authors/#itemlist`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Contributors', url: '/authors/' }]}>
   <div class="wrap contributors-page">
     <section class="contributors-hero">
       <div><p class="label">THE EDITORIAL DESK</p><h1 class="display">Specialist voices.<br /><mark>One editorial standard.</mark></h1>
@@ -17,8 +19,14 @@ const list = { '@type': 'ItemList', '@id': `${origin}/authors/#itemlist`, name: 
       <div class="contributors-stat"><strong>{AUTHORS.length}</strong><span>specialist AI personas</span><strong>{all.length}</strong><span>published articles</span></div>
     </section>
     <div class="contributors-intro"><h2>Meet the contributors</h2>
-      <p>Each contributor has a defined subject area, editorial interests and a distinct point of view. These are AI author personas, not human journalists. Their profiles include illustrative personality details to make the desk easier to navigate. Rudra Kasturi Inc. is the publisher and is responsible for the editorial standards of this site.</p></div>
+      <p>Rudra Kasturi writes under his own name. The rest of the desk are AI author personas, not human journalists, each with a defined subject area and a distinct point of view; their profiles include illustrative personality details to make the desk easier to navigate. Rudra Kasturi Inc. is the publisher and is responsible for the editorial standards of this site.</p></div>
     <div class="author-grid author-grid-refresh">
+      <a class="author-card author-card-refresh" href="/about/">
+        <div class="author-card-top"><Avatar author={RUDRA} size={104} /><span class="author-index">Founder</span></div>
+        <h2>{RUDRA.name}</h2><p class="role">{RUDRA.role}</p><p>{RUDRA.bio}</p>
+        <div class="author-card-tags">{RUDRA.knows.slice(0, 3).map((k) => <span>{k}</span>)}</div>
+        <div class="author-card-foot"><small>{postsByAuthor(all, RUDRA.slug).length} articles</small><b>View profile <span aria-hidden="true">→</span></b></div>
+      </a>
       {AUTHORS.map((a, i) => (
         <a class="author-card author-card-refresh" href={`/authors/${a.slug}/`}>
           <div class="author-card-top"><Avatar author={a} size={104} /><span class="author-index">{String(i + 1).padStart(2, '0')}</span></div>
