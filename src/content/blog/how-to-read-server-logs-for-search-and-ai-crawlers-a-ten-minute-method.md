@@ -58,3 +58,21 @@ Logs show requests, not rankings or citations. A crawl does not guarantee indexi
 3. Verify a sample of Googlebot requests with the two DNS steps.
 4. Fix the top two problems from the table.
 5. Compare with your robots.txt using our [starter robots.txt guide](/robots-txt-for-a-blog-a-starter-file-explained-line-by-line/), then recheck next month.
+
+
+## December 2026 update: test the firewall as well as robots.txt
+
+A December 14 Search Engine Land guide by Anna Crowe highlights a practical problem: a website can load normally in a browser while a CDN, WAF or server firewall blocks automated crawlers. A robots.txt check alone will not reveal every access failure.
+
+Add these checks to the log review:
+
+1. Inspect CDN and WAF security events for blocked or challenged crawler requests.
+2. Compare the response code returned to a normal browser with the response returned to the declared crawler user agent.
+3. Check whether bot management, rate limits, geographic rules or JavaScript challenges interfere with access.
+4. Review server logs for 403, 429, 5xx and repeated redirect responses affecting important URLs.
+5. Keep search crawlers and AI search crawlers separate from model-training crawlers when setting access rules.
+6. Verify the identity of crawlers where possible. A user-agent string alone can be spoofed.
+
+A successful fetch does not guarantee indexing or citation. It only confirms that the tested request could retrieve the page under those conditions.
+
+Source: [Search Engine Land, Can ChatGPT read your website? Build your own AI bot access checker, December 14, 2026](https://searchengineland.com/can-chatgpt-read-your-website-build-your-own-ai-bot-access-checker-504179).
