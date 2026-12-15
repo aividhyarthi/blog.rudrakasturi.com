@@ -1,15 +1,18 @@
 ---
 title: "What Is Query Fan-Out in AI Search? Google Examples, Tools and SEO Guide"
 date: 2026-12-15T09:30:00+05:30
-description: "Learn what query fan-out means in AI search, how Google uses it, examples, query fan-out tools and generators, and how to optimise content for SEO, AEO and GEO."
+description: "What is query fan-out in AI search? Learn how Google expands searches, see examples, explore query fan-out tools and generators, and apply the concept to SEO, AEO and GEO."
 author: "Rudra Kasturi"
-image: "/images/query-fan-out-ai-search-hero.svg"
+image: "/images/query-fan-out-ai-search-hero-visual.svg"
 categories: ["AEO", "AI Search", "SEO"]
 tags: ["query fan out", "query fan-out", "query fan out tool", "query fan out generator", "query fan out examples", "Google query fan out", "AI search", "Google AI Overviews", "Google AI Mode", "query decomposition", "query expansion", "GEO", "AEO", "SEO"]
 tldr: "Query fan-out is a retrieval approach in which an AI search system expands a user's question into multiple related searches, retrieves information from those searches and combines useful evidence into a response. Google explicitly documents query fan-out for AI Overviews and AI Mode. The exact number and wording of searches can vary. It is not a guarantee that every AI platform uses the same method or that every prompt triggers the same number of searches. For businesses and publishers, the practical response is to understand the connected questions behind a topic, publish genuinely useful evidence and measure both classic search performance and AI search visibility."
 ---
 
 # Query Fan-Out in AI Search: How It Works, Examples and SEO Impact
+
+![Query fan-out in AI search: one question branches into web, research, video, shopping and community searches before evidence is combined into an AI answer](/images/query-fan-out-ai-search-hero-visual.svg)
+
 
 When someone asks Google AI Mode, "How do I reduce the electricity bill of my house?", the system may need more than one search to prepare a useful answer.
 
@@ -539,8 +542,8 @@ The future of SEO is not about guessing every question an AI might ask. It is ab
 1. Google Search Central, [Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 2. Google Search Central, [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation).
 3. Google Search Central, [Deeper insights into Search generative AI and property group performance in Search Console](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights).\n7. Google Search Central, [Generative AI performance data and platform properties in the Search Console API](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms).
-4. Google, [Build your audience and measure performance with new Search updates](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/).
-5. Google Patents, [US11663201B2: Generating query variants using a trained generative model](https://patents.google.com/patent/US11663201B2/en). Included as historical technical context, not proof of the current live implementation.
-6. OpenAI Help Center, [ChatGPT Search](https://help.openai.com/en/articles/9237897).
+5. Google, [Build your audience and measure performance with new Search updates](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/).
+6. Google Patents, [US11663201B2: Generating query variants using a trained generative model](https://patents.google.com/patent/US11663201B2/en). Included as historical technical context, not proof of the current live implementation.
+7. OpenAI Help Center, [ChatGPT Search](https://help.openai.com/en/articles/9237897).
 
 *By Rudra Kasturi. Updated December 15, 2026. The original feature image URL has been replaced with a repository-hosted illustration. This explainer distinguishes Google's documented behaviour from general industry terminology, patent descriptions and platform-specific implementations.*
