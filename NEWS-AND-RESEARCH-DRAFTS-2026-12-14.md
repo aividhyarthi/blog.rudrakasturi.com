@@ -89,3 +89,14 @@ By Rudra Kasturi. Research-led comparison of the 973-site Marketing Science ecom
 10. [Google UGC Fresh Data eligibility update](src/content/blog/google-ugc-fresh-data-forums-qa-eligibility-update-december-2026.md) — already drafted on December 13 with the December 11 Google Search Central documentation change. No second article created.
 
 All six new articles remain `draft: true`. Existing articles remain drafts. No article was published.
+
+
+## Rudra Kasturi explainers: corrected editorial brief
+
+The three requested evergreen explainers are now drafted under the Rudra Kasturi byline. These are the intended topics, replacing the earlier mistaken interpretation of explainer numbers 2, 3 and 8.
+
+1. [Website, YouTube or Instagram: What Should a Business Launch First in the AI Era?](src/content/blog/website-vs-youtube-vs-instagram-what-should-business-launch-in-ai-era.md) — business-owned website versus rented social distribution; includes Indian small-business evidence and a channel selection framework.
+2. [Why Are Publishers Hit Harder by AI Overviews Than Other Businesses?](src/content/blog/why-publishers-are-hit-harder-by-ai-overviews-than-transactional-businesses.md) — distinguishes information monetisation from transactional conversion; challenges the idea that only news sites are affected.
+3. [Who Owns AEO and GEO: SEO, Editorial or Social Media?](src/content/blog/who-owns-aeo-and-geo-seo-editorial-or-social-media-team.md) — cross-functional ownership model, role matrix, scorecard and 90-day roadmap.
+
+All three use the author field `Rudra Kasturi` and remain `draft: true`. No publication action taken.
