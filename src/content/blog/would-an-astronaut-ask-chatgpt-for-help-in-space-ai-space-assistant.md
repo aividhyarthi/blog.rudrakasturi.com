@@ -40,6 +40,8 @@ sources:
 
 # Would an Astronaut Ask ChatGPT for Help in Space? The Rise of the AI Space Assistant
 
+![Illustration of an astronaut using an onboard AI assistant while observing Earth](/images/ai-astronaut-space-hero.svg)
+
 Imagine an astronaut floating inside the International Space Station, looking through a window at a bright, moving object above the Earth's atmosphere.
 
 They take a photograph and ask a question:
