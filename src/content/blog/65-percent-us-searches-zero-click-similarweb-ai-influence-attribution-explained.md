@@ -5,6 +5,7 @@ author: "rudra-kasturi"
 date: 2026-12-15T11:00:00+05:30
 categories: ["SEO","AEO","GEO","Search Analytics","Digital Marketing"]
 tags: ["Zero Click Search","Similarweb","AI Search Attribution","Google AI Overviews","Organic Traffic"]
+image: "/images/similarweb-65-percent-us-searches-zero-click-2026.png"
 ---
 
 A search engine can keep attracting users while sending fewer of them to websites. That is the uncomfortable distinction behind a new Similarweb finding reported on December 14, 2026.

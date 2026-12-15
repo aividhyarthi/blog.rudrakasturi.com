@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f5f7fb"/>
+<text x="60" y="58" font-family="Arial" font-size="30" font-weight="700" fill="#0b1030">YouTube is cited far more often in Google's AI answers</text>
+<text x="60" y="90" font-family="Arial" font-size="17" fill="#4a5280">Profound, share of cited AI answers that cite YouTube, by platform, Aug - Oct 2026</text>
+
+<!-- bars -->
+<g font-family="Arial">
+<!-- Google AI Overviews 37.2% -->
+<text x="60" y="150" font-size="18" font-weight="700" fill="#1c2349">Google AI Overviews</text>
+<rect x="380" y="128" width="706" height="38" rx="8" fill="#2340f5"/>
+<text x="1100" y="154" font-size="20" font-weight="700" fill="#2340f5">37.2%</text>
+
+<!-- Google AI Mode 27.4% -->
+<text x="60" y="212" font-size="18" font-weight="700" fill="#1c2349">Google AI Mode</text>
+<rect x="380" y="190" width="521" height="38" rx="8" fill="#5d73ff"/>
+<text x="915" y="216" font-size="20" font-weight="700" fill="#5d73ff">27.4%</text>
+
+<!-- Perplexity 3.51% -->
+<text x="60" y="274" font-size="18" fill="#1c2349">Perplexity</text>
+<rect x="380" y="252" width="67" height="38" rx="8" fill="#9aa6c8"/>
+<text x="461" y="278" font-size="18" font-weight="700" fill="#4a5280">3.51%</text>
+
+<!-- Gemini 1.60% -->
+<text x="60" y="336" font-size="18" fill="#1c2349">Gemini</text>
+<rect x="380" y="314" width="31" height="38" rx="8" fill="#9aa6c8"/>
+<text x="425" y="340" font-size="18" font-weight="700" fill="#4a5280">1.60%</text>
+
+<!-- Claude 0.78% -->
+<text x="60" y="398" font-size="18" fill="#1c2349">Claude</text>
+<rect x="380" y="376" width="15" height="38" rx="6" fill="#9aa6c8"/>
+<text x="409" y="402" font-size="18" font-weight="700" fill="#4a5280">0.78%</text>
+
+<!-- ChatGPT 0.13% -->
+<text x="60" y="460" font-size="18" fill="#1c2349">ChatGPT</text>
+<rect x="380" y="438" width="4" height="38" rx="2" fill="#9aa6c8"/>
+<text x="398" y="464" font-size="18" font-weight="700" fill="#4a5280">0.13%</text>
+</g>
+
+<rect x="60" y="510" width="1080" height="80" rx="16" fill="#0b1030"/>
+<text x="90" y="542" font-family="Arial" font-size="17" font-weight="700" fill="#ffffff">Nearly 70% of cited long-form videos had under 10,000 views</text>
+<text x="90" y="568" font-family="Arial" font-size="14" fill="#cbd5f0">A large audience is not a prerequisite for appearing as a citation.</text>
+
+<text x="60" y="612" font-family="Arial" font-size="13" fill="#7680a8">Source: Profound citation research via Search Engine Land, December 14, 2026 - answers that cited at least one source</text>
+</svg>

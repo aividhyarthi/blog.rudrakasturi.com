@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#f5f7fb"/>
+<text x="60" y="58" font-family="Arial" font-size="30" font-weight="700" fill="#0b1030">65% of US searches end without a click</text>
+<text x="60" y="90" font-family="Arial" font-size="17" fill="#4a5280">Similarweb, The Digital Blind Spot report, 2026 US search behaviour</text>
+
+<!-- Panel 1: zero-click share of all US searches -->
+<text x="60" y="140" font-family="Arial" font-size="17" font-weight="700" fill="#1c2349">Share of US searches, 2026</text>
+<rect x="60" y="160" width="500" height="56" rx="10" fill="#d9e0fb"/>
+<rect x="60" y="160" width="325" height="56" rx="10" fill="#2340f5"/>
+<text x="80" y="196" font-family="Arial" font-size="22" font-weight="700" fill="#ffffff">65% no click</text>
+<text x="402" y="196" font-family="Arial" font-size="20" font-weight="700" fill="#1c2349">35% click</text>
+
+<!-- Panel 2: attribution of AI-influenced visits -->
+<text x="60" y="280" font-family="Arial" font-size="17" font-weight="700" fill="#1c2349">Attribution of AI-influenced website visits</text>
+<text x="60" y="304" font-family="Arial" font-size="14" fill="#7680a8">Not shares of total traffic - attribution within Similarweb's AI-influenced visit analysis only</text>
+
+<text x="60" y="350" font-family="Arial" font-size="16" fill="#1c2349">Attributed to search</text>
+<rect x="320" y="328" width="620" height="34" rx="8" fill="#d9e0fb"/>
+<rect x="320" y="328" width="392" height="34" rx="8" fill="#0b8f6a"/>
+<text x="722" y="352" font-family="Arial" font-size="18" font-weight="700" fill="#0b8f6a">63.2%</text>
+
+<text x="60" y="404" font-family="Arial" font-size="16" fill="#1c2349">Attributed directly to AI</text>
+<rect x="320" y="382" width="620" height="34" rx="8" fill="#d9e0fb"/>
+<rect x="320" y="382" width="48" height="34" rx="8" fill="#ff5a1f"/>
+<text x="378" y="406" font-family="Arial" font-size="18" font-weight="700" fill="#ff5a1f">7.7%</text>
+
+<rect x="60" y="460" width="1080" height="110" rx="16" fill="#0b1030"/>
+<text x="90" y="495" font-family="Arial" font-size="18" font-weight="700" fill="#ffffff">A visit often starts before the last click that gets the credit</text>
+<text x="90" y="524" font-family="Arial" font-size="15" fill="#cbd5f0">Last-click attribution can miss the AI interaction that shaped the decision</text>
+<text x="90" y="549" font-family="Arial" font-size="15" fill="#cbd5f0">before the person searched or visited directly.</text>
+
+<text x="60" y="608" font-family="Arial" font-size="13" fill="#7680a8">Source: Similarweb, The Digital Blind Spot, reported by Search Engine Land, December 14, 2026</text>
+</svg>

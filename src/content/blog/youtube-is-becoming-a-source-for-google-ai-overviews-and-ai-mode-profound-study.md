@@ -5,6 +5,7 @@ author: "rudra-kasturi"
 date: 2026-12-15T10:00:00+05:30
 categories: ["SEO","AEO","GEO","YouTube","AI Search"]
 tags: ["Google AI Overviews","AI Mode","YouTube SEO","AI Citations","Profound Research"]
+image: "/images/profound-youtube-citations-by-ai-platform-december-2026.png"
 ---
 
 We have spent years treating YouTube as a platform where people watch videos, subscribe to channels and discover creators. Search teams have also treated it as a separate search engine that needs its own keyword and recommendation strategy.
