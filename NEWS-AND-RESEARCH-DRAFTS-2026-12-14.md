@@ -68,3 +68,24 @@ This is a separate draft based on the two Peec AI charts supplied for review and
 [AEO vs SEO: Is AI Search Replacing the Revenue That Search Built?](src/content/blog/aeo-vs-seo-is-ai-search-replacing-seo-revenue-rudra-kasturi.md)
 
 By Rudra Kasturi. Research-led comparison of the 973-site Marketing Science ecommerce study, Adobe's 2026 US retail data, The SEO Works' 95-site GA4 benchmark, and the ISB–Carnegie Mellon AI Overviews field experiment. The article distinguishes conversion efficiency from traffic scale and revenue replacement, includes an explicitly illustrative revenue model, and argues for protecting SEO while building and measuring AEO. Draft remains unpublished.
+
+
+## December 15 briefing: new drafts and existing-article updates
+
+### New drafts
+1. [Google's new Gemini agent can manage your day](src/content/blog/google-gemini-new-agent-personal-proactive-december-14-2026.md) — consumer Gemini Agent launch, availability, delegated tasks and agent readiness.
+2. [YouTube is becoming a source for Google's AI answers](src/content/blog/youtube-is-becoming-a-source-for-google-ai-overviews-and-ai-mode-profound-study.md) — by Rudra Kasturi; Profound citation findings, low-view videos and implications for brands and publishers.
+3. [65% of searches end without a click](src/content/blog/65-percent-us-searches-zero-click-similarweb-ai-influence-attribution-explained.md) — by Rudra Kasturi; Similarweb's US zero-click data, AI influence and attribution limitations.
+4. [Google vs SerpApi: why the scraping lawsuit could matter to SEO and AI search tools](src/content/blog/google-serpapi-second-amended-complaint-searchguard-seo-data-tools-december-2026.md) — by Rudra Kasturi; procedural history, allegations and implications for search data vendors.
+5. [ChatGPT file uploads delayed: December 14 incident](src/content/blog/openai-chatgpt-file-upload-sharing-delays-december-14-2026-incident.md) — official status-based incident report; refresh resolution status before publication.
+6. [Google Ads healthcare and medicines policy clarifications for January 2027](src/content/blog/google-ads-healthcare-medicines-policy-january-2027-clarifications.md) — official policy announcement and advertiser checklist.
+
+### Existing drafts updated instead of creating duplicates
+7. [Google November Core Update and scaled programmatic pages](src/content/blog/google-november-core-update-programmatic-pages-ai-citation-losses.md) — added John Mueller's December 14 comment on genuinely useful programmatic content.
+8. [How to read server logs for search and AI crawlers](src/content/blog/how-to-read-server-logs-for-search-and-ai-crawlers-a-ten-minute-method.md) — added CDN, WAF and crawler access checks from the December 14 guide.
+9. [Google Ads in AI Overviews and AI Mode](src/content/blog/google-ads-in-ai-overviews-and-ai-mode-what-advertisers-should-check.md) — added the reported visible-URL test on sponsored placements in AI Mode.
+
+### Already covered; no duplicate created
+10. [Google UGC Fresh Data eligibility update](src/content/blog/google-ugc-fresh-data-forums-qa-eligibility-update-december-2026.md) — already drafted on December 13 with the December 11 Google Search Central documentation change. No second article created.
+
+All six new articles remain `draft: true`. Existing articles remain drafts. No article was published.
