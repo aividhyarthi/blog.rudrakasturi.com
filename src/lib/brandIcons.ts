@@ -135,23 +135,46 @@ const ALIASES: Record<string, string[]> = {
 // to be filed under the brand's own category or tag.
 const TITLE_RISKY = new Set(['apple', 'threads']);
 
-/** The one brand a post is clearly about, if any — checked against its categories, tags and (for
- *  unambiguous brand names) its title together, most specific brand first. A generic category like
- *  "Google Search" shouldn't outrank a title that is plainly about Reddit, so every signal is checked
- *  at each priority step rather than exhausting categories/tags for every brand before trying titles. */
 // Short aliases that are common substrings of unrelated words (e.g. "aws" inside "lawsuit",
 // "gpt" rarely but possibly inside a coined word) must match as a whole word, not any substring.
 const WORD_ONLY = new Set(['aws', 'gpt']);
 const aliasMatches = (haystack: string, alias: string): boolean =>
   WORD_ONLY.has(alias) ? new RegExp(`\\b${alias}\\b`, 'i').test(haystack) : haystack.includes(alias);
+const escapeRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-export function brandFor(post: Post): string | undefined {
-  const hay = [...(post.data.categories ?? []), ...(post.data.tags ?? [])].map((s) => s.toLowerCase());
+/** The brand(s) a post is clearly about, if any — the title is what a reader actually judges the post
+ *  by, so it's checked first, in the order the brands appear in it (e.g. "Google vs SerpApi" names
+ *  both; SerpApi has no mark of its own, so only Google renders — see BRAND_ICONS). Only when the
+ *  title names no brand do categories/tags act as a fallback signal, most specific brand first.
+ *  Capped at two, for a head-to-head cover (a lawsuit, a comparison, a platform-vs-platform story);
+ *  a title naming three or more just keeps the first two it finds. */
+export function brandsFor(post: Post): string[] {
   const title = post.data.title.toLowerCase();
+  const titleHits: { key: string; at: number }[] = [];
   for (const key of PRIORITY) {
-    const aliases = ALIASES[key];
-    if (hay.some((h) => aliases.some((a) => aliasMatches(h, a)))) return key;
-    if (!TITLE_RISKY.has(key) && aliases.some((a) => aliasMatches(title, a))) return key;
+    if (TITLE_RISKY.has(key)) continue;
+    for (const alias of ALIASES[key]) {
+      const re = new RegExp(WORD_ONLY.has(alias) ? `\\b${alias}\\b` : escapeRegex(alias), 'i');
+      const m = re.exec(title);
+      if (m) {
+        titleHits.push({ key, at: m.index });
+        break;
+      }
+    }
   }
-  return undefined;
+  if (titleHits.length > 0) {
+    titleHits.sort((a, b) => a.at - b.at);
+    return [...new Set(titleHits.map((h) => h.key))].slice(0, 2);
+  }
+
+  const hay = [...(post.data.categories ?? []), ...(post.data.tags ?? [])].map((s) => s.toLowerCase());
+  for (const key of PRIORITY) {
+    if (hay.some((h) => ALIASES[key].some((a) => aliasMatches(h, a)))) return [key];
+  }
+  return [];
+}
+
+/** Back-compat single-brand accessor for any caller that only wants one. */
+export function brandFor(post: Post): string | undefined {
+  return brandsFor(post)[0];
 }

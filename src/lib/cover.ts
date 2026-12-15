@@ -3,7 +3,7 @@
 // post's topic/brand (what it shows) and its slug (how it looks), so no two covers are the same.
 import type { Post } from './posts';
 import { topicOf } from './posts';
-import { BRAND_ICONS, brandFor, type BrandIcon } from './brandIcons';
+import { BRAND_ICONS, brandsFor, type BrandIcon } from './brandIcons';
 import { Resvg } from '@resvg/resvg-js';
 import path from 'node:path';
 
@@ -157,6 +157,35 @@ function brandHero(b: BrandIcon): string {
 <text x="${cardX + cardW / 2}" y="${cardY + cardH / 2 + fontSize * 0.34}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="${fontSize}" fill="${b.color}">${b.title}</text>`;
 }
 
+// A post naming two brands head-to-head (a lawsuit, a comparison) gets both marks on one card,
+// split by a thin "vs" divider, rather than picking just one and burying the other half of the story.
+function brandHeroDual(a: BrandIcon, b: BrandIcon): string {
+  const cardW = 1040;
+  const cardH = 460;
+  const cardX = (1200 - cardW) / 2;
+  const cardY = (630 - cardH) / 2;
+  const halfW = cardW / 2;
+
+  const side = (brand: BrandIcon, x0: number): string => {
+    const fontSize = Math.min(72, Math.floor(((halfW - 80) / brand.title.length) * 1.5));
+    if (brand.path) {
+      const iconSize = 110;
+      const iconX = x0 + halfW / 2 - iconSize / 2;
+      const iconY = cardY + cardH / 2 - 130;
+      return `<g transform="translate(${iconX} ${iconY}) scale(${(iconSize / 24).toFixed(4)})"><path d="${brand.path}" fill="${brand.color}"/></g>
+<text x="${x0 + halfW / 2}" y="${cardY + cardH / 2 + 80}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="${fontSize}" fill="${brand.color}">${brand.title}</text>`;
+    }
+    return `<text x="${x0 + halfW / 2}" y="${cardY + cardH / 2 + fontSize * 0.34}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="${fontSize}" fill="${brand.color}">${brand.title}</text>`;
+  };
+
+  return `<rect x="${cardX}" y="${cardY}" width="${cardW}" height="${cardH}" rx="56" fill="#ffffff"/>
+<line x1="${cardX + halfW}" y1="${cardY + 50}" x2="${cardX + halfW}" y2="${cardY + cardH - 50}" stroke="#d9deea" stroke-width="4"/>
+<circle cx="${cardX + halfW}" cy="${cardY + cardH / 2}" r="38" fill="#0b1030"/>
+<text x="${cardX + halfW}" y="${cardY + cardH / 2 + 10}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="30" fill="#ffffff">VS</text>
+${side(a, cardX)}
+${side(b, cardX + halfW)}`;
+}
+
 export function coverSvg(post: Post, forceMotif?: string): string {
   const seed = hash(post.slug);
   const rand = rng(seed);
@@ -189,10 +218,13 @@ export function coverSvg(post: Post, forceMotif?: string): string {
   // forceMotif means this is a fixed-purpose illustration (the AppRankr cross-promo cards), not a
   // real post — skip brand detection there, or an unrelated title word (e.g. "Google Play") would
   // hijack it.
-  const brandKey = forceMotif ? undefined : brandFor(post);
-  const mainArt = brandKey
-    ? brandHero(BRAND_ICONS[brandKey])
-    : `<g transform="translate(${dx} ${dy}) rotate(${rot}) scale(${flip * Number(scale)} ${scale})">${MOTIFS[motif](pal, rand)}</g>`;
+  const brandKeys = forceMotif ? [] : brandsFor(post);
+  const mainArt =
+    brandKeys.length === 2
+      ? brandHeroDual(BRAND_ICONS[brandKeys[0]], BRAND_ICONS[brandKeys[1]])
+      : brandKeys.length === 1
+        ? brandHero(BRAND_ICONS[brandKeys[0]])
+        : `<g transform="translate(${dx} ${dy}) rotate(${rot}) scale(${flip * Number(scale)} ${scale})">${MOTIFS[motif](pal, rand)}</g>`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-hidden="true">
 <rect width="1200" height="630" fill="${pal.bg}"/>${bigShape}${deco}
