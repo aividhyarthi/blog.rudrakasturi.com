@@ -4,6 +4,7 @@ date: 2026-12-14T13:40:00+05:30
 description: "Peec AI's tracking shows a sharp rise and fall in external links inside Google AI Overviews. Here is what the numbers show, what they do not prove, and what publishers and SEO teams should measure next."
 categories: ["SEO", "AEO", "Google Search", "AI Search", "Research"]
 tags: ["Google AI Overviews", "Peec AI", "External Links", "Inline Links", "AEO", "GEO", "Search Console", "Publisher Traffic"]
+image: "/images/peec-ai-ai-overviews-external-links-december-11-2026.png"
 tldr: "Peec AI's December chart reports that the share of AI Overview chats containing an external link reached 71.2% on November 19, 2026, before falling to 15.0% on December 11. Its earlier September chart showed 26.2% on September 20. The movement is significant, but the charts do not establish why it happened, whether the measurement definitions are identical, how many links were clicked, or whether publisher traffic declined. Google says AI Search uses several link formats and selects them according to relevance, quality and display considerations. SEO teams should separate answer-text links, source citations, AI Mode transitions, clicks and actual conversions."
 sources:
   - title: "Google AI Overviews External Links Drops To 15% After Reaching 70%"
