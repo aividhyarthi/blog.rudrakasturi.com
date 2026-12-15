@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Query fan-out in AI search</title>
+<desc id="desc">A person asks one search question. The query branches into web, research, video, shopping, maps and community searches. Evidence flows into a single AI answer with cited sources.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061326"/><stop offset=".55" stop-color="#101d46"/><stop offset="1" stop-color="#080d22"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#28d7ef"/><stop offset="1" stop-color="#6475ff"/></linearGradient>
+ <linearGradient id="violet" x2="1"><stop stop-color="#6b67ff"/><stop offset="1" stop-color="#c15dff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g fill="#a8dfff" opacity=".45"><circle cx="82" cy="120" r="2"/><circle cx="280" cy="80" r="2"/><circle cx="540" cy="180" r="2"/><circle cx="1510" cy="110" r="2"/><circle cx="1460" cy="780" r="2"/><circle cx="720" cy="820" r="2"/><circle cx="1050" cy="80" r="2"/></g>
+<path d="M0 760 Q250 680 470 770 T900 750 T1600 740" fill="none" stroke="#2260b8" stroke-width="2" opacity=".35"/>
+<text x="80" y="88" fill="#8be9f5" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">AI SEARCH EXPLAINED</text>
+<text x="80" y="150" fill="#f4f8ff" font-family="Arial,sans-serif" font-size="52" font-weight="700">ONE QUESTION. MANY SEARCHES.</text>
+<text x="83" y="190" fill="#a9bddc" font-family="Arial,sans-serif" font-size="24">How query fan-out gathers evidence for an AI answer</text>
+<!-- questioner -->
+<g transform="translate(65 300)">
+ <path d="M15 440 Q28 280 160 240 Q280 255 300 440Z" fill="#152c53" stroke="#4b76b9" stroke-width="4"/>
+ <ellipse cx="160" cy="150" rx="91" ry="112" fill="#bd8c76"/>
+ <path d="M70 145 Q45 20 160 10 Q270 22 255 155 Q225 92 185 88 Q135 125 70 145Z" fill="#111b31"/>
+ <path d="M118 165 Q157 185 197 165" fill="none" stroke="#714e4a" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="125" cy="140" r="6" fill="#18253c"/><circle cx="195" cy="140" r="6" fill="#18253c"/>
+ <path d="M120 230 Q160 250 205 230" fill="none" stroke="#e5b4a1" stroke-width="7" stroke-linecap="round"/>
+</g>
+<!-- search capsule -->
+<rect x="320" y="390" width="350" height="126" rx="63" fill="#222b70" opacity=".55" filter="url(#shadow)"/>
+<rect x="320" y="375" width="350" height="112" rx="56" fill="#101f52" stroke="url(#violet)" stroke-width="5"/>
+<circle cx="375" cy="431" r="19" fill="none" stroke="#e8f6ff" stroke-width="7"/><path d="M389 445 L407 463" stroke="#e8f6ff" stroke-width="7" stroke-linecap="round"/>
+<text x="430" y="441" fill="#fff" font-family="Arial,sans-serif" font-size="24">One user question</text>
+<!-- branches -->
+<g fill="none" stroke="url(#cyan)" stroke-width="6" stroke-linecap="round" filter="url(#glow)">
+ <path d="M670 430 C760 430 760 220 870 220"/><path d="M670 430 C760 430 760 335 870 335"/><path d="M670 430 C760 430 760 450 870 450"/><path d="M670 430 C760 430 760 565 870 565"/><path d="M670 430 C760 430 760 680 870 680"/>
+</g>
+<g fill="#47e3f2"><circle cx="870" cy="220" r="9"/><circle cx="870" cy="335" r="9"/><circle cx="870" cy="450" r="9"/><circle cx="870" cy="565" r="9"/><circle cx="870" cy="680" r="9"/></g>
+<!-- source cards -->
+<g font-family="Arial,sans-serif">
+ <g><rect x="900" y="175" width="290" height="88" rx="17" fill="#132e58" stroke="#38cce9" stroke-width="3"/><circle cx="940" cy="219" r="18" fill="#2c94cb"/><path d="M928 227 L940 207 L952 227Z" fill="#dffaff"/><text x="980" y="228" fill="#f4fbff" font-size="24">Web pages</text></g>
+ <g><rect x="900" y="290" width="290" height="88" rx="17" fill="#132e58" stroke="#38cce9" stroke-width="3"/><path d="M924 316 h30 v36 h-30z M930 326 h18 M930 334 h18 M930 342 h13" stroke="#b5f5ff" stroke-width="3" fill="none"/><text x="980" y="344" fill="#f4fbff" font-size="24">Research</text></g>
+ <g><rect x="900" y="405" width="290" height="88" rx="17" fill="#132e58" stroke="#38cce9" stroke-width="3"/><rect x="922" y="427" width="38" height="34" rx="8" fill="#4d79d8"/><path d="M937 435 L937 453 L951 444Z" fill="#fff"/><text x="980" y="459" fill="#f4fbff" font-size="24">Video</text></g>
+ <g><rect x="900" y="520" width="290" height="88" rx="17" fill="#132e58" stroke="#38cce9" stroke-width="3"/><path d="M922 548 h38 l-5 24 h-27z M930 548 l-5 -10 h-9" stroke="#b5f5ff" stroke-width="3" fill="none"/><text x="980" y="574" fill="#f4fbff" font-size="24">Shopping</text></g>
+ <g><rect x="900" y="635" width="290" height="88" rx="17" fill="#132e58" stroke="#38cce9" stroke-width="3"/><path d="M940 650 C918 650 918 676 940 695 C962 676 962 650 940 650Z" fill="#f47b91"/><circle cx="940" cy="664" r="6" fill="#fff"/><text x="980" y="689" fill="#f4fbff" font-size="24">Maps &amp; community</text></g>
+</g>
+<!-- convergence -->
+<g fill="none" stroke="url(#violet)" stroke-width="5" stroke-linecap="round" filter="url(#glow)">
+ <path d="M1190 219 C1250 219 1235 375 1280 405"/><path d="M1190 335 C1240 335 1240 390 1280 410"/><path d="M1190 450 L1280 450"/><path d="M1190 565 C1240 565 1240 500 1280 480"/><path d="M1190 680 C1250 680 1235 520 1280 490"/>
+</g>
+<path d="M1260 425 L1300 450 L1260 475" fill="none" stroke="#c18bff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- answer card -->
+<rect x="1315" y="285" width="245" height="340" rx="24" fill="#111d4a" stroke="#a16cff" stroke-width="4"/>
+<path d="M1350 335 l12 -20 l12 20 l20 12 l-20 12 l-12 20 l-12 -20 l-20 -12Z" fill="#a98aff"/>
+<text x="1410" y="350" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700">AI ANSWER</text>
+<rect x="1345" y="390" width="185" height="13" rx="6" fill="#8c9dff"/><rect x="1345" y="420" width="160" height="10" rx="5" fill="#526baf"/>
+<rect x="1345" y="456" width="185" height="78" rx="12" fill="#233e78"/>
+<path d="M1360 512 L1395 475 L1420 500 L1450 470 L1515 520Z" fill="#4e91c7"/>
+<g fill="#8edcf0"><circle cx="1360" cy="568" r="7"/><rect x="1378" y="562" width="145" height="9" rx="4"/><circle cx="1360" cy="594" r="7"/><rect x="1378" y="588" width="120" height="9" rx="4"/></g>
+<text x="1338" y="670" fill="#aebfe4" font-family="Arial,sans-serif" font-size="18">Evidence + citations</text>
+<text x="80" y="840" fill="#b4c8e8" font-family="Arial,sans-serif" font-size="21">Illustrative workflow. Actual fan-out and retrieval vary by platform and query.</text>
+</svg>
