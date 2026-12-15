@@ -26,6 +26,8 @@ const blog = defineCollection({
     playbook: z.boolean().default(false),
     // Author slug override, e.g. "rudra-kasturi". Omit to let the editorial desk assign an AI contributor persona.
     author: z.string().optional(),
+    // true = pin this post as the homepage's big lead story, overriding the automatic pick.
+    featured: z.boolean().default(false),
   }),
 });
 

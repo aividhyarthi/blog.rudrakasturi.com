@@ -12,8 +12,9 @@ import { SITE, TOOLS, TOP_STORIES, START_HERE, YEARS, NEWSLETTER, POPULAR_SEARCH
 
 const all = await getAllPosts();
 const APPRANKR_POSTS = await getAppRankrPosts();
+const pinned = all.find((p) => p.data.featured);
 const researched = all.filter((p) => p.data.sources.length > 0);
-const featured = researched[0] ?? all[0];
+const featured = pinned ?? researched[0] ?? all[0];
 // True reverse-chronological order, so the homepage is stable and predictable (no topic-mixing shuffle).
 const rest = all.filter((p) => p.slug !== featured.slug);
 const latestTab = rest.slice(0, 3); // "Latest News" tab, default
