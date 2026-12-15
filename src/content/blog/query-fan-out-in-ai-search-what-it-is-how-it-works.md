@@ -312,6 +312,12 @@ Google has introduced Favorites as a way for users to follow websites and creato
 
 This makes audience loyalty and direct relationships more important. A publisher should not depend entirely on one-time search visits.
 
+### 6. Search Console API access
+
+On December 9, Google announced generative AI performance data and platform properties in the Search Console API. Developers and SEO teams can now access generative AI performance data programmatically through a new optional `scope` parameter. This creates an opportunity to connect AI Search reporting with existing dashboards and recurring measurement workflows.
+
+The availability of API data does not mean every AI query or internal fan-out search is exposed. It is performance reporting, not a transcript of the retrieval process.
+
 ## A 30-day action plan for SEO and content teams
 
 | Timeline | Action | Output |
@@ -453,21 +459,6 @@ Use this decision rule:
 | A question has little evidence or no distinct value | Do not create a page just to target it |
 
 Google explicitly warns against creating separate content for every possible query variation or fan-out query primarily to manipulate rankings. The aim is to satisfy the user, not to manufacture a page for every phrase.
-
-## Google query fan-out and the latest Search Console changes
-
-Google's December 2026 Search updates make this topic more measurable, but they do not reveal the complete internal fan-out process.
-
-The December 1 Search Console announcement introduced or expanded four useful reporting areas:
-
-1. **AI query groups:** semantically similar questions are grouped in Search Console Insights for generative AI features.
-2. **AI impression share:** for eligible query groups, Google reports the share of generative AI responses that included at least one link to the property, shown in ranges.
-3. **AI clicks and CTR:** generative AI performance reports now include clicks and average CTR alongside impressions.
-4. **Platform properties and property groups:** eligible website, YouTube and social platform properties can be analysed together.
-
-Google also brought generative AI performance data and platform properties to the Search Console API on December 9, enabling programmatic reporting through the API's new scope parameter.
-
-These updates create a better measurement framework for SEO and AEO teams. They do not mean that every site has access to every report immediately. Some Insights features are rolling out gradually, and property verification and eligibility still matter.
 
 ## Frequently asked questions about query fan-out
 
