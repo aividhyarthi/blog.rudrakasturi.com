@@ -137,3 +137,16 @@ AI assistance alone is not the issue. Content produced at scale primarily to man
 The November update observations are a reminder to audit the value of entire content systems, not just individual keywords. If templated sections lose rankings and AI citations at the same time, investigate what those pages contribute to users.
 
 Do not assume causation from a chart. Compare page groups, check the data, examine the content and make changes only when the evidence supports them.
+
+
+## December 14 follow-up: Google's reminder on scaled programmatic content
+
+On December 14, Search Engine Roundtable reported a comment from Google's John Mueller about what does not qualify as genuinely useful programmatic content. His example was taking three public web databases instead of two and adding an LLM interpretation to every page.
+
+The comment is consistent with the distinction this article makes: scale and automation are not, by themselves, evidence of usefulness. Adding another dataset or an AI-generated paragraph does not automatically give a page a distinct reason to exist.
+
+For a site with thousands of templated pages, ask what the page adds beyond the source data. Does it provide a meaningful comparison, a useful calculation, local context, original reporting, first-hand experience or a decision aid? If not, adding more words may not solve the underlying problem.
+
+This is a comment about the quality of programmatic content, not a new Google algorithm announcement. It does not establish that Google has introduced a separate penalty for LLM-generated programmatic pages.
+
+Source: [Search Engine Roundtable, December 14, 2026](https://www.seroundtable.com/google-programmatic-content-42749.html).
