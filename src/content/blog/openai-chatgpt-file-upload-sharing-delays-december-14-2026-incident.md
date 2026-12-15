@@ -1,13 +1,10 @@
 ---
 title: "ChatGPT File Uploads Delayed: What OpenAI's December 14 Incident Affected"
 description: "OpenAI reported delays opening and sharing some uploaded ChatGPT files on December 14. Here is what was affected, what the status page confirmed and what remains unknown."
-date: "2026-12-15"
-draft: true
+date: 2026-12-15T08:10:00+05:30
 categories: ["Artificial Intelligence","OpenAI","Technology"]
 tags: ["ChatGPT","OpenAI Status","File Uploads","Service Incident"]
 ---
-
-# ChatGPT File Uploads Delayed: What OpenAI's December 14 Incident Affected
 
 OpenAI reported an issue on December 14, 2026, that delayed access to some files uploaded to ChatGPT. The incident affected files attached in Pages and files in shared conversations. Some uploads could remain in a processing state or be temporarily unavailable to open or share.
 
@@ -17,11 +14,7 @@ The incident was listed on OpenAI's official status page under ChatGPT, with Con
 
 OpenAI's status notice said it had identified an issue delaying access to some uploaded files. The company said it was working to reduce processing delays and restore access.
 
-The status history also records two other December 14 events:
-- Elevated error rates for GPT-5.4 Scale Tier API requests in the US region, which OpenAI marked resolved.
-- Elevated errors in ChatGPT and Codex, which OpenAI marked resolved.
-
-These were separate status incidents. The available status information does not establish that they shared a root cause.
+The status history also records two other December 14 events: elevated error rates for GPT-5.4 Scale Tier API requests in the US region, and elevated errors in ChatGPT and Codex. As of this article's latest check, the file-upload delay was still listed as under investigation, and a separate elevated-error incident for ChatGPT and Codex was active again. These are separate status incidents, and the available status information does not establish that any of them shared a root cause.
 
 ## What users may have experienced
 
@@ -60,12 +53,10 @@ For enterprise teams, this incident is a reminder that AI productivity workflows
 | Did all ChatGPT stop working? | The incident notice does not say that |
 | Was the API affected by this same incident? | No such connection was stated |
 | What was the root cause? | Not disclosed in the incident notice |
-| When was it fully resolved? | Check the current official status history before publication |
+| When was it fully resolved? | Still under investigation as of the latest status check; not yet marked resolved |
 
 **The lesson:** An AI service is a chain of systems. A model can be available while a file-processing or sharing function is degraded. Businesses should monitor the specific workflow they depend on, not only whether the chatbot homepage loads.
 
 ## Source
 
 - [OpenAI Status: December 14, 2026 incident history](https://status.openai.com/history?monitor=202610280655)
-
-**Editorial note:** This draft was prepared from the incident record available during the December 15 review. Refresh the official status page and add the final resolution time, if published, before publication. Do not infer a root cause.

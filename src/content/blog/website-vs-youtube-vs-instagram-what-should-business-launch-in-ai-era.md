@@ -1,16 +1,11 @@
 ---
 title: "Website, YouTube or Instagram: What Should a Business Launch First in the AI Era?"
 description: "A practical guide for Indian businesses deciding whether to invest in a website, YouTube channel or Instagram presence. Why social reach cannot replace a business-owned digital home."
-author: "Rudra Kasturi"
-date: "2026-12-15"
-draft: true
+author: "rudra-kasturi"
+date: 2026-12-15T11:10:00+05:30
 categories: ["Digital Strategy","SEO","AEO","Business Growth"]
 tags: ["Business Website","YouTube Marketing","Instagram Marketing","AI Search","Digital Presence","Small Business India"]
 ---
-
-# Website, YouTube or Instagram: What Should a Business Launch First in the AI Era?
-
-**By Rudra Kasturi**
 
 A business owner starting out in 2026 often asks a simple question: should I build a website, start an Instagram page or launch a YouTube channel?
 

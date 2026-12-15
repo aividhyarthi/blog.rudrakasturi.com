@@ -83,7 +83,9 @@ export function requiresSubscription(post: Post, isRudraByline: boolean): boolea
   if (!isRudraByline) return false;
   if (post.data.date < PAYWALL_START) return false;
   const terms = [...post.data.categories, ...post.data.tags];
-  if (topicOf(post).slug === 'google' || terms.some((t) => /google/i.test(t))) return false;
+  // Only an exact "Google" category/tag counts as Google-related here, not any tag that merely
+  // mentions Google in passing (e.g. "Google AI Overviews" on an AEO explainer still gets gated).
+  if (topicOf(post).slug === 'google' || terms.some((t) => /^google$/i.test(t.trim()))) return false;
   return true;
 }
 

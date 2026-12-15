@@ -1,13 +1,10 @@
 ---
 title: "Google's New Gemini Agent Can Manage Your Day, Not Just Answer Questions"
 description: "Google's December 14 Gemini agent launch brings ongoing conversations, proactive briefs and delegated errands into one interface. Here is what it can do, where it is available and why agentic discovery matters."
-date: "2026-12-15"
-draft: true
+date: 2026-12-15T08:00:00+05:30
 categories: ["Artificial Intelligence","Google Gemini","AI Agents"]
 tags: ["Gemini Agent","Google","Agentic AI","AI Assistants","AI Search"]
 ---
-
-# Google's New Gemini Agent Can Manage Your Day, Not Just Answer Questions
 
 Google is moving Gemini one step closer to becoming a personal assistant that can take work off a user's hands. On December 14, 2026, Google introduced a new Gemini Agent experience designed to keep tasks, conversations and follow-ups in one continuous thread.
 
