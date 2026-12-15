@@ -527,6 +527,13 @@ The future of SEO is not about guessing every question an AI might ask. It is ab
 
 ---
 
+## Related reading
+
+- [Google explains how AI Overviews and AI Mode select and link sources](https://blog.rudrakasturi.com/google-explains-how-ai-overviews-and-ai-mode-select-and-link-sources/)
+- [The AEO and GEO playbook: technology, content, schema and measurement](https://blog.rudrakasturi.com/the-aeo-and-geo-playbook-technology-content-schema-writing-style-and-myths/)
+- [Gemini 4 Hydrogen and SEO: what changes for search traffic and AI visibility](https://blog.rudrakasturi.com/what-gemini-4-hydrogen-means-for-seo-traffic-and-ai-visibility/)
+- [Why Google is changing the way we search: from keywords to AI conversations](https://blog.rudrakasturi.com/why-google-is-changing-the-way-we-search-keywords-to-ai-conversations/)
+
 ## Sources and further reading
 
 1. Google Search Central, [Optimizing your website for generative AI features on Google Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
