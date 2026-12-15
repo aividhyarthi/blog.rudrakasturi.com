@@ -37,13 +37,13 @@ For SEO teams, publishers and ecommerce businesses, this is a signal worth inves
 
 ## What the two Peec AI charts show
 
-The two screenshots shared with this analysis show different points in the same broader period.
+The two charts below are recreated from Peec AI's reported figures and show different points in the same broader period; the original screenshots are not available.
 
-![Peec AI chart: External links in AI Overviews rise to 26.2% by September 20, 2026](/images/peec-ai-ai-overviews-external-links-september-20-2026.webp)
+![Peec AI chart: External links in AI Overviews rise to 26.2% by September 20, 2026](/images/peec-ai-ai-overviews-external-links-september-20-2026.svg)
 
 The September chart is titled "External links in AI Overviews rise to 26%". It describes the share of AI Overviews carrying an external link inside the answer text, using a daily average from August 25 to September 20, 2026. The line remains close to zero until around September 10, rises sharply around September 11 and reaches 26.2% on September 20.
 
-![Peec AI chart: External links in AI Overviews peak at 71.2% and fall to 15.0% by December 11, 2026](/images/peec-ai-ai-overviews-external-links-december-11-2026.webp)
+![Peec AI chart: External links in AI Overviews peak at 71.2% and fall to 15.0% by December 11, 2026](/images/peec-ai-ai-overviews-external-links-december-11-2026.svg)
 
 The later chart reports a larger dataset and a longer period:
 
@@ -65,7 +65,7 @@ The September chart explicitly describes external links inside the answer text. 
 
 Those descriptions sound similar, but the labels are not identical. The December chart also does not, by itself, provide a full methodology explaining how a chat qualifies, which countries and devices are included, how prompts are selected, or how different link formats are classified.
 
-The two screenshots can be read as evidence of a sharp change in Peec AI's reported external-link measure. They should not be treated as a perfectly controlled experiment unless Peec confirms that the collection method, prompt set, geography, device mix and link definition remained consistent.
+The two charts can be read as evidence of a sharp change in Peec AI's reported external-link measure. They should not be treated as a perfectly controlled experiment unless Peec confirms that the collection method, prompt set, geography, device mix and link definition remained consistent.
 
 There is another limitation. The December chart gives a peak date and a latest reading, but it does not explain what caused the peak or the subsequent decline.
 

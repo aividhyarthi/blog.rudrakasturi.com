@@ -2,7 +2,7 @@
 title: "Who Owns AEO and GEO: SEO, Editorial or Social Media?"
 description: "AEO and GEO are not the responsibility of one department. Rudra Kasturi explains how SEO, editorial, PR, social media, product and analytics teams must work together, with a practical operating model."
 author: "rudra-kasturi"
-date: 2026-12-15T12:50:00+05:30
+date: 2026-12-15T15:00:00+05:30
 categories: ["SEO","AEO","GEO","Marketing Strategy","Digital Transformation"]
 tags: ["AEO","GEO","SEO Team","Editorial Strategy","Social Media","AI Search"]
 ---

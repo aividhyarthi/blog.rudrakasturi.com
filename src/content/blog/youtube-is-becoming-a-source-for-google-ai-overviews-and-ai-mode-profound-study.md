@@ -2,7 +2,7 @@
 title: "YouTube Is Becoming a Source for Google's AI Answers. Does Your Video Strategy Need to Change?"
 description: "Profound's 2026 citation analysis finds YouTube appearing in 37.2% of US AI Overviews and 27.4% of AI Mode answers that cite sources. What the data means for brands, creators and publishers."
 author: "rudra-kasturi"
-date: 2026-12-15T08:40:00+05:30
+date: 2026-12-15T10:00:00+05:30
 categories: ["SEO","AEO","GEO","YouTube","AI Search"]
 tags: ["Google AI Overviews","AI Mode","YouTube SEO","AI Citations","Profound Research"]
 ---

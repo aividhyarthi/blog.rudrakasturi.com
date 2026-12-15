@@ -2,7 +2,7 @@
 title: "Website, YouTube or Instagram: What Should a Business Launch First in the AI Era?"
 description: "A practical guide for Indian businesses deciding whether to invest in a website, YouTube channel or Instagram presence. Why social reach cannot replace a business-owned digital home."
 author: "rudra-kasturi"
-date: 2026-12-15T11:10:00+05:30
+date: 2026-12-15T13:00:00+05:30
 categories: ["Digital Strategy","SEO","AEO","Business Growth"]
 tags: ["Business Website","YouTube Marketing","Instagram Marketing","AI Search","Digital Presence","Small Business India"]
 ---

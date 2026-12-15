@@ -2,7 +2,7 @@
 title: "65% of Searches End Without a Click. Is AI Taking the Traffic, or Are We Measuring It Wrong?"
 description: "Similarweb's 2026 Digital Blind Spot report finds 65% of US searches end without an external click. Rudra Kasturi examines zero-click behaviour, AI influence and the attribution problem."
 author: "rudra-kasturi"
-date: 2026-12-15T09:30:00+05:30
+date: 2026-12-15T11:00:00+05:30
 categories: ["SEO","AEO","GEO","Search Analytics","Digital Marketing"]
 tags: ["Zero Click Search","Similarweb","AI Search Attribution","Google AI Overviews","Organic Traffic"]
 ---

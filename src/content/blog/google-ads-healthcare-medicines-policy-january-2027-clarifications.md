@@ -1,7 +1,7 @@
 ---
 title: "Google Ads to Clarify Healthcare and Medicines Rules in January 2027"
 description: "Google announced December 14 clarifications to its Healthcare and medicines advertising policies, including OTC drug certification and Japan-specific rules for online pharmacies and telemedicine."
-date: 2026-12-15T08:20:00+05:30
+date: 2026-12-15T09:10:00+05:30
 categories: ["Google Ads","Healthcare","Digital Marketing"]
 tags: ["Google Ads Policy","Healthcare Advertising","OTC Medicines","Pharmaceutical Certification","Telemedicine"]
 ---

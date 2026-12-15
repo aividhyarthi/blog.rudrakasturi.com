@@ -2,7 +2,7 @@
 title: "Why Are Publishers Hit Harder by AI Overviews Than Other Businesses?"
 description: "News publishers sell attention while ecommerce, travel, finance and service businesses often sell a transaction. Rudra Kasturi explains why AI answers can remove publisher clicks while still creating commercial value for other sectors."
 author: "rudra-kasturi"
-date: 2026-12-15T12:00:00+05:30
+date: 2026-12-15T14:00:00+05:30
 categories: ["Publishing","SEO","AEO","Digital Business"]
 tags: ["Google AI Overviews","AI Mode","Publisher Traffic","Zero Click Search","Transactional Search","SEO Economics"]
 ---

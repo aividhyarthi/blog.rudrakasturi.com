@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#f5f7fb"/>
+<text x="70" y="64" font-family="Arial" font-size="30" font-weight="700" fill="#0b1030">External links in AI Overviews rise to 26.2%</text>
+<text x="70" y="98" font-family="Arial" font-size="18" fill="#4a5280">Peec AI, share of AI Overview answer text with an external link, daily average, Aug 25 - Sep 20, 2026</text>
+
+<!-- axes -->
+<line x1="100" y1="560" x2="1100" y2="560" stroke="#1c2349" stroke-width="2"/>
+<line x1="100" y1="160" x2="100" y2="560" stroke="#1c2349" stroke-width="2"/>
+<!-- gridlines + y labels -->
+<g font-family="Arial" font-size="15" fill="#4a5280">
+<line x1="100" y1="460" x2="1100" y2="460" stroke="#d9e0fb" stroke-width="1"/><text x="80" y="466" text-anchor="end">10%</text>
+<line x1="100" y1="360" x2="1100" y2="360" stroke="#d9e0fb" stroke-width="1"/><text x="80" y="366" text-anchor="end">20%</text>
+<line x1="100" y1="260" x2="1100" y2="260" stroke="#d9e0fb" stroke-width="1"/><text x="80" y="266" text-anchor="end">30%</text>
+<text x="80" y="566" text-anchor="end">0%</text>
+</g>
+<g font-family="Arial" font-size="15" fill="#4a5280">
+<text x="100" y="588" text-anchor="middle">Aug 25</text>
+<text x="484" y="588" text-anchor="middle">Sep 4</text>
+<text x="754" y="588" text-anchor="middle">Sep 11</text>
+<text x="1100" y="588" text-anchor="middle">Sep 20</text>
+</g>
+
+<!-- illustrative trend line (shape only; exact daily values not published) -->
+<path d="M100,547 L484,540 L677,533 L715,527 L754,440 L831,360 L946,293 L1100,211" fill="none" stroke="#2340f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="754" cy="440" r="7" fill="#ff5a1f"/>
+<text x="754" y="415" text-anchor="middle" font-family="Arial" font-size="15" font-weight="700" fill="#ff5a1f">Sharp rise begins, ~Sep 11</text>
+<circle cx="1100" cy="211" r="8" fill="#2340f5"/>
+<text x="1030" y="195" text-anchor="end" font-family="Arial" font-size="18" font-weight="700" fill="#2340f5">26.2% on Sep 20</text>
+
+<text x="70" y="630" font-family="Arial" font-size="14" fill="#7680a8">Shape reconstructed from the reported start, inflection and endpoint; Peec AI's original daily series was not published.</text>
+</svg>

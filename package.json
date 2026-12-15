@@ -5,6 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
+    "validate-images": "node scripts/validate-images.mjs",
+    "prebuild": "node scripts/validate-images.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "import-wp": "node scripts/import-wordpress.mjs",
