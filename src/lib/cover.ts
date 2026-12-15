@@ -200,10 +200,16 @@ ${mainArt}
 </svg>`;
 }
 
-// A post with its own chart/graph (frontmatter `image:`) uses that as its feature image everywhere
-// instead of the generated illustration — the data is the story, not a generic brand motif.
-export const coverUrl = (post: Post): string => post.data.image || `/covers/${encodeURIComponent(post.slug)}.svg`;
-export const coverPngUrl = (post: Post): string => post.data.image || `/covers/${encodeURIComponent(post.slug)}.png`;
+// A post with its own chart/graph can set frontmatter `image:` to use that as its feature image
+// everywhere instead of the generated illustration — the data is the story, not a generic brand
+// motif. Only a local /images/... path counts: hundreds of legacy WordPress-imported posts still
+// carry an `image:` field pointing at this site's old https://.../wp-content/uploads/... media,
+// which no longer exists now that the site left WordPress, so an external URL here is dead weight
+// to ignore, not a real override.
+const customCover = (post: Post): string | undefined =>
+  post.data.image?.startsWith('/images/') ? post.data.image : undefined;
+export const coverUrl = (post: Post): string => customCover(post) || `/covers/${encodeURIComponent(post.slug)}.svg`;
+export const coverPngUrl = (post: Post): string => customCover(post) || `/covers/${encodeURIComponent(post.slug)}.png`;
 
 /** PNG render of a post's cover (for social-preview og:image), with its own bundled font so a brand
  *  name always renders — never left to whatever fonts happen to be on the machine doing the build. */
