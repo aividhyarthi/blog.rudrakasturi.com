@@ -9,7 +9,9 @@ export const SITE = {
   adsenseClient: 'ca-pub-2121262893172079',
 };
 
-export const YEARS = '22+';
+export const YEARS = '24+';
+// Used only by the new AEO/GEO pages until you decide which figure the whole site should show (your 2004-05 start makes it 22+).
+export const AEO_YEARS = '22+';
 
 // Hand-picked articles shown in the homepage "Top Stories" tab (post slugs). There is no
 // pageview data wired into the site, so this is an editorial pick rather than true "most read" —

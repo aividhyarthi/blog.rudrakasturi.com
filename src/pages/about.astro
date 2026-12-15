@@ -4,16 +4,14 @@ import { SITE, COMPANIES, YEARS, mailto } from '../config';
 
 const origin = new URL(Astro.site!).origin;
 const personExtra = {
-  jobTitle: 'AEO and GEO Strategist, Chief Strategy & AI Growth Architect',
-  alternateName: ['Rudra Prasad Kasturi'],
-  worksFor: { '@type': 'Organization', name: 'Rudra Kasturi Inc.', url: 'https://blog.rudrakasturi.com/' },
-  description: 'Rudra Kasturi has spent 22+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, Snapdeal, BYJU\'s and India Today; founder, educator and advisor.',
+  jobTitle: 'Chief Strategy & AI Growth Architect',
+  description: 'Rudra Kasturi has spent 24+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, Snapdeal, BYJU\'s and India Today; founder, educator and advisor.',
   knowsAbout: ['Search engine optimization', 'Answer engine optimization', 'Generative AI', 'Growth strategy', 'App store optimization'],
   affiliation: COMPANIES.map((c) => ({ '@type': 'Organization', name: c.name, url: c.url })),
 };
 ---
 
-<BaseLayout pageType="AboutPage" personExtra={personExtra} mainEntityId={`${origin}/#rudra`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About', url: '/about/' }]} title="About Rudra Kasturi | Search, AI & Growth Leader" description="Rudra Kasturi: 22+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, BYJU's and India Today. CSO, SVP, founder, educator.">
+<BaseLayout pageType="AboutPage" personExtra={personExtra} mainEntityId={`${origin}/#rudra`} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'About', url: '/about/' }]} title="About Rudra Kasturi | Search, AI & Growth Leader" description="Rudra Kasturi: 24+ years in search, AI and growth. Ex-Amazon, Yahoo, Times Internet, BYJU's and India Today. CSO, SVP, founder, educator.">
   <section class="hero on-blue">
     <div class="wrap hero-grid">
       <div>
@@ -25,7 +23,7 @@ const personExtra = {
           Today I advise leadership teams on where search and AI will move their numbers.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-mint" href="/aeo-geo-consultant/">Hire an AEO &amp; GEO consultant</a>
+          <a class="btn btn-mint" href="/work-with-me">Work with me</a>
           <a class="btn btn-ghost" href={mailto}>Email me</a>
         </div>
       </div>
