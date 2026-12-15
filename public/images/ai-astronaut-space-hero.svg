@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">The AI Space Assistant</title>
+<desc id="desc">An astronaut inside a spacecraft observes Earth while an onboard artificial intelligence interface analyses an observation and supports mission tasks.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#102c49"/><stop offset="1" stop-color="#07101e"/></linearGradient>
+  <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#72d5ed"/><stop offset=".25" stop-color="#176c9b"/><stop offset="1" stop-color="#082746"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b8f3ff" stop-opacity=".28"/><stop offset="1" stop-color="#49b9df" stop-opacity=".04"/></linearGradient>
+  <linearGradient id="suit" x2="1" y2="1"><stop stop-color="#f4f7f8"/><stop offset="1" stop-color="#9eafbd"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="window"><rect x="580" y="105" width="940" height="690" rx="260"/></clipPath>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g fill="#d9f4ff" opacity=".75"><circle cx="92" cy="105" r="2"/><circle cx="360" cy="78" r="2"/><circle cx="510" cy="230" r="2"/><circle cx="1450" cy="85" r="2"/><circle cx="1530" cy="340" r="2"/><circle cx="120" cy="740" r="2"/><circle cx="440" cy="820" r="2"/><circle cx="980" cy="55" r="2"/></g>
+<g clip-path="url(#window)">
+  <rect x="580" y="105" width="940" height="690" fill="#06182b"/>
+  <circle cx="1110" cy="490" r="470" fill="url(#earth)"/>
+  <path d="M620 455 Q790 370 950 435 T1290 410 T1590 480 L1590 900 L620 900Z" fill="#0b4b70" opacity=".8"/>
+  <path d="M610 510 Q820 390 970 500 T1270 465 T1580 520" fill="none" stroke="#d6f6ff" stroke-width="35" opacity=".45"/>
+  <path d="M650 540 Q800 470 940 545 T1250 510 T1570 570" fill="none" stroke="#fff" stroke-width="12" opacity=".55"/>
+  <path d="M770 245 Q880 185 1000 245 T1220 240 T1460 260" fill="none" stroke="#a7ffdd" stroke-width="14" opacity=".85" filter="url(#glow)"/>
+  <path d="M740 285 Q880 225 1010 280 T1250 275 T1480 300" fill="none" stroke="#42d9c5" stroke-width="7" opacity=".8"/>
+  <g fill="#fff2c1" opacity=".9"><circle cx="880" cy="560" r="5"/><circle cx="940" cy="610" r="4"/><circle cx="1080" cy="590" r="5"/><circle cx="1190" cy="650" r="4"/><circle cx="1310" cy="575" r="5"/><circle cx="1400" cy="690" r="4"/></g>
+</g>
+<rect x="560" y="85" width="980" height="730" rx="285" fill="none" stroke="#8196a8" stroke-width="32"/>
+<rect x="580" y="105" width="940" height="690" rx="260" fill="none" stroke="#d2e0e8" stroke-width="5" opacity=".6"/>
+<g transform="translate(85 205)">
+  <path d="M35 550 Q70 405 185 375 L340 375 Q445 415 475 550 L475 650 L35 650Z" fill="url(#suit)" stroke="#72879a" stroke-width="10"/>
+  <path d="M110 390 Q70 310 88 210 Q110 70 235 45 Q360 65 380 210 L360 390Z" fill="url(#suit)" stroke="#8294a5" stroke-width="12"/>
+  <ellipse cx="235" cy="220" rx="120" ry="143" fill="#172c43" stroke="#dce7ee" stroke-width="22"/>
+  <ellipse cx="235" cy="220" rx="95" ry="116" fill="#091d32"/>
+  <path d="M160 195 Q225 120 315 185" fill="none" stroke="#6aa5c4" stroke-width="8" opacity=".6"/>
+  <path d="M150 420 L80 540 M325 420 L425 540" stroke="#b8c6d1" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="235" cy="445" r="54" fill="#e6edf2" stroke="#8294a5" stroke-width="10"/>
+  <rect x="190" y="430" width="90" height="28" rx="8" fill="#1d5476"/>
+  <path d="M80 585 Q230 535 430 585" fill="none" stroke="#49657c" stroke-width="12"/>
+  <rect x="70" y="505" width="80" height="105" rx="12" fill="#d5e1e9" stroke="#72879a" stroke-width="7"/>
+  <rect x="320" y="505" width="95" height="105" rx="12" fill="#d5e1e9" stroke="#72879a" stroke-width="7"/>
+</g>
+<g transform="translate(970 180)">
+  <rect width="510" height="490" rx="28" fill="#06192c" fill-opacity=".88" stroke="#61d9ef" stroke-width="3"/>
+  <rect x="24" y="24" width="462" height="68" rx="14" fill="#123b58"/>
+  <circle cx="58" cy="58" r="13" fill="#58e3d1"/>
+  <text x="88" y="68" fill="#e9fbff" font-family="Arial,sans-serif" font-size="27" font-weight="700">ONBOARD AI ASSISTANT</text>
+  <text x="30" y="132" fill="#8fe7f4" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">OBSERVATION ANALYSIS</text>
+  <rect x="28" y="155" width="210" height="130" rx="14" fill="#123a57"/>
+  <path d="M42 235 Q90 175 140 220 T220 200" fill="none" stroke="#75e4d0" stroke-width="6"/>
+  <circle cx="140" cy="220" r="7" fill="#fff"/>
+  <text x="260" y="188" fill="#fff" font-family="Arial,sans-serif" font-size="21">Image received</text>
+  <text x="260" y="220" fill="#a9c9d9" font-family="Arial,sans-serif" font-size="18">Comparing visual</text>
+  <text x="260" y="246" fill="#a9c9d9" font-family="Arial,sans-serif" font-size="18">patterns and telemetry</text>
+  <rect x="28" y="310" width="454" height="70" rx="12" fill="#102f49"/>
+  <text x="48" y="340" fill="#7de4d7" font-family="Arial,sans-serif" font-size="18">MISSION KNOWLEDGE</text>
+  <text x="48" y="365" fill="#eafaff" font-family="Arial,sans-serif" font-size="19">Verified sources • Offline ready</text>
+  <rect x="28" y="398" width="454" height="64" rx="12" fill="#123b58" stroke="#4dd3bc" stroke-width="2"/>
+  <text x="48" y="438" fill="#eafaff" font-family="Arial,sans-serif" font-size="21">Human approval required</text>
+</g>
+<text x="85" y="95" fill="#9de9f4" font-family="Arial,sans-serif" font-size="22" letter-spacing="5">SPACE TECHNOLOGY EXPLAINER</text>
+<text x="85" y="805" fill="#f4fbff" font-family="Arial,sans-serif" font-size="47" font-weight="700">THE AI SPACE ASSISTANT</text>
+<text x="88" y="850" fill="#a8c5d7" font-family="Arial,sans-serif" font-size="23">Could an astronaut ask AI for help, hundreds of kilometres above Earth?</text>
+</svg>
