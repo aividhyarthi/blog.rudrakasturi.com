@@ -100,3 +100,10 @@ The three requested evergreen explainers are now drafted under the Rudra Kasturi
 3. [Who Owns AEO and GEO: SEO, Editorial or Social Media?](src/content/blog/who-owns-aeo-and-geo-seo-editorial-or-social-media-team.md) — cross-functional ownership model, role matrix, scorecard and 90-day roadmap.
 
 All three use the author field `Rudra Kasturi` and remain `draft: true`. No publication action taken.
+
+
+## New space technology explainer
+
+[Would an Astronaut Ask ChatGPT for Help in Space? The Rise of the AI Space Assistant](src/content/blog/would-an-astronaut-ask-chatgpt-for-help-in-space-ai-space-assistant.md) — a Rudra Kasturi explainer covering CIMON, NASA and Google's space medicine work, NASA and IBM's Prithvi model in orbit, ESA's ORBIT-STAR demonstrator and ISRO's AI research directions. Distinguishes demonstrated systems, proof of concepts, research proposals and hypothetical scenarios. The article remains `draft: true`.
+
+Visual asset: a repository hosted SVG hero illustration is committed at `public/images/ai-astronaut-space-hero.svg` and embedded in the article. A separate photorealistic concept image was also generated for visual review; it is not yet committed as a binary asset.
