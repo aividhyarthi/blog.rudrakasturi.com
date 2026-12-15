@@ -76,7 +76,7 @@ const siteNavigation = {
   '@type': 'ItemList', '@id': `${origin}/#navigation`, name: 'Site navigation',
   itemListElement: [
     ...SECTIONS.map((s) => ({ name: s.name, url: abs(`/category/${s.slug}/`) })),
-    { name: 'All articles', url: abs('/blog/') }, { name: 'About', url: abs('/about/') }, { name: 'Work with me', url: abs('/work-with-me/') },
+    { name: 'All articles', url: abs('/blog/') }, { name: 'About', url: abs('/about/') }, { name: 'AEO and GEO consultant', url: abs('/aeo-geo-consultant/') }, { name: 'Work with me', url: abs('/work-with-me/') },
   ].map((n, i) => ({ '@type': 'SiteNavigationElement', position: i + 1, name: n.name, url: n.url })),
 };
 // Extra entities a page supplies itself. The home page keeps only its carousel (ItemList).
@@ -144,7 +144,7 @@ const robots = noindex
       <div class="wrap masthead-in">
         <button type="button" class="burger" data-drawer-open aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
         <a href="/" class="brand">Rudra Kasturi <em>Inc.</em></a>
-        <a href="/work-with-me/" class="m-cta">Work with me</a>
+        <a href="/aeo-geo-consultant/" class="m-cta">Hire an AEO expert</a>
         <nav class="nav" aria-label="Main">
           {SECTIONS.map((sec) => (
             <a href={`/category/${sec.slug}/`} class:list={[{ active: currentPath.startsWith(`/category/${sec.slug}/`) }]}>{sec.name}</a>
@@ -156,7 +156,7 @@ const robots = noindex
             </div>
           </div>
           <a href="/about/" class:list={[{ active: currentPath.startsWith('/about') }]}>About</a>
-          <a href="/work-with-me/" class="nav-cta">Work with me</a>
+          <a href="/aeo-geo-consultant/" class="nav-cta">Hire an AEO expert</a>
         </nav>
       </div>
       <nav class="cat-strip" aria-label="Topics">
@@ -189,6 +189,7 @@ const robots = noindex
           <ul>
             <li><a href="/blog/">All articles</a></li>
             <li><a href="/about/">About Rudra</a></li>
+            <li><a href="/aeo-geo-consultant/">AEO &amp; GEO consultant</a></li>
             <li><a href="/work-with-me/">Work with me</a></li>
             <li><a href="/companies/">Tools &amp; companies</a></li>
             <li><a href="/authors/">Contributors</a></li>

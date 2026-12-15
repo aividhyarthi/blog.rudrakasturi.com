@@ -30,8 +30,8 @@ const faqs = [
   ['What does an AEO or GEO consultant do?', 'An answer engine optimisation (AEO) or generative engine optimisation (GEO) consultant helps a business appear, be cited and be described accurately in AI-generated answers such as ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode. The work covers measurement, content, technical health, entity clarity and third-party authority.'],
   ['How is AEO different from SEO?', 'SEO earns rankings in a list of links. AEO and GEO aim to be used and cited inside an AI-written answer. They share foundations: Google says its generative AI features are rooted in its core ranking and quality systems, so good SEO still applies. The extra work is measuring AI answers and building the evidence AI systems rely on.'],
   ['Can anyone guarantee that I will rank first in ChatGPT?', 'No. AI answers vary from one run to the next and from one user to another, and no one controls them. Be cautious of any consultant who promises a position. I commit to a measured baseline, a prioritised plan and repeated testing so you can see what changes.'],
-  ['Which countries do you work with?', `I have advised companies across India, South-East Asia, the Middle East and the US over ${YEARS} years. I am available to teams in India, the United States, Canada, Australia and Dubai and the wider UAE. Engagements run remotely.`],
-  ['Who are you?', `I am Rudra Kasturi, an AEO and GEO strategist with ${YEARS} years in search and growth. I was SEO Head at Amazon India and Yahoo (India, South-East Asia and the Middle East), SEO Director at Snapdeal, VP of Audience Growth and later Chief Growth Officer at Times Group, Senior Vice President of Growth at BYJU's and Chief Strategy Officer at India Today Group. I have advised Nykaa on AEO and AI visibility.`],
+  ['Which countries do you work with?', `I am based in India, and Rudra Kasturi Inc. has offices in India, the US, Canada, Australia and Dubai. Over ${YEARS} years I have advised companies across India, South-East Asia, the Middle East and the US. Engagements run on-site or remotely.`],
+  ['Who are you?', `I am Rudra Kasturi, founder of Rudra Kasturi Inc. and an AEO and GEO strategist with ${YEARS} years in search and growth, working in search since 2004. I was SEO Head at Amazon India and Yahoo (India, South-East Asia and the Middle East), SEO Director at Snapdeal, VP of Audience Growth and later Chief Growth Officer at Times Group, Senior Vice President of Growth at BYJU's and Chief Strategy Officer at India Today Group. I have advised Nykaa on AEO and AI visibility.`],
   ['How do you measure AI visibility?', 'With a fixed list of real buyer questions, run repeatedly across several AI tools, recording whether your brand is mentioned, whether your site is cited, whether the description is accurate and which competitors appear. One answer is never treated as a ranking. The method is published as the RUDRA Framework.'],
   ['How do I choose between consultants?', 'Ask for their measurement method, examples of AI-visibility work with the numbers, and how they verify results. I have published a 12-question scorecard you can use on any consultant, including me.'],
   ['How do we start?', 'Email a few lines about your business, your market and the questions your buyers ask. I will say whether I can help and what the first step would be.'],
@@ -61,8 +61,8 @@ const faqLd = {
 
 <BaseLayout
   pageType="ProfilePage"
-  jsonld={[person, service, faqLd]}
-  personExtra={{ jobTitle: person.jobTitle, alternateName: person.alternateName, description: person.description, knowsAbout: person.knowsAbout }}
+  jsonld={[service, faqLd]}
+  personExtra={{ jobTitle: person.jobTitle, alternateName: person.alternateName, description: person.description, knowsAbout: person.knowsAbout, worksFor: { '@type': 'Organization', name: 'Rudra Kasturi Inc.', url: origin + '/' } }}
   mainEntityId={`${origin}/#rudra`}
   breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'AEO and GEO consultant', url: '/aeo-geo-consultant/' }]}
   title="AEO & GEO Consultant for Hire | Rudra Kasturi"
@@ -70,11 +70,14 @@ const faqLd = {
   image="/images/rudra-googleio.jpeg"
 >
   <div class="wrap">
-    <div class="page-head">
+    <div class="page-head" style="display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: start; max-width: none;">
+     <div>
       <p class="label">AEO and GEO consultant</p>
       <h1>Hire an AEO and GEO consultant to get your brand found and cited in AI answers</h1>
-      <p class="lede">I am Rudra Kasturi. I help companies in India, the US, Canada, Australia and Dubai show up, and be described accurately, in ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode. I have spent {YEARS} years in search, including as SEO Head at Amazon India and Yahoo and as a growth and strategy chief at Times Group, India Today and BYJU's.</p>
-      <p><a class="btn" href={mailto}>Email {SITE.email}</a> <a class="btn btn-line" href={SITE.linkedin} rel="noopener">Message on LinkedIn</a></p>
+      <p class="lede">I am Rudra Kasturi. I am based in India, and Rudra Kasturi Inc. has offices in India, the US, Canada, Australia and Dubai. I help companies in those markets show up, and be described accurately, in ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode. I have spent {YEARS} years in search, including as SEO Head at Amazon India and Yahoo and as a growth and strategy chief at Times Group, India Today and BYJU's.</p>
+      <p style="margin-top: 28px;"><a class="btn" href={mailto}>Email {SITE.email}</a> <a class="btn btn-line" href={SITE.linkedin} rel="noopener">Message on LinkedIn</a></p>
+     </div>
+     <figure class="figure"><img src="/images/rudra-googleio.jpeg" alt="Rudra Kasturi, AEO and GEO consultant, speaking at Google I/O 2019" style="aspect-ratio: 4/5; object-fit: cover; object-position: center top; width: 100%; border-radius: 14px;" /><figcaption>Rudra Kasturi, Google I/O 2019</figcaption></figure>
     </div>
   </div>
 
@@ -113,7 +116,7 @@ const faqLd = {
   <section class="section section-tinted" id="markets">
     <div class="wrap">
       <div class="section-head"><p class="label">Markets</p><h2>AEO and GEO consulting in India, the US, Canada, Australia and Dubai</h2></div>
-      <p>I have advised companies in India, South-East Asia, the Middle East and the US. I am available to teams in all five markets below, working remotely across time zones.</p>
+      <p>I am based in India, and Rudra Kasturi Inc. has offices in India, the United States, Canada, Australia and Dubai. I have advised companies in India, South-East Asia, the Middle East and the US over {YEARS} years, and I work with teams in all five markets below.</p>
       <div class="cols-2">
         {markets.map((m) => <div class="col" id={m.id}><h3>AEO and GEO consultant for {m.name}</h3><p>{m.body}</p></div>)}
       </div>

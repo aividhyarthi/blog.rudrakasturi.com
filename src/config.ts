@@ -9,7 +9,7 @@ export const SITE = {
   adsenseClient: 'ca-pub-2121262893172079',
 };
 
-export const YEARS = '24+';
+export const YEARS = '22+';
 
 // Hand-picked articles shown in the homepage "Top Stories" tab (post slugs). There is no
 // pageview data wired into the site, so this is an editorial pick rather than true "most read" —

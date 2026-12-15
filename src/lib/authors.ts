@@ -86,8 +86,8 @@ export const AUTHORS: Author[] = [
 // frontmatter `author: "rudra-kasturi"`. A post counts as an explainer when any of its categories
 // or tags contains "Explainer" (e.g. "Explainers"). Every other post keeps its AI contributor.
 export const RUDRA: Author = {
-  slug: 'rudra-kasturi', name: 'Rudra Kasturi', role: 'Founder, Rudra Kasturi Inc. · 24+ years in search', topics: [],
-  bio: 'Rudra Kasturi has spent 24+ years in search and growth, with senior roles at Amazon, Yahoo, Times Internet, India Today and BYJU\'s. He writes about SEO, AEO and AI search.',
+  slug: 'rudra-kasturi', name: 'Rudra Kasturi', role: 'Founder, Rudra Kasturi Inc. · 22+ years in search', topics: [],
+  bio: 'Rudra Kasturi has spent 22+ years in search and growth, with senior roles at Amazon, Yahoo, Times Internet, India Today and BYJU\'s. He writes about SEO, AEO and AI search.',
   knows: ['SEO', 'Answer engine optimization', 'AI search', 'App store optimization', 'Growth strategy'],
   interests: [], beyondDesk: [],
   skin: '', hair: '', shirt: '', bg: '', style: 'short',
