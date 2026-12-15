@@ -131,3 +131,20 @@ Google expanded AI Mode ads to India and nine other markets on 28 October 2026. 
 Indian advertisers should understand the distinction between market expansion and the US multiturn launch, check current campaign eligibility and strengthen measurement before changing budgets. The opportunity is not simply to appear in another placement. It is to reach the right customer with the right information at the right point in a conversation.
 
 *Editorial note: Market availability, campaign eligibility and ad formats can change. Google's official announcement and Ads Help documentation are the primary references for current details.*
+
+
+## December 14 update: sponsored ads in AI Mode are showing visible URLs
+
+Search Engine Land reported on December 14 that some sponsored ads appearing at the bottom of Google AI Mode responses were displaying advertiser URLs. Previously observed examples did not show a visible URL.
+
+The report is based on screenshots shared by Search Engine Watch. Google had not officially confirmed whether the interface change was a limited test or a broader rollout at the time of reporting.
+
+This is a presentation change, not evidence of a new ad auction or a confirmed change in campaign eligibility. There is no published performance data yet showing whether visible URLs improve click-through rate, trust or conversion.
+
+Advertisers should monitor:
+- Whether the display URL and breadcrumb appear in their own eligible AI Mode placements.
+- Whether the landing page clearly matches the conversational query.
+- Click-through rate, conversion rate and qualified lead value separately from standard Search campaigns.
+- Whether the change is visible across devices, markets and query types.
+
+Source: [Search Engine Land, Google AI Mode now displays URLs on sponsored ads, December 14, 2026](https://searchengineland.com/google-ai-mode-now-displays-urls-on-sponsored-ads-504276).
