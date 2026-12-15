@@ -10,10 +10,12 @@ import Subscribe from './Subscribe.astro';
 <script>
   const KEY = 'rk-subscribed';
   const unlock = () => document.querySelectorAll('.gated-article').forEach((el) => el.classList.add('unlocked'));
+  // Anyone running the installed app is a committed reader, so treat that the same as subscribed.
+  const installedApp = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   let subscribed = false;
   try {
     subscribed = localStorage.getItem(KEY) === '1';
   } catch {}
-  if (subscribed) unlock();
+  if (subscribed || installedApp) unlock();
   document.addEventListener('rk:subscribed', unlock);
 </script>
