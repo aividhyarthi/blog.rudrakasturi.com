@@ -139,13 +139,19 @@ const TITLE_RISKY = new Set(['apple', 'threads']);
  *  unambiguous brand names) its title together, most specific brand first. A generic category like
  *  "Google Search" shouldn't outrank a title that is plainly about Reddit, so every signal is checked
  *  at each priority step rather than exhausting categories/tags for every brand before trying titles. */
+// Short aliases that are common substrings of unrelated words (e.g. "aws" inside "lawsuit",
+// "gpt" rarely but possibly inside a coined word) must match as a whole word, not any substring.
+const WORD_ONLY = new Set(['aws', 'gpt']);
+const aliasMatches = (haystack: string, alias: string): boolean =>
+  WORD_ONLY.has(alias) ? new RegExp(`\\b${alias}\\b`, 'i').test(haystack) : haystack.includes(alias);
+
 export function brandFor(post: Post): string | undefined {
   const hay = [...(post.data.categories ?? []), ...(post.data.tags ?? [])].map((s) => s.toLowerCase());
   const title = post.data.title.toLowerCase();
   for (const key of PRIORITY) {
     const aliases = ALIASES[key];
-    if (hay.some((h) => aliases.some((a) => h.includes(a)))) return key;
-    if (!TITLE_RISKY.has(key) && aliases.some((a) => title.includes(a))) return key;
+    if (hay.some((h) => aliases.some((a) => aliasMatches(h, a)))) return key;
+    if (!TITLE_RISKY.has(key) && aliases.some((a) => aliasMatches(title, a))) return key;
   }
   return undefined;
 }
