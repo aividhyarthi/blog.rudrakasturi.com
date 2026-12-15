@@ -1,0 +1,170 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, YEARS, mailto } from '../config';
+import { getAllPosts, formatDate } from '../lib/posts';
+
+const origin = new URL(Astro.site!).origin;
+const url = `${origin}/aeo-geo-consultant/`;
+
+// Case studies appear here automatically: add a post with `type: case-study` and it is listed.
+const caseStudies = (await getAllPosts()).filter((p) => p.data.type === 'case-study').slice(0, 6);
+
+const markets = [
+  { id: 'india', name: 'India', country: 'India', body: 'AI answers in India mix English, Hindi and regional languages, and Google AI Mode is live there. I check how your brand appears for the same question asked in more than one language, and which Indian publishers, marketplaces and review sites the AI systems lean on for your category.' },
+  { id: 'united-states', name: 'United States', country: 'United States', body: 'The most competitive market for AI answers. The work here is entity clarity (is your brand described correctly?), third-party mentions that AI systems trust, and a fixed prompt set tracked across ChatGPT, Gemini, Perplexity and Google AI Overviews.' },
+  { id: 'canada', name: 'Canada', country: 'Canada', body: 'Canadian brands compete with US names in the same AI answers. I check whether AI tools place your brand in the Canadian context (province, city, English and French) rather than treating you as a US or UK business.' },
+  { id: 'australia', name: 'Australia', country: 'Australia', body: 'Australian queries return different sources, spellings and local brands from US ones. I audit whether your pages, listings and reviews are being used for Australian-context answers, and where overseas competitors are being cited instead.' },
+  { id: 'dubai-uae', name: 'Dubai and the UAE', country: 'United Arab Emirates', body: 'Buyers search in English and Arabic. I check how AI answers describe your brand in both languages, and whether regional sources, directories and press that AI systems cite include you.' },
+];
+
+const services = [
+  ['AI Search Visibility Audit', 'A fixed set of buyer questions tested across ChatGPT, Gemini, Perplexity and Google AI Overviews and AI Mode, repeated over time. You get: where you are mentioned, where you are cited, what is said about you, and which competitors appear instead.'],
+  ['AEO and GEO strategy', 'A prioritised plan across content, technical health, entity clarity and third-party authority, with owners and measures.'],
+  ['Entity and brand clarity', 'Making sure search engines and AI systems describe your company, products and people correctly and consistently.'],
+  ['LLM citation analysis', 'Which sources the AI tools cite in your category, and what it takes to become one of them.'],
+  ['Leadership advisory and workshops', 'Retainer advisory for CMOs, digital heads and founders, and training for SEO and content teams.'],
+  ['Implementation oversight', 'Working with your team and agency to ship the plan, and checking the results against the audit baseline.'],
+];
+
+const faqs = [
+  ['What does an AEO or GEO consultant do?', 'An answer engine optimisation (AEO) or generative engine optimisation (GEO) consultant helps a business appear, be cited and be described accurately in AI-generated answers such as ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode. The work covers measurement, content, technical health, entity clarity and third-party authority.'],
+  ['How is AEO different from SEO?', 'SEO earns rankings in a list of links. AEO and GEO aim to be used and cited inside an AI-written answer. They share foundations: Google says its generative AI features are rooted in its core ranking and quality systems, so good SEO still applies. The extra work is measuring AI answers and building the evidence AI systems rely on.'],
+  ['Can anyone guarantee that I will rank first in ChatGPT?', 'No. AI answers vary from one run to the next and from one user to another, and no one controls them. Be cautious of any consultant who promises a position. I commit to a measured baseline, a prioritised plan and repeated testing so you can see what changes.'],
+  ['Which countries do you work with?', `I have advised companies across India, South-East Asia, the Middle East and the US over ${YEARS} years. I am available to teams in India, the United States, Canada, Australia and Dubai and the wider UAE. Engagements run remotely.`],
+  ['Who are you?', `I am Rudra Kasturi, an AEO and GEO strategist with ${YEARS} years in search and growth. I was SEO Head at Amazon India and Yahoo (India, South-East Asia and the Middle East), SEO Director at Snapdeal, VP of Audience Growth and later Chief Growth Officer at Times Group, Senior Vice President of Growth at BYJU's and Chief Strategy Officer at India Today Group. I have advised Nykaa on AEO and AI visibility.`],
+  ['How do you measure AI visibility?', 'With a fixed list of real buyer questions, run repeatedly across several AI tools, recording whether your brand is mentioned, whether your site is cited, whether the description is accurate and which competitors appear. One answer is never treated as a ranking. The method is published as the RUDRA Framework.'],
+  ['How do I choose between consultants?', 'Ask for their measurement method, examples of AI-visibility work with the numbers, and how they verify results. I have published a 12-question scorecard you can use on any consultant, including me.'],
+  ['How do we start?', 'Email a few lines about your business, your market and the questions your buyers ask. I will say whether I can help and what the first step would be.'],
+];
+
+const person = {
+  '@type': 'Person', '@id': `${origin}/#rudra`, name: 'Rudra Kasturi', alternateName: ['Rudra Prasad Kasturi'], url: `${origin}/about/`,
+  jobTitle: 'AEO and GEO Strategist, AI Search Consultant', email: SITE.email, sameAs: [SITE.linkedin],
+  image: `${origin}/images/rudra-googleio.jpeg`,
+  description: `Rudra Kasturi is an AEO and GEO strategist and AI search consultant with ${YEARS} years in search and growth. Former SEO Head at Amazon India and Yahoo, and former Chief Growth Officer at Times Group and Chief Strategy Officer at India Today Group.`,
+  knowsAbout: ['Answer engine optimization', 'Generative engine optimization', 'AI search visibility', 'LLM citation analysis', 'Entity SEO', 'Technical SEO', 'Google AI Overviews', 'Google AI Mode', 'ChatGPT search'],
+  worksFor: { '@id': `${origin}/#organization` },
+};
+const service = {
+  '@type': 'ProfessionalService', '@id': `${url}#service`, name: 'AEO and GEO consulting by Rudra Kasturi', url,
+  description: 'Consulting to improve how brands appear, are cited and are described in ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode.',
+  provider: { '@id': `${origin}/#rudra` }, email: SITE.email,
+  areaServed: markets.map((m) => ({ '@type': 'Country', name: m.country })),
+  serviceType: ['Answer engine optimization consulting', 'Generative engine optimization consulting', 'AI search visibility audit', 'LLM citation analysis'],
+  hasOfferCatalog: { '@type': 'OfferCatalog', name: 'AEO and GEO services', itemListElement: services.map(([name, desc]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, description: desc } })) },
+};
+const faqLd = {
+  '@type': 'FAQPage', '@id': `${url}#faq`, url,
+  mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+---
+
+<BaseLayout
+  pageType="ProfilePage"
+  jsonld={[person, service, faqLd]}
+  personExtra={{ jobTitle: person.jobTitle, alternateName: person.alternateName, description: person.description, knowsAbout: person.knowsAbout }}
+  mainEntityId={`${origin}/#rudra`}
+  breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'AEO and GEO consultant', url: '/aeo-geo-consultant/' }]}
+  title="AEO & GEO Consultant for Hire | Rudra Kasturi"
+  description={`Hire Rudra Kasturi, AEO and GEO consultant with ${YEARS} years in search. Get your brand found and cited in ChatGPT, Gemini, Perplexity and Google AI Overviews. Available in India, US, Canada, Australia and Dubai.`}
+  image="/images/rudra-googleio.jpeg"
+>
+  <div class="wrap">
+    <div class="page-head">
+      <p class="label">AEO and GEO consultant</p>
+      <h1>Hire an AEO and GEO consultant to get your brand found and cited in AI answers</h1>
+      <p class="lede">I am Rudra Kasturi. I help companies in India, the US, Canada, Australia and Dubai show up, and be described accurately, in ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode. I have spent {YEARS} years in search, including as SEO Head at Amazon India and Yahoo and as a growth and strategy chief at Times Group, India Today and BYJU's.</p>
+      <p><a class="btn" href={mailto}>Email {SITE.email}</a> <a class="btn btn-line" href={SITE.linkedin} rel="noopener">Message on LinkedIn</a></p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Services</p><h2>What an AEO and GEO engagement covers</h2></div>
+      <div class="cols-3">
+        {services.map(([name, desc]) => <div class="col"><h3>{name}</h3><p>{desc}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tinted">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Method</p><h2>The RUDRA Framework: how I measure AI search visibility</h2></div>
+      <p>Every engagement is scored on six measures, so progress is visible and not a matter of opinion.</p>
+      <div class="cols-3">
+        <div class="col"><h3>R: Retrieval readiness</h3><p>Can search engines and AI systems reach, crawl and index your content?</p></div>
+        <div class="col"><h3>U: Understanding</h3><p>Do they describe your brand, products and people correctly?</p></div>
+        <div class="col"><h3>D: Digital authority</h3><p>Do credible third parties mention and recommend you?</p></div>
+        <div class="col"><h3>R: Response visibility</h3><p>How often are you mentioned and cited in answers to your buyers' questions?</p></div>
+        <div class="col"><h3>A: Answer quality</h3><p>Is your content original, accurate and worth citing?</p></div>
+        <div class="col"><h3>+ Revenue impact</h3><p>Do visibility gains become qualified visits and leads?</p></div>
+      </div>
+      <p><a class="go" href="/the-rudra-framework-a-six-part-scorecard-for-ai-search-visibility/">Read the full framework and scoring guide &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Who it is for</p><h2>Teams I work with</h2></div>
+      <p>CMOs, digital and SEO heads, founders and publishers at media and publishing companies, ecommerce and marketplaces, consumer internet and SaaS or B2B companies, and enterprise marketing teams.</p>
+    </div>
+  </section>
+
+  <section class="section section-tinted" id="markets">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Markets</p><h2>AEO and GEO consulting in India, the US, Canada, Australia and Dubai</h2></div>
+      <p>I have advised companies in India, South-East Asia, the Middle East and the US. I am available to teams in all five markets below, working remotely across time zones.</p>
+      <div class="cols-2">
+        {markets.map((m) => <div class="col" id={m.id}><h3>AEO and GEO consultant for {m.name}</h3><p>{m.body}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Track record</p><h2>Selected outcomes from my career in search and growth</h2></div>
+      <p>These come from my professional record and have not been independently audited. They are growth and search results, not AI-visibility case studies.</p>
+      <div class="record">
+        <div class="record-row"><div><h3>Times Group</h3><p class="role">Chief Growth Officer</p></div><p>Scaled 34 digital business units about 10 times in audience and added about ₹200 crore (roughly USD 25 million) in digital revenue.</p></div>
+        <div class="record-row"><div><h3>Cars24</h3><p class="role">Strategic advisor</p></div><p>Built AI-powered search and discovery systems that lifted organic leads 22% and cut customer acquisition cost 18%.</p></div>
+        <div class="record-row"><div><h3>Sportskeeda</h3><p class="role">Global growth advisor</p></div><p>Grew global reach from 20 million to over 100 million monthly users and doubled international ad revenue.</p></div>
+        <div class="record-row"><div><h3>BYJU's</h3><p class="role">SVP, Growth</p></div><p>Expanded into 12 markets and cut customer acquisition cost 25%, with a larger share of revenue from organic channels.</p></div>
+        <div class="record-row"><div><h3>Network18</h3><p class="role">Strategy consultant</p></div><p>Grew YouTube viewership 4 times and raised ad yield 35%.</p></div>
+        <div class="record-row"><div><h3>Nykaa</h3><p class="role">AI strategy advisor</p></div><p>Advisory on answer engine optimisation and AI visibility.</p></div>
+      </div>
+      {caseStudies.length > 0 && (
+        <div style="margin-top: 32px;">
+          <h3>AEO and GEO case studies</h3>
+          <ul>
+            {caseStudies.map((p) => <li><a href={`/${p.slug}/`}>{p.data.title}</a> ({formatDate(p.data.date)})</li>)}
+          </ul>
+        </div>
+      )}
+      <p><a class="go" href="/about/">Full background and credentials &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section section-tinted">
+    <div class="wrap">
+      <div class="section-head"><p class="label">Read before you hire</p><h2>How to judge any AEO or GEO consultant</h2></div>
+      <p>Most claims in this field cannot be checked. I published a 12-question scorecard you can use on any consultant before you hire, including me: <a href="/how-to-choose-an-aeo-or-geo-consultant-12-questions-and-a-scorecard/">How to choose an AEO or GEO consultant</a>. For the underlying method, see the <a href="/the-aeo-and-geo-playbook-technology-content-schema-writing-style-and-myths/">AEO and GEO playbook</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><p class="label">FAQ</p><h2>Frequently asked questions</h2></div>
+      {faqs.map(([q, a]) => <div style="margin-bottom: 22px;"><h3>{q}</h3><p>{a}</p></div>)}
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <p class="label label-light">Start here</p>
+      <h2 style="margin-top: 14px;">Find out how AI tools describe your brand today.</h2>
+      <p>Send a few lines about your business, your market and the questions your buyers ask. I will tell you plainly whether I can help.</p>
+      <a class="btn" href={mailto}>Email {SITE.email}</a>
+      <a class="btn btn-line" href={SITE.linkedin} rel="noopener">Message on LinkedIn</a>
+    </div>
+  </section>
+</BaseLayout>
