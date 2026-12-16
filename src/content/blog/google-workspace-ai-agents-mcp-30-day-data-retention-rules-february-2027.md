@@ -1,5 +1,5 @@
 ---
-title: "Google's New Workspace Rules Will Change How AI Agents Access Gmail, Drive and Calendar"
+title: "Claude and ChatGPT Can No Longer Access Gmail and Google Drive the Old Way: Google's New AI Rules"
 description: "Google's Workspace AI Tools Addendum takes effect on February 1, 2027. It requires covered external AI agents to use Google's MCP access layer and limits how Workspace-derived technical information can be retained."
 date: 2026-12-16T10:30:00+05:30
 author: Rudra Kasturi
@@ -21,7 +21,7 @@ tags:
 draft: true
 ---
 
-# Google's New Workspace Rules Will Change How AI Agents Access Gmail, Drive and Calendar
+# Claude and ChatGPT Can No Longer Access Gmail and Google Drive the Old Way: Google's New AI Rules
 
 ![Google Workspace rollout roadmap and key dates, based on the screenshot supplied for this article](/images/google-workspace-ai-rollout-roadmap.svg)
 
