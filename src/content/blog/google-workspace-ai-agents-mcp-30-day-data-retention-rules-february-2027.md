@@ -3,6 +3,7 @@ title: "Google's New Workspace Rules Will Change How AI Agents Access Gmail, Dri
 description: "Google's Workspace AI Tools Addendum takes effect on February 1, 2027. It requires covered external AI agents to use Google's MCP access layer and limits how Workspace-derived technical information can be retained."
 date: 2026-12-16T10:30:00+05:30
 author: Rudra Kasturi
+image: /images/google-workspace-ai-rollout-roadmap.svg
 categories:
   - Artificial Intelligence
   - Google
@@ -21,6 +22,9 @@ draft: true
 ---
 
 # Google's New Workspace Rules Will Change How AI Agents Access Gmail, Drive and Calendar
+
+![Google Workspace rollout roadmap and key dates, based on the screenshot supplied for this article](/images/google-workspace-ai-rollout-roadmap.svg)
+
 
 Google is changing the rules for third-party AI tools that access data from Gmail, Google Drive, Google Calendar and other Google Workspace services.
 
