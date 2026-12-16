@@ -158,14 +158,10 @@ Four additional articles have been drafted from the research and platform develo
 - No article in this section has been published or had its draft status removed.
 
 
-## December 16: SME AI enablement and ChatGPT Business Hub update
-
-### New practical SME guide
-
-[How Small Businesses in India Can Build a Website, Instagram and YouTube Channel Using AI](src/content/blog/how-small-businesses-in-india-can-build-website-instagram-youtube-using-ai.md) — by Rudra Kasturi. A practical guide for Indian small businesses covering ChatGPT, Canva, Instagram Edits, YouTube Create, WordPress, Wix, Shopify, WhatsApp Business and Google Business Profile. Includes business-specific starter stacks, a 30-day rollout and outcome metrics. The article remains `draft: true`.
+## December 16: ChatGPT Business Hub update
 
 ### Existing article updated
 
-[How to Verify Your Business on ChatGPT: Step-by-Step Guide](src/content/blog/how-to-verify-business-on-chatgpt.md) — updated December 16 against OpenAI's current Help Center. Added SMS, WhatsApp and automated call verification; DNS TXT, HTML meta tag, HTML file upload and Cloudflare website verification; updated local business eligibility outside the US; wider availability of Business Agents for eligible online businesses; automatic agent publishing controls; Persona identity checks; product feeds; and the updated Insights definitions and limitations. The article remains `draft: true`.
+[How to Verify Your Business on ChatGPT: Step-by-Step Guide](src/content/blog/how-to-verify-business-on-chatgpt.md) — updated December 16 against OpenAI's current Help Center. Added SMS, WhatsApp and automated call verification; DNS TXT, HTML meta tag, HTML file upload and Cloudflare website verification; updated local business eligibility outside the US; wider availability of Business Agents for eligible online businesses; automatic agent publishing controls; Persona identity checks; product feeds; and the updated Insights definitions and limitations. The article remains `draft: true``.
 
 Editorial note: OpenAI's help documentation says eligibility and verification options vary by listing, business type and location. The article does not promise that every Indian SME can claim a listing or create an agent.
