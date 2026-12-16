@@ -138,7 +138,6 @@ All five articles below use the Rudra Kasturi byline and have `draft: true`.
 Four additional articles have been drafted from the research and platform developments reviewed on December 16. All use the Rudra Kasturi byline and remain `draft: true`.
 
 1. [OpenAI's Enterprise Data Shows an 8.1x AI Adoption Gap](src/content/blog/openai-enterprise-ai-adoption-agent-usage-gap-december-2026.md) — OpenAI's company-reported enterprise usage data, agentic product adoption and a practical business scorecard. Output tokens are not treated as proof of productivity or ROI.
-2. [Does YouTube Still Influence AI Search? A Study of 93,598 Citations](src/content/blog/youtube-citations-ai-search-google-chatgpt-perplexity-research-november-2026.md) — Parse's vendor study of YouTube citations across Google AI Mode, ChatGPT Search and Perplexity. Sample and methodology limitations are stated.
 3. [WhatsApp Is Becoming an AI Agent Battleground](src/content/blog/whatsapp-ai-agents-competition-cma-meta-scam-alert-december-2026.md) — the UK's CMA interim measures involving rival AI agents on WhatsApp, alongside Meta's separate Scam Alert feature. The article distinguishes regulatory action from product safety news and notes the UK-only scope of the interim direction.
 4. [A 3,505-Case Study Tested ChatGPT on Medical Images and Text](src/content/blog/chatgpt-multimodal-clinical-benchmark-gpt-5-4-accuracy-2026.md) — a Nature npj Health Systems benchmark of GPT-5.4. The 85.2% result is presented as benchmark accuracy, not clinical readiness.
 
