@@ -1,6 +1,6 @@
 ---
 title: "How to Verify Your Business on ChatGPT: Step-by-Step Guide"
-date: 2026-11-12T10:00:00+05:30
+date: 2026-12-16T08:00:00+05:30
 description: "Learn how to claim and verify your business on ChatGPT Business Hub, which verification methods are available, and what online and physical businesses need to know."
 tag: "AEO"
 categories: ["AEO", "ChatGPT", "Business"]
@@ -55,7 +55,7 @@ The correct route depends on how your business operates.
 |---|---|
 | Online business with a website and no customer facing premises | If eligible, you may be able to claim an existing listing or add your business |
 | Ecommerce store using Shopify | Shopify can be offered as a verification and connection route |
-| Physical shop, restaurant or local business | OpenAI currently says local stores and restaurants can claim only an existing US listing |
+| Physical shop, restaurant or local business | OpenAI currently says some local listings outside the US can be claimed using the business phone number or website domain, and Business Hub may offer a create business flow for certain locations |
 | Business outside the United States with a physical location | Check the current Business Hub eligibility and options. Do not assume that a local listing can be created or claimed |
 | Company with an OpenAI Enterprise relationship or advertising account | OpenAI says you can work with your OpenAI representative |
 
@@ -109,21 +109,17 @@ Use an email address that clearly belongs to the business. If the verification s
 
 ### Option C: Verify using your website domain
 
-This option is especially relevant to businesses that operate through a website.
+Business Hub may offer one or more of four website verification methods. Availability varies by listing and location.
 
-1. Select **Website domain** in the verification flow.
-2. ChatGPT will display a DNS TXT record.
-3. Sign in to the service that manages your domain's DNS.
-4. Add a new TXT record using the exact type, host or name, and value shown by ChatGPT.
-5. Save the DNS record.
-6. Return to ChatGPT and select **Verify domain**.
-7. Follow any remaining instructions.
+**DNS TXT record:** Add the exact record type, host or name, and value shown in Business Hub to the DNS service that manages your domain. Return to ChatGPT and select Verify domain. DNS changes may take time to appear.
 
-A DNS TXT record is a small piece of text stored in your domain's DNS settings. It helps OpenAI check that you control the domain.
+**HTML meta tag:** Copy the tag shown in Business Hub, add it to your website homepage exactly as instructed, publish the change and return to Business Hub.
 
-Do not copy a sample TXT value from another website or use a value from an unrelated OpenAI verification process. Each claim can have its own record value. Copy the exact information generated in your Business Hub session.
+**HTML file upload:** Upload the verification file supplied by Business Hub to the exact location on your website shown in the instructions.
 
-DNS changes may take time to become visible. If verification does not work immediately, wait and try again rather than repeatedly creating different records.
+**Cloudflare:** If offered, sign in to the Cloudflare account that manages your domain, review the permissions and authorise the connection so ChatGPT can add the required DNS record.
+
+Only edit DNS manually when Business Hub asks for a TXT record. If verification cannot be started, or the TXT host or value is missing or keeps changing, leave DNS unchanged and contact OpenAI Support. Never share the verification value.
 
 ### Option D: Verify through Shopify
 
@@ -258,3 +254,57 @@ Only if the business meets the separate Business Agent requirements. OpenAI curr
 - [Setting up your business on ChatGPT](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)
 - [Businesses in ChatGPT: Claim Your Business](https://openai.com/business/businesses-in-chatgpt/)
 - [Businesses in ChatGPT policy](https://openai.com/policies/businesses-in-chatgpt/)
+
+
+## December 16, 2026 update: New verification methods and wider business access
+
+OpenAI has substantially updated its official "Setting up your business on ChatGPT" Help Center guide. The earlier version of this article described a narrower set of options. Always follow the methods shown inside your own Business Hub account.
+
+### 1. Phone verification can use WhatsApp
+
+Business phone verification may offer SMS, WhatsApp or an automated call. Availability depends on country or region and the specific listing. If one code delivery method is unavailable, check the other methods shown on the same listing. Do not share verification codes with anyone.
+
+### 2. Four website verification routes
+
+OpenAI now documents four possible website domain methods:
+
+- DNS TXT record. Add the exact record shown in Business Hub to your domain DNS.
+- HTML meta tag. Add the tag supplied by Business Hub to the website homepage and publish it.
+- HTML file upload. Upload the supplied verification file to the exact website location shown.
+- Cloudflare. If offered, authorise the Cloudflare connection so Business Hub can add the required DNS record.
+
+These are alternative methods, not steps every business must complete. If Business Hub says verification cannot be started, or the TXT host or value is missing or changing, do not experiment with DNS. Leave records unchanged and contact OpenAI Support.
+
+### 3. Local businesses outside the US may now have a claim route
+
+The updated Help Center says some local store and restaurant listings outside the US can be claimed using the business phone number or website domain. It also says that if Business Hub offers a create business option for a local business, the owner can follow that flow. This is a change from the earlier, more restrictive guidance. It does not mean every Indian shop, clinic or restaurant is automatically eligible.
+
+### 4. Business Agents can extend beyond US businesses
+
+OpenAI's updated Help Center says eligible ecommerce and online service businesses with a website, including those outside the US, can set up an agent. The agent is a separate feature with its own policy, review and verification requirements. Claiming a profile does not automatically make every business eligible.
+
+### 5. Check the automatic publishing setting
+
+When an eligible business is claimed, Business Hub may create an agent using the business website and any connected product feed. Review its name, tagline, conversation starters, instructions and business information. Test common customer questions before launch.
+
+If Publish automatically is on, an eligible agent is scheduled to go live three days after it is ready. Turn this setting off during setup if you are not ready. If a launch is already scheduled, select Cancel launch. If the agent publishes before Persona verification, OpenAI says the owner must complete Persona verification within 30 days or new chats from the business listing may become unavailable.
+
+### 6. Persona identity verification is still a separate step
+
+Verifying a phone number, email, domain or Shopify store confirms a connection to the business. Persona is a separate identity and authority check that may still be required for certain features. It may ask for business registration details, proof of authority or a government-issued ID. Submit documents only through the secure Persona flow. If the displayed identity belongs to someone else, stop and contact support.
+
+### 7. Understand Business Hub Insights
+
+Insights can show aggregate mentions, website clicks and discovery topics. Available date ranges may include 7 or 28 days. A mention is not simply every time the brand name appears. For an online business, it counts when ChatGPT links to or cites the website or shows a store offer in shopping results. For a local business, it counts when ChatGPT shows the listing or a link identifying that location.
+
+Discovery topics are grouped themes, not individual customer prompts. OpenAI does not give businesses access to individual user conversations or Business Agent chats. A blank metric does not necessarily mean zero activity; data may be delayed or below a reporting threshold.
+
+### 8. Product feeds and Shopify
+
+Retailers can connect Shopify or upload a CSV product feed that follows OpenAI's product feed specification. A successful upload confirms receipt, not that every item has been processed correctly. Check upload history and the Issues tab where available. Verify product URLs, variants, prices and availability. Connecting a feed does not guarantee that ChatGPT recommends the products.
+
+### 9. Claiming does not guarantee ranking
+
+OpenAI explicitly says claiming a business does not guarantee increased visibility or control over ChatGPT's independent recommendations. Business verification is about managing accurate information and accessing eligible features, not buying a higher position in answers.
+
+**Official updated source:** [Setting up your business on ChatGPT](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt), checked December 16, 2026. Also see [Businesses in ChatGPT](https://openai.com/business/businesses-in-chatgpt/).
