@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1176" viewBox="0 0 1600 1176">
+<rect width="1600" height="1176" fill="#ffffff"/>
+<text x="38" y="62" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#222">Rollout roadmap and key dates</text>
+<text x="38" y="112" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#333">The standardized tiering and pricing model rolls out across the following milestones, starting with the Gmail API,</text>
+<text x="38" y="143" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#333">Google Calendar API, and Google Drive API (including their corresponding MCP servers).</text>
+<rect x="36" y="177" width="1528" height="70" fill="#e9eaec"/>
+<text x="50" y="221" font-family="Arial" font-size="19" font-weight="700" fill="#333">Milestone</text>
+<text x="370" y="221" font-family="Arial" font-size="19" font-weight="700" fill="#333">Date</text>
+<text x="555" y="221" font-family="Arial" font-size="19" font-weight="700" fill="#333">Details</text>
+<g font-family="Arial,Helvetica,sans-serif" fill="#333" font-size="18">
+<path d="M36 247H1564 M36 385H1564 M36 650H1564 M36 766H1564 M36 933H1564 M36 1045H1564 M36 1137H1564" stroke="#c9cdd2" stroke-width="1.5"/>
+<text x="50" y="283" font-weight="700">Initial</text><text x="50" y="309" font-weight="700">announcement &amp;</text><text x="50" y="335" font-weight="700">baseline quotas</text>
+<text x="370" y="283">May 1, 2026</text>
+<text x="555" y="283">Documented baseline usage quotas for Gmail API, Calendar API, and Drive API applied to all new</text><text x="555" y="309">Google Cloud projects. Existing active projects between November 2025 and April 2026</text><text x="555" y="335">maintained prior quotas. Blog announcement.</text>
+<text x="50" y="425" font-weight="700">Tiering model &amp;</text><text x="50" y="451" font-weight="700">dashboard rollout</text>
+<text x="370" y="425">November</text><text x="370" y="451">24, 2026</text>
+<text x="555" y="425">Standard and Scaled Tiers officially launch. Across generally available Google Workspace MCP</text><text x="555" y="451">servers, including Gmail, Google Calendar, Google Drive, Google Docs, Google Sheets, Google</text><text x="555" y="477">Slides, Google Chat, and Google Tasks, the Standard Tier includes up to 5,000 requests per day,</text><text x="555" y="503">per project, per product, with no Google Cloud billing account required. The new API quotas</text><text x="555" y="529">dashboard becomes available in the Google Cloud console to evaluate usage and estimate costs.</text><text x="555" y="555">Requesting higher per-project quotas for Gmail, Calendar, Drive, or GA Workspace MCP servers</text><text x="555" y="581">requires enrolling in the Scaled Tier with a linked billing account or attesting to the internal-use</text><text x="555" y="607">exception for eligible internal projects. Existing higher-limit projects can preserve them by opting</text><text x="555" y="633">into Scaled Tier or designating projects as Standard Tier with internal-use exception.</text>
+<text x="50" y="696" font-weight="700">Workspace AI</text><text x="50" y="722" font-weight="700">Tools Addendum</text>
+<text x="370" y="696">February 1,</text><text x="370" y="722">2027</text>
+<text x="555" y="696">The Workspace AI Tools Addendum takes effect, establishing the MCP requirement for external</text><text x="555" y="722">AI agents and security rules for agentic access to Google Workspace data.</text>
+<text x="50" y="808" font-weight="700">MCP requirement</text><text x="50" y="834" font-weight="700">enforcement</text>
+<text x="370" y="808">February 1,</text><text x="370" y="834">2027</text>
+<text x="555" y="808">External AI agents or similar access tools accessing Google Workspace data must use Google</text><text x="555" y="834">Workspace MCP servers or the Google Workspace command-line interface. Internal agentic use</text><text x="555" y="860">cases aren't required to use MCP. Customers can choose REST APIs, MCP servers, or the Google</text><text x="555" y="886">Workspace command-line interface for eligible internal use cases.</text>
+<text x="50" y="975" font-weight="700">Billing &amp; quota</text><text x="50" y="1001" font-weight="700">enforcement</text>
+<text x="370" y="975">April 1, 2027</text>
+<text x="555" y="975">Google Workspace begins enforcing standard usage limits across all Cloud projects. Scaled Tier</text><text x="555" y="1001">billing takes effect: REST API usage is billed after exceeding daily no-charge allowances, whereas</text><text x="555" y="1027">Scaled Tier Gmail, Calendar, and Drive MCP usage has no daily no-charge allowance and is billed</text>
+<text x="555" y="1053">from the first request. Projects exceeding limits revert to Standard Tier limits unless they opt in</text><text x="555" y="1079">to Scaled Tier or attest to the internal-use exception for eligible internal projects.</text>
+<text x="50" y="1089" font-weight="700">Google Cloud</text><text x="50" y="1115" font-weight="700">Support fee exclusions</text>
+<text x="370" y="1090">Until at least</text><text x="370" y="1116">December 2027</text>
+<text x="555" y="1105">For eligible Google Cloud Support customers, Workspace APIs are excluded from the support</text><text x="555" y="1131">variable fee calculation until at least December 2027. Google will communicate changes at least</text><text x="555" y="1157">90 days' notice.</text>
+</g>
+</svg>
