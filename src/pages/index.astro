@@ -12,13 +12,22 @@ import { SITE, TOOLS, TOP_STORIES, START_HERE, YEARS, NEWSLETTER, POPULAR_SEARCH
 
 const all = await getAllPosts();
 const APPRANKR_POSTS = await getAppRankrPosts();
-const pinned = all.find((p) => p.data.featured);
-const researched = all.filter((p) => p.data.sources.length > 0);
-const featured = pinned ?? researched[0] ?? all[0];
+// The big hero is always the newest published post, full stop — so the homepage never sits showing
+// the same lead for hours just because nothing newer happens to have a `sources:` list yet.
+const featured = all[0];
 // True reverse-chronological order, so the homepage is stable and predictable (no topic-mixing shuffle).
 const rest = all.filter((p) => p.slug !== featured.slug);
 const latestTab = rest.slice(0, 3); // "Latest News" tab, default
-const topStoriesTab = pickPosts(all, TOP_STORIES, [featured.slug]).slice(0, 3); // "Top Stories" tab (editor's picks)
+
+// "Featured" tab: a manually pinned post (featured: true) and the newest sourced research piece,
+// ahead of the regular editor's-picks rotation — this is where the old hero-selection logic moved.
+const pinned = all.find((p) => p.data.featured && p.slug !== featured.slug);
+const researched = all.find((p) => p.data.sources.length > 0 && p.slug !== featured.slug);
+const curated = [pinned, researched].filter((p) => p !== undefined);
+const topStoriesTab = [...curated, ...pickPosts(all, TOP_STORIES, [featured.slug, ...curated.map((p) => p.slug)])]
+  .filter((p, i, arr) => arr.findIndex((x) => x.slug === p.slug) === i)
+  .slice(0, 3); // "Featured" tab
+
 const latest = rest.slice(3, 9); // grid below the tabs: two rows
 const appr = TOOLS.find((t) => t.name === 'AppRankr')!;
 const tool = TOOLS[0]; // main feed
@@ -64,7 +73,7 @@ const home = [
         <input type="radio" name="home-tab" id="tab-top" class="home-tab-input" />
         <div class="home-tab-bar" role="tablist">
           <label for="tab-latest" class="home-tab-label">Latest News</label>
-          <label for="tab-top" class="home-tab-label">Top Stories</label>
+          <label for="tab-top" class="home-tab-label">Featured</label>
         </div>
         <div class="home-tab-panel" id="panel-latest">
           {latestTab.map((p) => (
