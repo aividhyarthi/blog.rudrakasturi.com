@@ -1,7 +1,8 @@
 ---
 title: "ChatGPT File Uploads Delayed: What OpenAI's December 14 Incident Affected"
 description: "OpenAI reported delays opening and sharing some uploaded ChatGPT files on December 14. Here is what was affected, what the status page confirmed and what remains unknown."
-date: 2026-12-15T08:35:00+05:30
+date: 2026-12-16T08:25:00+05:30
+draft: true
 categories: ["Artificial Intelligence","OpenAI","Technology"]
 tags: ["ChatGPT","OpenAI Status","File Uploads","Service Incident"]
 ---
@@ -14,7 +15,7 @@ The incident was listed on OpenAI's official status page under ChatGPT, with Con
 
 OpenAI's status notice said it had identified an issue delaying access to some uploaded files. The company said it was working to reduce processing delays and restore access.
 
-The status history also records two other December 14 events: elevated error rates for GPT-5.4 Scale Tier API requests in the US region, and elevated errors in ChatGPT and Codex. As of this article's latest check, the file-upload delay was still listed as under investigation, and a separate elevated-error incident for ChatGPT and Codex was active again. These are separate status incidents, and the available status information does not establish that any of them shared a root cause.
+The status history also records two other December 14 events: elevated error rates for GPT-5.4 Scale Tier API requests in the US region, and elevated errors in ChatGPT and Codex. The latest status entry available for the file-access incident says OpenAI had applied a mitigation and was monitoring the affected services to confirm recovery. The incident was still labelled Monitoring with degraded performance when checked for this update. This is not the same as a confirmed full resolution.
 
 ## What users may have experienced
 
@@ -30,7 +31,7 @@ The notice did not say that all ChatGPT conversations, models or API functions w
 
 OpenAI's status notice did not disclose a technical root cause. It would be speculation to attribute the issue to storage infrastructure, a model update, a cloud provider or a specific processing service.
 
-The status page is the authoritative source for the incident state and subsequent updates.
+The status page is the authoritative source for the incident state and subsequent updates. At the time of this December 16 update, OpenAI had reported mitigation and was monitoring recovery; the incident was not yet shown as fully resolved.
 
 ## What should teams do when file access is delayed?
 
@@ -53,10 +54,10 @@ For enterprise teams, this incident is a reminder that AI productivity workflows
 | Did all ChatGPT stop working? | The incident notice does not say that |
 | Was the API affected by this same incident? | No such connection was stated |
 | What was the root cause? | Not disclosed in the incident notice |
-| When was it fully resolved? | Still under investigation as of the latest status check; not yet marked resolved |
+| What was the latest status? | Mitigation applied; OpenAI was monitoring recovery, with degraded performance still listed |
 
 **The lesson:** An AI service is a chain of systems. A model can be available while a file-processing or sharing function is degraded. Businesses should monitor the specific workflow they depend on, not only whether the chatbot homepage loads.
 
 ## Source
 
-- [OpenAI Status: December 14, 2026 incident history](https://status.openai.com/history?monitor=202610280655)
+- [OpenAI Status: Delays opening and sharing files in ChatGPT](https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT)
