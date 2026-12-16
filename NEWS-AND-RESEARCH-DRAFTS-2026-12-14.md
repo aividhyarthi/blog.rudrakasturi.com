@@ -162,6 +162,23 @@ Four additional articles have been drafted from the research and platform develo
 
 ### Existing article updated
 
-[How to Verify Your Business on ChatGPT: Step-by-Step Guide](src/content/blog/how-to-verify-business-on-chatgpt.md) — updated December 16 against OpenAI's current Help Center. Added SMS, WhatsApp and automated call verification; DNS TXT, HTML meta tag, HTML file upload and Cloudflare website verification; updated local business eligibility outside the US; wider availability of Business Agents for eligible online businesses; automatic agent publishing controls; Persona identity checks; product feeds; and the updated Insights definitions and limitations. The article remains `draft: true``.
+[How to Verify Your Business on ChatGPT: Step-by-Step Guide](src/content/blog/how-to-verify-business-on-chatgpt.md) — updated December 16 against OpenAI's current Help Center. Added SMS, WhatsApp and automated call verification; DNS TXT, HTML meta tag, HTML file upload and Cloudflare website verification; updated local business eligibility outside the US; wider availability of Business Agents for eligible online businesses; automatic agent publishing controls; Persona identity checks; product feeds; and the updated Insights definitions and limitations. The article remains `draft: true`.
 
 Editorial note: OpenAI's help documentation says eligibility and verification options vary by listing, business type and location. The article does not promise that every Indian SME can claim a listing or create an agent.
+
+
+## December 16: Google Workspace AI agent access and data retention
+
+### New draft
+
+[Google's New Workspace Rules Will Change How AI Agents Access Gmail, Drive and Calendar](src/content/blog/google-workspace-ai-agents-mcp-30-day-data-retention-rules-february-2027.md) — by Rudra Kasturi. Explains the February 1, 2027 Workspace AI Tools Addendum, the Google MCP and CLI access requirement for covered external AI agents, the 30-day limit on Google Technical Information, deletion after disconnection or revocation, restrictions on training and reuse, and the April 1, 2027 quota and billing milestones.
+
+### Editorial accuracy notes
+
+- The 30-day limit applies to Google's defined category of Google Technical Information, including embeddings, memory indexes, user profiles, organisational graphs and findings derived from Workspace access. Google's definition explicitly excludes user data.
+- The addendum separately restricts processing of Workspace user data to active, user-authorised tasks and prohibits retaining user data or Google Technical Information after disconnection or revocation.
+- The addendum prohibits using Workspace user data or Google Technical Information for model training, fine-tuning, evaluation dataset building or model distillation.
+- The MCP requirement applies to covered external access tools that are or are driven by AI agents, AI harnesses or AI models/services. Google's developer guidance also identifies the Workspace CLI as an access route. Eligible internal agentic use cases are treated differently.
+- Standard Tier is free within published limits. The 5,000 request limit is per day, per project, per product. Scaled Tier Gmail, Calendar and Drive MCP usage is billed from the first successful request from April 1, 2027; REST API billing has daily no-charge allowances.
+- Do not claim that all Claude or ChatGPT memories expire after 30 days, or that every AI agent automatically becomes paid.
+- The article remains `draft: true`. It has not been published.
