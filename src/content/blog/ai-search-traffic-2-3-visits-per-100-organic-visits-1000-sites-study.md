@@ -1,6 +1,6 @@
 ---
 title: "AI Search Sends 2.3 Visits for Every 100 Organic Visits. What 1,000 Websites Reveal"
-date: 2026-12-16T15:30:00+05:30
+date: 2026-12-16T15:45:00+05:30
 description: "A Search Engine Land analysis of 1,000 US-facing websites found a median AI-to-organic traffic ratio of 2.27%, with large differences by industry and site type."
 tag: "AI Search Research"
 tldr: "Adam Gnuse analysed third-party traffic estimates for 1,000 U.S.-facing websites across 20 industries. The median site received 2.27 AI search visits per 100 organic visits. AI traffic grew faster than organic traffic in the sample, but organic visits remained much larger in absolute terms."

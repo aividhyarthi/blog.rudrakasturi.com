@@ -1,6 +1,6 @@
 ---
 title: "Would an Astronaut Ask ChatGPT for Help in Space? The Rise of the AI Space Assistant"
-date: 2026-12-16T16:40:00+05:30
+date: 2026-12-16T16:55:00+05:30
 description: "From CIMON on the International Space Station to NASA's in orbit Prithvi model and AI medical assistants for deep space missions, explore how artificial intelligence could become an astronaut's researcher, engineer and medical support system."
 author: "rudra-kasturi"
 draft: false

@@ -1,7 +1,7 @@
 ---
 title: "A 3,505-Case Study Tested ChatGPT on Medical Images and Text. What Did It Find?"
 description: "A 2026 Nature npj Health Systems study evaluated GPT-5.4 on 3,505 multimodal clinical challenge cases. Its 85.2% average accuracy is meaningful within the benchmark, not a measure of real-world clinical readiness."
-date: 2026-12-16T14:20:00+05:30
+date: 2026-12-16T14:35:00+05:30
 author: "rudra-kasturi"
 categories: ["Artificial Intelligence", "AI Research", "Healthcare Technology"]
 tags: ["ChatGPT research", "GPT-5.4", "multimodal AI", "medical AI benchmark", "LLM evaluation"]

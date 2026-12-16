@@ -1,6 +1,6 @@
 ---
 title: "KRAFTON Releases Raon-1 Mini, a 30B Open AI Model Built for Reasoning and Agent Tasks"
-date: 2026-12-16T09:55:00+05:30
+date: 2026-12-16T10:40:00+05:30
 description: "KRAFTON AI has released Raon-1 mini, an Apache 2.0 model with a 30B-A4B mixture-of-experts design, long context and Korean-language strengths."
 tag: "AI Models"
 tldr: "KRAFTON AI's Raon-1 mini is a 30B-A4B mixture-of-experts model released under Apache 2.0. Its model card lists 262,144-token context, six reasoning levels and benchmark results across reasoning, coding and agent tasks."

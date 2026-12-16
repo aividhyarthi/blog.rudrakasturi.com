@@ -1,7 +1,7 @@
 ---
 title: "Google Expands Gemini Desktop: Free Computer Use on Mac and New Windows Tools"
 description: "Google's December 15 Gemini release adds free computer use for eligible Mac users in India and other markets, Apple app connections, file creation and new Windows desktop features."
-date: 2026-12-16T08:45:00+05:30
+date: 2026-12-16T09:30:00+05:30
 author: "rudra-kasturi"
 draft: false
 categories: ["Artificial Intelligence","Google Gemini","AI Agents"]

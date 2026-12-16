@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT File Uploads Delayed: What OpenAI's December 14 Incident Affected"
 description: "OpenAI reported delays opening and sharing some uploaded ChatGPT files on December 14. Here is what was affected, what the status page confirmed and what remains unknown."
-date: 2026-12-16T07:00:00+05:30
+date: 2026-12-16T07:45:00+05:30
 draft: false
 categories: ["Artificial Intelligence","OpenAI","Technology"]
 tags: ["ChatGPT","OpenAI Status","File Uploads","Service Incident"]

@@ -1,10 +1,11 @@
 ---
 title: "Who Gets to Be Your AI Assistant? UK Regulator Investigates Meta's WhatsApp Strategy"
 date: 2026-12-10T13:10:00+05:30
-description: "The UK's Competition and Markets Authority is investigating whether Meta is restricting rival AI assistants and agents on WhatsApp while promoting its own Muse assistant. The case raises questions about platform power and user choice."
+updated: 2026-12-16T11:05:00+05:30
+description: "The UK's Competition and Markets Authority is investigating whether Meta is restricting rival AI assistants and agents on WhatsApp while promoting its own Muse assistant. On December 14 it ordered interim measures to preserve access while the case continues."
 categories: ["Artificial Intelligence","Technology Policy","Social Media"]
 tags: ["Meta","WhatsApp","AI Agents","UK CMA","Competition Law","Platform Power","Meta Muse","Digital Markets"]
-tldr: "On December 9, 2026, the UK's Competition and Markets Authority opened an investigation into whether Meta may be abusing a dominant position by restricting third-party AI assistants and agents on WhatsApp while making its own Meta AI and Muse services prominent. The regulator is considering interim measures, but has not found that Meta broke the law. Meta disputes the need for intervention. The case highlights a central question for the agent economy: will users be free to choose which AI agent works through the messaging platforms they already use?"
+tldr: "On December 9, 2026, the UK's Competition and Markets Authority opened an investigation into whether Meta may be abusing a dominant position by restricting third-party AI assistants and agents on WhatsApp while making its own Meta AI and Muse services prominent. On December 14, the CMA imposed interim measures ordering Meta to keep rival assistants operating on the same terms as before, while the investigation continues. Meta disputes the need for intervention. The case highlights a central question for the agent economy: will users be free to choose which AI agent works through the messaging platforms they already use?"
 sources:
   - title: "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp"
     url: "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
@@ -18,6 +19,10 @@ sources:
     url: "https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/"
     publisher: "Reuters"
     reviewed: "2026-12-10"
+  - title: "CMA orders Meta to allow rival AI agents access to WhatsApp"
+    url: "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-whatsapp-in-the-uk"
+    publisher: "UK Competition and Markets Authority"
+    reviewed: "2026-12-16"
 image: "/images/whatsapp-ai-agent-competition/platform-gatekeeper.svg"
 playbook: false
 ---
@@ -32,6 +37,12 @@ That is the competition question now facing Meta in the United Kingdom.
 On December 9, 2026, the UK's Competition and Markets Authority (CMA) opened an investigation into Meta's treatment of third-party AI assistants and agents on WhatsApp. The regulator is examining whether Meta may be abusing a dominant position by restricting competitors while making its own Meta AI and Muse offerings readily accessible.
 
 The investigation is at an early stage. The CMA has not concluded that Meta broke competition law.
+
+## Update, December 16: the CMA has ordered interim measures
+
+On December 14, 2026, the regulator moved from considering interim measures to imposing them. It directed Meta to permit third-party general-purpose AI assistants and agents to deliver messages to users with UK +44 numbers on terms and fees no less favourable than those that applied on the WhatsApp Business Platform on December 8, 2026.
+
+The order is meant to preserve access while the investigation continues. It is not a final ruling that Meta broke the law, and it applies only to UK +44 numbers, not globally.
 
 ## What is the regulator investigating?
 
