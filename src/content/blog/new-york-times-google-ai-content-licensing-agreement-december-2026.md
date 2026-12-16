@@ -1,14 +1,12 @@
 ---
 title: "The New York Times Expands Google Partnership With AI Content Licensing Agreement"
 description: "The New York Times has expanded its commercial partnership with Google to license Times journalism for use in Google's AI products and services. The financial terms and detailed scope have not been disclosed."
-date: 2026-12-16T09:00:00+05:30
-author: Rudra Kasturi
+date: 2026-12-16T11:50:00+05:30
+author: "rudra-kasturi"
 categories: ["Artificial Intelligence", "Media", "Technology"]
 tags: ["New York Times", "Google", "AI content licensing", "AI agreements", "publishers", "AI models"]
-draft: true
+draft: false
 ---
-
-# The New York Times Expands Google Partnership With AI Content Licensing Agreement
 
 The New York Times Company has expanded its existing commercial partnership with Google to include an artificial intelligence content agreement, allowing Google to use licensed Times content in its AI products and services.
 
