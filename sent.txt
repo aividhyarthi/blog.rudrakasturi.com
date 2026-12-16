@@ -1902,3 +1902,17 @@ https://blog.rudrakasturi.com/website-vs-youtube-vs-instagram-what-should-busine
 https://blog.rudrakasturi.com/who-owns-aeo-and-geo-seo-editorial-or-social-media-team/	2026-12-15
 https://blog.rudrakasturi.com/why-publishers-are-hit-harder-by-ai-overviews-than-transactional-businesses/	2026-12-15
 https://blog.rudrakasturi.com/youtube-is-becoming-a-source-for-google-ai-overviews-and-ai-mode-profound-study/	2026-12-15
+https://blog.rudrakasturi.com/anthropic-claude-api-opentelemetry-tracing-managed-agents-december-16-2026/	2026-12-16
+https://blog.rudrakasturi.com/anthropic-claude-salesforce-ssh-mcp-events-december-15-2026/	2026-12-16
+https://blog.rudrakasturi.com/category/artificial-intelligence/page/6/	2026-12-16
+https://blog.rudrakasturi.com/category/technical-seo/page/3/	2026-12-16
+https://blog.rudrakasturi.com/google-gemini-desktop-computer-use-mac-windows-december-15-2026/	2026-12-16
+https://blog.rudrakasturi.com/google-javascript-noindex-clarification-december-15-2026/	2026-12-16
+https://blog.rudrakasturi.com/krafton-raon-1-mini-open-ai-model/	2026-12-16
+https://blog.rudrakasturi.com/kt-midm-k-3-pro-120b-model-12b-active-parameters/	2026-12-16
+https://blog.rudrakasturi.com/new-york-times-google-ai-content-licensing-agreement-december-2026/	2026-12-16
+https://blog.rudrakasturi.com/tag/ai-agents/page/4/	2026-12-16
+https://blog.rudrakasturi.com/tag/indexing/page/2/	2026-12-16
+https://blog.rudrakasturi.com/tag/open-models/	2026-12-16
+https://blog.rudrakasturi.com/tag/publishers/page/2/	2026-12-16
+https://blog.rudrakasturi.com/tag/robots-meta-tag/	2026-12-16
