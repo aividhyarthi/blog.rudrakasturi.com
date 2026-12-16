@@ -1,9 +1,9 @@
 ---
 title: "Claude Adds Salesforce Workflows, Remote SSH Sessions and MCP Events"
 description: "Anthropic's December 15 updates bring Salesforce skills, remote Claude Code sessions and event driven MCP workflows to Claude."
-date: 2026-12-16T08:00:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-16T07:35:00+05:30
+author: "rudra-kasturi"
+draft: false
 categories: ["Artificial Intelligence","Anthropic","AI Agents"]
 tags: ["Claude","Anthropic","Salesforce","MCP","Claude Code","AI Agents","Enterprise AI"]
 ---

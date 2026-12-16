@@ -1,9 +1,9 @@
 ---
 title: "Perplexity Argues AI Agents Should Collaborate Across Models, Not Just Route Tasks"
 description: "Perplexity's December 14 research argues that a lead model delegating subtasks during a workflow can outperform whole task model routing on difficult decomposable tasks."
-date: 2026-12-16T08:20:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-16T13:10:00+05:30
+author: "rudra-kasturi"
+draft: false
 categories: ["Artificial Intelligence","AI Research","AI Agents"]
 tags: ["Perplexity","Multi Model AI","AI Agents","Model Routing","Agentic AI","LLM Research"]
 ---

@@ -1,9 +1,9 @@
 ---
 title: "Google Clarifies JavaScript and Noindex: Why the Original HTML Still Matters"
 description: "Google's December 15 Search documentation update clarifies how noindex can prevent rendering and why sites should not rely on JavaScript to remove it later."
-date: 2026-12-16T08:10:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-16T09:20:00+05:30
+author: "rudra-kasturi"
+draft: false
 categories: ["SEO","Google Search","Technical SEO"]
 tags: ["Google Search","JavaScript SEO","noindex","Indexing","Technical SEO","Googlebot","Robots Meta Tag"]
 ---

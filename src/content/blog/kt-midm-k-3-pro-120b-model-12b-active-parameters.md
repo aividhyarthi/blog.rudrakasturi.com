@@ -1,13 +1,13 @@
 ---
 title: "KT Launches Mi:dm K 3.0 Pro: A 120B AI Model That Activates 12B Parameters"
-date: 2026-12-01T07:30:00+05:30
+date: 2026-12-16T10:30:00+05:30
 description: "KT says its Mi:dm K 3.0 Pro model uses 12 billion active parameters from a 120 billion parameter architecture, targeting reasoning and enterprise agents."
 tag: "AI Models"
 tldr: "KT unveiled Mi:dm K 3.0 Pro on November 30, 2026. The company says the 120B-parameter model activates 12B parameters during inference and can run on one Nvidia B200 GPU. Performance and efficiency figures in this article are attributed to KT or its reporting."
 categories: ["AI", "LLMs", "AI Models", "Enterprise AI"]
 tags: ["KT", "Mi:dm K 3.0 Pro", "Mixture of Experts", "AI Reasoning"]
 type: "article"
-draft: true
+draft: false
 sources:
   - title: "KT Releases Full Version of AI Model Mi:dm K 3.0 Pro"
     url: "https://www.thelec.net/news/articleView.html?idxno=16006"

@@ -1,9 +1,9 @@
 ---
 title: "Would an Astronaut Ask ChatGPT for Help in Space? The Rise of the AI Space Assistant"
-date: 2026-12-15T18:00:00+05:30
+date: 2026-12-16T16:40:00+05:30
 description: "From CIMON on the International Space Station to NASA's in orbit Prithvi model and AI medical assistants for deep space missions, explore how artificial intelligence could become an astronaut's researcher, engineer and medical support system."
-author: "Rudra Kasturi"
-draft: true
+author: "rudra-kasturi"
+draft: false
 categories: ["Artificial Intelligence", "Space Technology", "Science", "Explainers"]
 tags: ["AI in Space", "Astronaut AI Assistant", "NASA", "ISRO", "CIMON", "Prithvi AI", "Space Medicine", "Generative AI"]
 tldr: "Astronauts are not publicly documented as routinely using consumer ChatGPT, Claude, Gemini, Perplexity or DeepSeek as approved mission assistants. But AI is already being tested and deployed in space related work. CIMON demonstrated voice based crew assistance aboard the International Space Station. NASA and IBM's Prithvi geospatial foundation model was demonstrated on in orbit platforms for Earth observation. NASA and Google have developed a proof of concept medical decision support assistant for future deep space missions. ESA's ORBIT-STAR demonstrator applies AI to spacecraft telemetry and fault detection. ISRO's research agenda includes AI based astronaut health monitoring and mission analytics. The next step is not simply putting a chatbot in orbit. It is building reliable, secure, mission specific AI that can work with limited connectivity and human oversight."
@@ -37,8 +37,6 @@ sources:
     publisher: "ISRO"
     reviewed: "2026-12-15"
 ---
-
-# Would an Astronaut Ask ChatGPT for Help in Space? The Rise of the AI Space Assistant
 
 ![Illustration of an astronaut using an onboard AI assistant while observing Earth](/images/ai-astronaut-space-hero.svg)
 

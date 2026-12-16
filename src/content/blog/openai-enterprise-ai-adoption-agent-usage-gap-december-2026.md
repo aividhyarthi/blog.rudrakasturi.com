@@ -1,14 +1,12 @@
 ---
 title: "OpenAI's Enterprise Data Shows an 8.1x AI Adoption Gap. What Does It Mean for Business?"
 description: "OpenAI's December 2026 Enterprise Signals report shows a widening gap between frontier and typical firms. Here is what the data measures, what it does not, and how Indian businesses can respond."
-date: 2026-12-16T07:00:00+05:30
-author: Rudra Kasturi
+date: 2026-12-16T12:00:00+05:30
+author: "rudra-kasturi"
 categories: ["Artificial Intelligence", "AI Research", "Business"]
 tags: ["OpenAI enterprise data", "enterprise AI adoption", "AI agents", "ChatGPT for business", "AI productivity"]
-draft: true
+draft: false
 ---
-
-# OpenAI's Enterprise Data Shows an 8.1x AI Adoption Gap. What Does It Mean for Business?
 
 OpenAI's December 15, 2026 Enterprise Signals update points to a widening gap between companies that are embedding AI into everyday work and companies that are still experimenting. Its headline comparison is striking: frontier firms generated 8.1 times as many output tokens per active user as typical firms in November 2026. The gap was 4.9 times in May.
 

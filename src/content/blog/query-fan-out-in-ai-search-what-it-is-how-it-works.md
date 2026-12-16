@@ -3,7 +3,6 @@ title: "What Is Query Fan-Out in AI Search? Google Examples, Tools and SEO Guide
 date: 2026-12-15T09:30:00+05:30
 description: "What is query fan-out in AI search? Learn how Google expands searches, see examples, explore query fan-out tools and generators, and apply the concept to SEO, AEO and GEO."
 author: "rudra-kasturi"
-featured: true
 image: "/images/query-fan-out-ai-search-hero-visual.svg"
 categories: ["AEO", "AI Search", "SEO"]
 tags: ["query fan out", "query fan-out", "query fan out tool", "query fan out generator", "query fan out examples", "Google query fan out", "AI search", "Google AI Overviews", "Google AI Mode", "query decomposition", "query expansion", "GEO", "AEO", "SEO"]

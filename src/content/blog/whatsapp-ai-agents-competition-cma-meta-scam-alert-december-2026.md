@@ -1,14 +1,12 @@
 ---
 title: "WhatsApp Is Becoming an AI Agent Battleground. The UK Regulator Has Stepped In"
 description: "The UK's CMA has ordered Meta to keep rival AI assistants operating on WhatsApp while it investigates competition concerns. Separately, WhatsApp is rolling out an on-device Scam Alert feature."
-date: 2026-12-16T07:10:00+05:30
-author: Rudra Kasturi
+date: 2026-12-16T11:05:00+05:30
+author: "rudra-kasturi"
 categories: ["Artificial Intelligence", "WhatsApp", "Technology Policy"]
 tags: ["WhatsApp AI agents", "Meta AI", "CMA", "AI competition", "WhatsApp Scam Alert", "AI regulation"]
-draft: true
+draft: false
 ---
-
-# WhatsApp Is Becoming an AI Agent Battleground. The UK Regulator Has Stepped In
 
 The next major AI distribution battle may not happen on a search page or an app store. It may happen inside messaging apps.
 
