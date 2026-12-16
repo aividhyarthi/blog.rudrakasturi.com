@@ -107,3 +107,27 @@ All three use the author field `Rudra Kasturi` and remain `draft: true`. No publ
 [Would an Astronaut Ask ChatGPT for Help in Space? The Rise of the AI Space Assistant](src/content/blog/would-an-astronaut-ask-chatgpt-for-help-in-space-ai-space-assistant.md) — a Rudra Kasturi explainer covering CIMON, NASA and Google's space medicine work, NASA and IBM's Prithvi model in orbit, ESA's ORBIT-STAR demonstrator and ISRO's AI research directions. Distinguishes demonstrated systems, proof of concepts, research proposals and hypothetical scenarios. The article remains `draft: true`.
 
 Visual asset: a repository hosted SVG hero illustration is committed at `public/images/ai-astronaut-space-hero.svg` and embedded in the article. A separate photorealistic concept image was also generated for visual review; it is not yet committed as a binary asset.
+
+## December 16 briefing: new drafts and duplicate handling
+
+### New news and research drafts
+All five articles below use the Rudra Kasturi byline and have `draft: true`.
+
+1. [Claude adds Salesforce workflows, remote SSH sessions and MCP events](src/content/blog/anthropic-claude-salesforce-ssh-mcp-events-december-15-2026.md) — Anthropic's December 15 product updates, with separate availability notes for general availability and beta.
+2. [Google expands Gemini desktop: free computer use on Mac and new Windows tools](src/content/blog/google-gemini-desktop-computer-use-mac-windows-december-15-2026.md) — combines the Mac computer use expansion and related Mac and Windows desktop capabilities into one article to avoid competing coverage.
+3. [Google clarifies JavaScript and noindex](src/content/blog/google-javascript-noindex-clarification-december-15-2026.md) — technical SEO implications of the December 15 Search documentation clarification.
+4. [Anthropic expands Claude API tracing for advisor calls and Managed Agent compactions](src/content/blog/anthropic-claude-api-opentelemetry-tracing-managed-agents-december-16-2026.md) — developer observability update dated December 16.
+5. [Perplexity argues AI agents should collaborate across models, not just route tasks](src/content/blog/perplexity-collaboration-beats-routing-multi-model-agents-december-2026.md) — summary of Perplexity's December 14 research article, with its claims attributed to the publisher.
+
+### Existing article updated instead of duplicated
+6. [ChatGPT file uploads delayed: December 14 incident](src/content/blog/openai-chatgpt-file-upload-sharing-delays-december-14-2026-incident.md) — refreshed on December 16 with the latest OpenAI status: mitigation applied and recovery monitoring, with degraded performance still listed at the time checked. The article remains `draft: true`.
+
+### No article created
+7. Meta / Llama — no verified new Llama model release or major Meta AI announcement was identified in this 24-hour scan. No speculative article created.
+
+### Editorial checks before publication
+- Confirm the current rollout and country eligibility for Gemini features.
+- Recheck the OpenAI incident status immediately before publishing.
+- Keep Claude MCP events labelled beta; do not imply general availability.
+- Attribute Perplexity's performance claims to its own research article and avoid generalising them to every task.
+- No article in this briefing was published or had its draft status removed.
