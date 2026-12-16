@@ -131,3 +131,29 @@ All five articles below use the Rudra Kasturi byline and have `draft: true`.
 - Keep Claude MCP events labelled beta; do not imply general availability.
 - Attribute Perplexity's performance claims to its own research article and avoid generalising them to every task.
 - No article in this briefing was published or had its draft status removed.
+
+
+## December 16: Research and Platform Intelligence drafts
+
+Four additional articles have been drafted from the research and platform developments reviewed on December 16. All use the Rudra Kasturi byline and remain `draft: true`.
+
+1. [OpenAI's Enterprise Data Shows an 8.1x AI Adoption Gap](src/content/blog/openai-enterprise-ai-adoption-agent-usage-gap-december-2026.md) — OpenAI's company-reported enterprise usage data, agentic product adoption and a practical business scorecard. Output tokens are not treated as proof of productivity or ROI.
+2. [Does YouTube Still Influence AI Search? A Study of 93,598 Citations](src/content/blog/youtube-citations-ai-search-google-chatgpt-perplexity-research-november-2026.md) — Parse's vendor study of YouTube citations across Google AI Mode, ChatGPT Search and Perplexity. Sample and methodology limitations are stated.
+3. [WhatsApp Is Becoming an AI Agent Battleground](src/content/blog/whatsapp-ai-agents-competition-cma-meta-scam-alert-december-2026.md) — the UK's CMA interim measures involving rival AI agents on WhatsApp, alongside Meta's separate Scam Alert feature. The article distinguishes regulatory action from product safety news and notes the UK-only scope of the interim direction.
+4. [A 3,505-Case Study Tested ChatGPT on Medical Images and Text](src/content/blog/chatgpt-multimodal-clinical-benchmark-gpt-5-4-accuracy-2026.md) — a Nature npj Health Systems benchmark of GPT-5.4. The 85.2% result is presented as benchmark accuracy, not clinical readiness.
+
+### Research classification
+
+- OpenAI Enterprise Signals: company-reported platform usage analysis.
+- Parse YouTube citation analysis: commercial vendor study, not peer-reviewed academic research.
+- CMA and WhatsApp: regulatory development plus separate product announcement.
+- GPT-5.4 clinical benchmark: published academic research.
+
+### Editorial checks
+
+- Recheck the OpenAI Enterprise Signals methodology and figures before publication.
+- Keep Parse's YouTube citation percentages attributed to Parse and do not generalise beyond its sampled questions and dates.
+- The CMA matter remains an investigation. Its interim directions apply to UK users with +44 numbers and are not a final finding of infringement.
+- Scam Alert rollout and language availability may vary by country.
+- The clinical benchmark does not establish real-world clinical safety or readiness.
+- No article in this section has been published or had its draft status removed.
