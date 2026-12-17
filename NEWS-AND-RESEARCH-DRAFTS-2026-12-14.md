@@ -182,3 +182,32 @@ Editorial note: OpenAI's help documentation says eligibility and verification op
 - Standard Tier is free within published limits. The 5,000 request limit is per day, per project, per product. Scaled Tier Gmail, Calendar and Drive MCP usage is billed from the first successful request from April 1, 2027; REST API billing has daily no-charge allowances.
 - Do not claim that all Claude or ChatGPT memories expire after 30 days, or that every AI agent automatically becomes paid.
 - The article remains `draft: true`. It has not been published.
+
+
+## December 17 briefing: ten additional news drafts
+
+Ten new articles have been created from the December 16 developments reviewed for the December 17 briefing. All use the author field `Rudra Kasturi` and remain `draft: true`.
+
+1. [Four US States Sue OpenAI, Anthropic, Google and Meta Over Frontier AI Safety](src/content/blog/four-us-states-sue-ai-companies-over-frontier-ai-safety-december-2026.md) — pending federal case; distinguishes the states' allegations and requested injunction from any court finding.
+2. [Meta's Project Vellum Raises New Questions About Copyright and AI Training](src/content/blog/meta-project-vellum-book-scanning-ai-training-copyright-december-2026.md) — Guardian reporting on unsealed litigation documents; attributes the reported book counts and Meta's fair-use position.
+3. [More Websites Are Letting ChatGPT Agents In. What Has Changed?](src/content/blog/openai-chatgpt-agents-website-access-bot-blocking-december-2026.md) — Bloomberg reporting on the reduction in bot blocking, with caveats about the unpublished measurement methodology.
+4. [Google Adds Immersive Audio Overviews to Gemini Notebook](src/content/blog/google-gemini-notebook-immersive-audio-overviews-december-2026.md) — Google's December 16 beta announcement and eligibility details.
+5. [Google Introduces Gemini Titanium, a Cybersecurity Model for Vetted Defenders](src/content/blog/google-gemini-titanium-cybersecurity-model-december-2026.md) — restricted cybersecurity model; company-reported vulnerability results are clearly attributed to Google.
+6. [Google's $1 Billion FTC Settlement Could Give Schools an AI-Free Search Option](src/content/blog/google-ftc-one-billion-settlement-ai-free-search-schools-december-2026.md) — proposed settlement, FTC allegations and court-approval caveat.
+7. [Anthropic in Talks for $17 Billion Financing to Buy Nvidia AI Chips](src/content/blog/anthropic-seventeen-billion-nvidia-chip-financing-december-2026.md) — reported early-stage financing discussions; not described as a completed deal.
+8. [OpenAI Faces Bank Resistance as It Seeks Additional Credit Ahead of IPO](src/content/blog/openai-banks-resist-additional-credit-facility-december-2026.md) — Reuters reporting; explicitly avoids inferring insolvency from lender caution.
+9. [Meta Brings Its Muse AI Agent to Smart Glasses in the US](src/content/blog/meta-muse-ai-agent-smart-glasses-us-beta-december-2026.md) — US beta rollout and device availability, not presented as a global release.
+10. [Perplexity Releases Hydra 1 Flash, an Open-Weight Model Built for Multi-Agent Research](src/content/blog/perplexity-hydra-1-flash-multi-agent-research-model-december-2026.md) — weights, harness and technical report; separates Perplexity's own results from Vals AI's external evaluation.
+
+### Editorial cautions
+
+- Recheck the four-state lawsuit docket and company responses before publication. The complaint contains allegations, not judicial findings.
+- Meta Project Vellum claims come from documents described in reporting about ongoing litigation. Copyright liability remains disputed.
+- The ChatGPT website-access percentage is attributed to OpenAI's executive in Bloomberg reporting; the full methodology was not published in the accessible report.
+- Gemini Titanium's vulnerability figures are Google's own reported test results. Do not present them as independently validated.
+- The FTC settlement is proposed and requires court approval before the stipulated order takes effect.
+- Anthropic's financing is at an early stage and may change; do not call it a completed loan.
+- OpenAI's credit discussions do not establish that the company is insolvent or unable to meet obligations.
+- Meta Muse's reported rollout is a US beta for compatible devices.
+- Hydra's benchmark findings are tied to the reported evaluation setups and should not be generalised to all research tasks.
+- No article in this section has been published or had its draft status removed.
