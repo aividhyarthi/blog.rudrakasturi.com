@@ -1,7 +1,6 @@
 ---
 title: "Google vs SerpApi: Why a Scraping Lawsuit Could Matter to SEO and AI Search Tools"
 description: "Google's December 10 second amended complaint names Getty Images and Musixmatch and adds examples of alleged SearchGuard circumvention. Rudra Kasturi explains the case and its implications for search data tools."
-author: "rudra-kasturi"
 date: 2026-12-15T12:00:00+05:30
 categories: ["SEO","Search Technology","AI Search","Legal"]
 tags: ["Google","SerpApi","SearchGuard","SERP Scraping","SEO Tools","AI Visibility"]

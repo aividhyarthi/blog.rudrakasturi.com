@@ -2,7 +2,6 @@
 title: "Anthropic Expands Claude API Tracing for Advisor Calls and Managed Agent Compactions"
 description: "Anthropic's December 16 developer update adds OpenTelemetry visibility into advisor model calls and Managed Agents compactions, helping teams inspect model and token usage."
 date: 2026-12-16T08:55:00+05:30
-author: "rudra-kasturi"
 draft: false
 categories: ["Artificial Intelligence","Anthropic","Developer Tools"]
 tags: ["Anthropic","Claude API","OpenTelemetry","Managed Agents","AI Agents","Observability"]

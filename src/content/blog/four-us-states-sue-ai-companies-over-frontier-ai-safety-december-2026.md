@@ -2,7 +2,6 @@
 title: "Four US States Sue OpenAI, Anthropic, Google and Meta Over Frontier AI Safety"
 description: "Kentucky, New Mexico, New Hampshire and Rhode Island seek court-ordered safety oversight of major US and Chinese AI developers. Here is what the lawsuit alleges and what it asks the court to do."
 date: 2026-12-17T06:45:00+05:30
-author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology

@@ -2,7 +2,6 @@
 title: "Meta Brings Its Muse AI Agent to Smart Glasses in the US"
 description: "Meta is beginning a US beta rollout of its Muse AI agent on compatible smart glasses, adding voice access, conversation continuity and connections to services available across devices."
 date: 2026-12-17T11:25:00+05:30
-author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology

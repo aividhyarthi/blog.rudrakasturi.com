@@ -2,7 +2,6 @@
 title: "Anthropic in Talks for $17 Billion Financing to Buy Nvidia AI Chips"
 description: "Anthropic is reportedly discussing a large financing package with Goldman Sachs, Apollo and Blackstone to purchase Nvidia chips. The talks are at an early stage and the terms may change."
 date: 2026-12-17T08:30:00+05:30
-author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology

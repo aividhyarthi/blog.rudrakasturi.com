@@ -2,7 +2,6 @@
 title: "More Websites Are Letting ChatGPT Agents In. What Has Changed?"
 description: "OpenAI says bot blocking across the top 1,000 websites fell by more than half over a short period in November. The shift highlights the growing tension between user-authorised agents, site security and content control."
 date: 2026-12-17T09:40:00+05:30
-author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology

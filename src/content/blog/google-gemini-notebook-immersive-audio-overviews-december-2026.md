@@ -2,7 +2,6 @@
 title: "Google Adds Immersive Audio Overviews to Gemini Notebook"
 description: "Google is testing a customisable audio format in Gemini Notebook with music, sound effects, multiple speakers, languages and accents. The rollout is planned for eligible users on web and mobile."
 date: 2026-12-17T12:00:00+05:30
-author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology

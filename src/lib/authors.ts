@@ -118,9 +118,11 @@ function hash(s: string): number {
 export const isExplainer = (post: Post) =>
   [...post.data.categories, ...post.data.tags].some((t) => /explainer/i.test(t));
 
-// Rudra gets the byline when a post is tagged as an explainer, or when it opts in explicitly via
-// frontmatter `author: "rudra-kasturi"`. Otherwise each article gets one AI contributor persona
-// from the desk that covers its main topic (stable between builds).
+// Policy: Rudra's byline is for explainers, guides and his own analyst-voice pieces — never for
+// routine news/current-events posts. isExplainer() catches the first case automatically from the
+// post's own categories/tags. The `author: "rudra-kasturi"` override exists for the second case
+// (a deliberate Rudra-voice piece with no "Explainers" tag), and is set by hand when a post is
+// written that way — never carried over automatically from a draft's placeholder author field.
 export function authorOf(post: Post): Author {
   const override = (post.data as { author?: string }).author;
   if (isExplainer(post) || override === RUDRA.slug) return RUDRA;

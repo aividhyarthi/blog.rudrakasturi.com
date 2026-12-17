@@ -2,7 +2,6 @@
 title: "Google's $1 Billion FTC Settlement Could Give Schools an AI-Free Search Option"
 description: "The proposed US settlement requires Google to provide a web-only Search option for covered children and schools, alongside stronger parental controls for Gemini. The order still requires court approval."
 date: 2026-12-17T07:20:00+05:30
-author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology
