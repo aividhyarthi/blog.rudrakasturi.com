@@ -211,3 +211,19 @@ Ten new articles have been created from the December 16 developments reviewed fo
 - Meta Muse's reported rollout is a US beta for compatible devices.
 - Hydra's benchmark findings are tied to the reported evaluation setups and should not be generalised to all research tasks.
 - No article in this section has been published or had its draft status removed.
+
+
+## December 18 briefing: Databricks funding and enterprise AI context
+
+### New news draft
+
+[Databricks Announces $4 Billion Funding at a $236 Billion Valuation as AI Agent Demand Grows](src/content/blog/databricks-4-billion-funding-236-billion-valuation-unity-ontology-december-2026.md) — by Rudra Kasturi. Covers the $4 billion strategic funding announcement, $236 billion valuation, company-reported $8 billion revenue run rate and the launch of Unity Ontology alongside investment in Genie. Distinguishes annualised run rate from audited annual revenue and attributes company metrics to Databricks.
+
+### Editorial cautions
+
+- Databricks announced strategic funding; do not describe the valuation as a public market price.
+- The $8 billion figure is a revenue run rate, not audited full-year revenue.
+- The 70% growth and 20,000 organisation customer figure are company-reported.
+- Explain Unity Ontology as Databricks' proposed governed context layer. Do not imply that it independently guarantees agent accuracy or safety.
+- Genie and Unity Ontology capabilities should be attributed to Databricks where they describe intended or product behaviour.
+- The article remains `draft: true`. It has not been published.
