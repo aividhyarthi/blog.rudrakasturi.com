@@ -1,8 +1,8 @@
 ---
 title: "Perplexity Releases Hydra 1 Flash, an Open-Weight Model Built for Multi-Agent Research"
 description: "Perplexity has released Hydra 1 Flash weights, a research report and an agent harness. The company describes a 321-billion-parameter model post-trained with reinforcement learning for single-agent and multi-agent web research."
-date: 2026-12-17T06:30:00+05:30
-author: Rudra Kasturi
+date: 2026-12-17T10:15:00+05:30
+author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology
@@ -10,10 +10,8 @@ tags:
   - AI
   - AI agents
   - Perplexity
-draft: true
+draft: false
 ---
-
-# Perplexity Releases Hydra 1 Flash, an Open-Weight Model Built for Multi-Agent Research
 
 Perplexity has released Hydra 1 Flash, an open-weight model designed for research tasks that involve searching the web, checking evidence and coordinating work across multiple AI agents.
 

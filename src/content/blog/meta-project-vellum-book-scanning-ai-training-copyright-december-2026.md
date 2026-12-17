@@ -1,8 +1,8 @@
 ---
 title: "Meta's Project Vellum Raises New Questions About Copyright and AI Training"
 description: "Court documents reported by The Guardian describe Meta's alleged plan to acquire and destructively scan millions of printed books for AI training. The legal questions remain contested."
-date: 2026-12-17T06:30:00+05:30
-author: Rudra Kasturi
+date: 2026-12-17T09:05:00+05:30
+author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology
@@ -10,10 +10,8 @@ tags:
   - AI
   - AI agents
   - Meta
-draft: true
+draft: false
 ---
-
-# Meta's Project Vellum Raises New Questions About Copyright and AI Training
 
 Documents unsealed in a copyright lawsuit against Meta have brought renewed attention to how AI companies obtain books and other copyrighted material for model training.
 

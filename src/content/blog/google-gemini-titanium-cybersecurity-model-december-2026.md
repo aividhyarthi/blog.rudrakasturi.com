@@ -1,8 +1,8 @@
 ---
 title: "Google Introduces Gemini Titanium, a Cybersecurity Model for Vetted Defenders"
 description: "Gemini Titanium is Google's specialised cybersecurity model for approved partners. Google reports vulnerability-discovery results from internal testing and a limited external researcher programme."
-date: 2026-12-17T06:30:00+05:30
-author: Rudra Kasturi
+date: 2026-12-17T10:50:00+05:30
+author: "rudra-kasturi"
 categories:
   - Artificial Intelligence
   - Technology
@@ -10,10 +10,8 @@ tags:
   - AI
   - AI agents
   - Google
-draft: true
+draft: false
 ---
-
-# Google Introduces Gemini Titanium, a Cybersecurity Model for Vetted Defenders
 
 Google has introduced Gemini Titanium, a specialised AI model designed for cybersecurity work and intended for a restricted group of approved defenders.
 
