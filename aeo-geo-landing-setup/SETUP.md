@@ -18,7 +18,7 @@ Google account, saves each lead as a row in a Google Sheet and emails it to you.
 5. Copy the **Web app URL** (it starts with `https://script.google.com/macros/s/...`).
 
 ## Part 3: connect it to the page
-Send me the Web app URL (and your Google Analytics ID and ChatGPT Ads pixel ID if you have them) and I will
+Send me the Web app URL (Google Analytics is already connected; send the ChatGPT Ads pixel ID when you have it) and I will
 put them into the page. They go in the `RK` block near the end of `public/aeo-geo-consultant/index.html`.
 
 ## Test
