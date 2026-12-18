@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Rudra Kasturi</title>
+<meta name="description" content="How Rudra Kasturi uses the details you share on the AEO and GEO consulting landing page.">
+<link rel="canonical" href="https://blog.rudrakasturi.com/aeo-geo-consultant/privacy/">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../assets/favicon-rk.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Inter',sans-serif;color:#0F1235;background:#FFFFFF}
+a{color:#2540F5;text-decoration:none}
+h1,h2,h3{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-0.025em;color:#0F1235;margin:0}
+input,textarea,select,button{font-family:'Inter',sans-serif}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.rk-pad{padding-left:64px;padding-right:64px;box-sizing:border-box}
+.rk-sec{padding-top:88px;padding-bottom:88px}
+.rk-in{max-width:1180px;margin:0 auto}
+.rk-tint{background:#F4F6FF}
+.rk-dark{background:#0F1235}
+.rk-eyebrow{font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#2540F5}
+.rk-dark .rk-eyebrow{color:#FF9A6B}
+.rk-h2{font-size:40px;line-height:1.12;margin-top:12px;max-width:760px}
+.rk-h3{font-size:20px;line-height:1.3}
+.rk-p{font-size:17px;line-height:1.65;color:#2F3668}
+.rk-dark .rk-p{color:#D5DAF5}
+.rk-card{background:#FFFFFF;border:1px solid #DDE2F8;border-radius:16px;padding:28px;box-sizing:border-box}
+.rk-num{font-size:44px;line-height:1;font-weight:800;letter-spacing:-0.03em;color:#2540F5}
+.rk-src{font-size:13px;line-height:1.4;color:#4A5180;margin-top:14px}
+.rk-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.rk-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
+.rk-who{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.rk-who-i{background:#FFFFFF;border:1px solid #DDE2F8;border-radius:12px;padding:18px 20px;font-size:16px;font-weight:600;line-height:1.35;color:#0F1235;display:flex;align-items:center;min-height:68px;box-sizing:border-box}
+.rk-hero{display:grid;grid-template-columns:1.1fr 0.9fr;gap:64px;align-items:center}
+.rk-split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.rk-about{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
+.rk-contact{display:grid;grid-template-columns:auto auto auto;gap:12px;justify-content:start}
+.rk-cta{display:flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 22px;border-radius:12px;font-size:16px;font-weight:700;box-sizing:border-box;white-space:nowrap}
+.rk-primary{background:#2540F5;color:#FFFFFF}
+.rk-primary:hover{background:#1A2FC0;color:#FFFFFF}
+.rk-wa{background:#25D366;color:#0F1235;padding-left:14px}
+.rk-wa:hover{color:#0F1235}
+.rk-line{background:#FFFFFF;color:#0F1235;border:2px solid #0F1235}
+.rk-line:hover{color:#0F1235}
+.rk-line-d{background:transparent;color:#FFFFFF;border:2px solid #FFFFFF}
+.rk-line-d:hover{color:#FFFFFF}
+.rk-logos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}
+.rk-logo{background:#FFFFFF;border:1px solid #DDE2F8;border-radius:14px;height:84px;display:flex;align-items:center;justify-content:center;padding:14px 16px;box-sizing:border-box}
+.rk-logo img{width:100%;height:100%;object-fit:contain;display:block}
+.rk-faq{background:#FFFFFF;border:1px solid #DDE2F8;border-radius:14px;padding:20px 24px}
+.rk-faq summary{display:flex;justify-content:space-between;gap:16px;font-size:18px;font-weight:700;color:#0F1235}
+.rk-plus{color:#2540F5;font-size:24px;line-height:1}
+.rk-field{display:flex;flex-direction:column;gap:6px}
+.rk-field label{font-size:14px;font-weight:600;color:#0F1235}
+.rk-field input,.rk-field select,.rk-field textarea{height:50px;border:1px solid #B9C1EA;border-radius:10px;padding:0 14px;font-size:16px;color:#0F1235;background:#FFFFFF;box-sizing:border-box;width:100%}
+.rk-field textarea{height:96px;padding:12px 14px;resize:vertical}
+.rk-sticky{display:none}
+.rk-err:empty{display:none}
+.rk-err{font-size:13px;font-weight:600;color:#B83500;min-height:0}
+.rk-field input[aria-invalid="true"]{border-color:#B83500;border-width:2px}
+.rk-consent{font-size:13px;line-height:1.5;color:#4A5180;margin:0}
+.rk-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rk-status{font-size:15px;font-weight:600;color:#B83500;margin:0}
+.rk-thanks{background:#FFFFFF;border-radius:20px;padding:32px;margin-top:36px;text-align:left}
+.rk-thanks h3{font-size:26px;line-height:1.2;margin:0 0 10px}
+.rk-thanks:focus{outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #FF7A3D;outline-offset:2px}
+[hidden]{display:none !important}
+@media (max-width: 760px){
+  .rk-pad{padding-left:20px;padding-right:20px}
+  .rk-sec{padding-top:36px;padding-bottom:36px}
+  .rk-hero-sec{padding-top:28px !important;padding-bottom:36px !important}
+  .rk-mock{display:none !important}
+  .rk-card{padding:16px}
+  .rk-steps-p{display:none}
+  .rk-trio{display:grid !important;grid-template-columns:1fr 1fr 1fr !important;gap:8px !important;margin-top:24px !important}
+  .rk-trio .rk-card{padding:12px 6px}
+  .rk-trio .rk-num{font-size:22px !important}
+  .rk-trio .rk-card div+div{font-size:12px !important}
+  .rk-cta{height:52px}
+  .rk-form{padding:20px !important;gap:14px !important}
+  .rk-p{font-size:15px;line-height:1.55}
+  .rk-h3{font-size:18px}
+  .rk-g4{grid-template-columns:1fr 1fr !important;gap:12px !important}
+  .rk-g4 .rk-card{padding:16px}
+  .rk-g4 .rk-card div{font-size:14px !important;line-height:1.4 !important}
+  .rk-g4 .rk-card .rk-num{font-size:30px !important}
+  .rk-g4 .rk-card .rk-src{font-size:12px !important;margin-top:10px}
+  .rk-photo{max-width:140px;aspect-ratio:1 / 1 !important}
+  .rk-field input,.rk-field select{height:46px}
+  .rk-navlinks{display:none !important}
+  .rk-hero,.rk-split,.rk-about{grid-template-columns:1fr;gap:32px}
+  .rk-g3,.rk-g4{grid-template-columns:1fr;gap:12px;margin-top:24px}
+  .rk-who{grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+  .rk-who-i{padding:12px;font-size:14px;min-height:52px}
+  .rk-logos{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .rk-logo{height:64px;padding:8px}
+  .rk-h1{font-size:34px !important}
+  .rk-h2{font-size:26px;margin-top:8px}
+  .rk-num{font-size:38px}
+  .rk-contact{grid-template-columns:1fr}
+  .rk-cta{width:100%}
+  .rk-formrow{grid-template-columns:1fr !important}
+  .rk-sticky{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#FFFFFF;border-top:1px solid #DDE2F8;padding:10px 12px;box-sizing:border-box}
+  .rk-sticky a{height:48px;border-radius:10px;font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px}
+  .rk-bottom{padding-bottom:96px !important}
+}
+</style>
+</head>
+<body>
+<nav class="rk-pad" style="width:100%;height:72px;display:flex;align-items:center;justify-content:space-between;background:#FFFFFF;border-bottom:1px solid #DDE2F8;box-sizing:border-box">
+  <div style="display:flex;flex-direction:column;line-height:1.25">
+    <div style="font-size:20px;font-weight:800;letter-spacing:-0.02em;color:#0F1235;white-space:nowrap">Rudra Kasturi</div>
+    <div style="font-size:12px;color:#4A5180">AI Search Consultant · AEO and GEO</div>
+  </div>
+  <a href="/aeo-geo-consultant/" style="font-size:14px;font-weight:700;color:#FFFFFF;background:#2540F5;padding:12px 18px;border-radius:10px;white-space:nowrap">Back to page</a>
+</nav>
+<main class="rk-pad rk-sec" style="width:100%">
+  <div class="rk-in" style="max-width:760px">
+    <h1 class="rk-h1" style="font-size:44px;line-height:1.1;margin-bottom:20px">Privacy</h1>
+    <p class="rk-p" style="margin:0 0 12px;font-size:16px">This page explains what happens to the details you share on this landing page. It applies to the page at blog.rudrakasturi.com/aeo-geo-consultant/. Last updated: 18 December 2026.</p><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">Who I am</h2><p class="rk-p" style="margin:0 0 12px;font-size:16px">I am Rudra Kasturi, an AEO and GEO consultant. I decide how your details are used. You can reach me at <a href="mailto:rudra@appstudiox.com">rudra@appstudiox.com</a> or on +91 99862 74687.</p><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">What I collect</h2><ul class="rk-p" style="margin:0 0 12px;padding-left:22px;font-size:16px"><li style="margin-bottom:6px"><b>What you type in the form:</b> your name, work email, website, WhatsApp number (optional), the type of organisation you are, and your message (optional).</li><li style="margin-bottom:6px"><b>Where you came from:</b> if you arrived from an ad, the ad source details in the link (utm_source, utm_medium, utm_campaign) and the address of the page you landed on.</li><li style="margin-bottom:6px"><b>Visit and click data:</b> Google Analytics records how people use the page, such as pages viewed and clicks on the WhatsApp, phone, email and form buttons. It uses cookies to do this.</li><li style="margin-bottom:6px"><b>Advertising measurement:</b> I plan to add the conversion tracking of the advertising platform that sent you here, so I can see which ads lead to enquiries.</li></ul><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">Why I use it</h2><ul class="rk-p" style="margin:0 0 12px;padding-left:22px;font-size:16px"><li style="margin-bottom:6px">To reply to your request and arrange your free 20-minute call.</li><li style="margin-bottom:6px">To understand which ads and pages bring useful enquiries, and to improve them.</li><li style="margin-bottom:6px">To keep a record of enquiries for my business.</li></ul><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">Who sees it</h2><p class="rk-p" style="margin:0 0 12px;font-size:16px">Form details are saved in a private Google Sheet and emailed to me through Google services. Analytics and advertising measurement are handled by the providers of those tools. I do not sell your details or share them for other companies to market to you.</p><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">If you contact me another way</h2><p class="rk-p" style="margin:0 0 12px;font-size:16px">If you tap WhatsApp, call or email, that message goes through WhatsApp, your phone provider or your email provider. Their own privacy rules apply to those channels.</p><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">How long I keep it</h2><p class="rk-p" style="margin:0 0 12px;font-size:16px">I keep enquiry details for as long as needed to respond and keep business records. If you ask me to delete them, I will.</p><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">Your choices</h2><p class="rk-p" style="margin:0 0 12px;font-size:16px">You can ask me to show you what I hold about you, correct it, or delete it. Write to <a href="mailto:rudra@appstudiox.com">rudra@appstudiox.com</a>. You can also block cookies in your browser settings, and the page will still work.</p><h2 class="rk-h3" style="margin:36px 0 10px;font-size:22px">Changes</h2><p class="rk-p" style="margin:0 0 12px;font-size:16px">If I change how I use your details, I will update this page and its date.</p>
+  </div>
+</main>
+<footer class="rk-pad" style="width:100%;padding-top:24px;padding-bottom:36px;background:#FFFFFF;border-top:1px solid #DDE2F8">
+  <div class="rk-in" style="font-size:13px;color:#4A5180">© Rudra Kasturi · <a href="https://blog.rudrakasturi.com">blog.rudrakasturi.com</a> · <a href="https://blog.rudrakasturi.com/about/">About</a></div>
+</footer>
+</body>
+</html>
