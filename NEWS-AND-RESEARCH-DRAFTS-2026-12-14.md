@@ -227,3 +227,37 @@ Ten new articles have been created from the December 16 developments reviewed fo
 - Explain Unity Ontology as Databricks' proposed governed context layer. Do not imply that it independently guarantees agent accuracy or safety.
 - Genie and Unity Ontology capabilities should be attributed to Databricks where they describe intended or product behaviour.
 - The article remains `draft: true`. It has not been published.
+
+
+## December 18 briefing: 13 news drafts
+
+Thirteen news stories from the December 18 scan are now represented in the repository. All articles use the Rudra Kasturi byline and have `draft: true`. No article has been published.
+
+### New drafts added in this batch
+
+1. [Anthropic Adds Dictation, Live Translation and Enterprise Usage Reports to Claude](src/content/blog/anthropic-claude-quick-write-live-translation-smart-reports-december-2026.md) — Quick Write, live translation, Smart Reports MCP and zero data retention for eligible customers. Beta status and eligibility are explicit.
+2. [Meta Launches Muse Video 2 and Muse Image 2 for AI Video and Image Creation](src/content/blog/meta-muse-video-2-image-2-ai-video-image-generation-december-2026.md) — video generation up to 30 seconds with synchronized audio, image editing and creator distribution.
+3. [Perplexity Enters AI Coding With a Multi Model Engineering Agent](src/content/blog/perplexity-for-engineering-multi-model-coding-agent-december-2026.md) — model switching, parallel agents, remote machines and persistent Teammates. Vendor benchmark claims are attributed.
+4. [Newsweek Files Copyright Class Action Against OpenAI on Behalf of Publishers](src/content/blog/newsweek-openai-publisher-copyright-class-action-december-2026.md) — proposed US class action; allegations and OpenAI's fair-use position are distinguished from court findings.
+5. [Sony, Warner, Universal and T Series Challenge OpenAI's AI Training Position in India](src/content/blog/sony-warner-universal-tseries-openai-copyright-case-india-december-2026.md) — music labels' intervention in the ANI case and the March 15, 2027 hearing. No final ruling is implied.
+6. [BHASHINI Reports 350 AI Language Models as India's Sovereign Language AI Stack Expands](src/content/blog/bhashini-350-language-ai-models-india-sovereign-language-stack-december-2026.md) — government-reported model, platform and inference figures. Metrics are not presented as independently audited.
+7. [Meta Launches Muse AI Agent in India With Shopping, Travel and Email Tasks](src/content/blog/meta-muse-ai-agent-india-launch-whatsapp-december-2026.md) — India rollout, initial iOS availability and WhatsApp distribution. Pricing is omitted because reports differ.
+8. [Meta Reportedly Plans Muse for Enterprise as It Expands Its AI Business](src/content/blog/meta-muse-enterprise-ai-assistant-plans-2027-december-2026.md) — Reuters report citing The Information; clearly labelled as a reported plan, not an official product launch.
+9. [AWS Adds an AI Agent to Select, Test and Optimise Models in SageMaker](src/content/blog/aws-sagemaker-ai-optimizer-agent-model-selection-december-2026.md) — SageMaker AI optimizer and its agent-guided evaluation and model-customisation workflow.
+10. [Google Preannounces January 2027 Core Update With Freshness and Complex Queries in Focus](src/content/blog/google-january-2027-core-update-freshness-complex-queries-december-2026.md) — official Search Status Dashboard announcement; does not overstate freshness as a universal ranking factor.
+11. [Google's Gemini Live Duplex Can See, Listen and Speak at the Same Time](src/content/blog/google-gemini-live-duplex-1-real-time-audio-video-december-2026.md) — Gemini Live Duplex 1 and Gemini Live 1, with their different roles and availability.
+12. [Anthropic and Arm Extend a Hardware Standard That Lets AI Agents Operate Physical Devices](src/content/blog/anthropic-arm-model-hardware-standard-ai-agents-physical-devices-december-2026.md) — Model Hardware Standard research preview for robotics and physical systems.
+
+### Already drafted in the same 13-story set
+
+13. [Databricks Announces $4 Billion Funding at a $236 Billion Valuation as AI Agent Demand Grows](src/content/blog/databricks-4-billion-funding-236-billion-valuation-unity-ontology-december-2026.md) — $4 billion strategic funding, $236 billion valuation, company-reported $8 billion revenue run rate, Genie and Unity Ontology.
+
+### Editorial checks before publication
+
+- Refresh product availability, beta status and pricing immediately before publication.
+- Keep company-reported benchmarks and usage figures attributed to the company.
+- Treat the Newsweek and Indian music-label matters as pending copyright disputes, not legal findings.
+- Treat Meta's enterprise Muse plan as reported intent until Meta confirms it.
+- Keep BHASHINI's metrics attributed to the Government of India.
+- Recheck the January 2027 core update status when Google begins rollout.
+- All 13 articles remain unpublished drafts.
