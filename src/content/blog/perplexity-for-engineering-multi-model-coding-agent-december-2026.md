@@ -1,9 +1,8 @@
 ---
 title: "Perplexity Enters AI Coding With a Multi Model Engineering Agent"
 description: "Perplexity for Engineering brings model switching, parallel coding agents and remote machines into one developer workspace."
-date: 2026-12-18T04:37:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T12:00:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Perplexity","AI Coding","AI Agents","Developer Tools","Claude","Gemini"]
 ---

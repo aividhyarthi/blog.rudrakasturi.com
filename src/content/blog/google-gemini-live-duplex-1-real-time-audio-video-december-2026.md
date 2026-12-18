@@ -1,9 +1,8 @@
 ---
 title: "Google's Gemini Live Duplex Can See, Listen and Speak at the Same Time"
 description: "Google has introduced a full-duplex audio and video model that can listen continuously, respond in real time and react to what users show it."
-date: 2026-12-18T04:45:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T10:15:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Google","Gemini","Voice AI","Multimodal AI","AI Models"]
 ---

@@ -1,9 +1,8 @@
 ---
 title: "Meta Reportedly Plans Muse for Enterprise as It Expands Its AI Business"
 description: "Meta is reportedly preparing an enterprise version of Muse for the first half of 2027, extending its AI assistant strategy from consumers and small businesses to large companies."
-date: 2026-12-18T04:42:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T15:30:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Meta","Muse","Enterprise AI","AI Agents","Business Software"]
 ---

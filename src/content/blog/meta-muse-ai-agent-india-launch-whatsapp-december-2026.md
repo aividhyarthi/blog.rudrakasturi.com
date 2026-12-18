@@ -1,9 +1,8 @@
 ---
 title: "Meta Launches Muse AI Agent in India With Shopping, Travel and Email Tasks"
 description: "Meta has brought its Muse assistant to India, initially for iPhone users, with task execution through its app and WhatsApp and a mix of free and paid plans."
-date: 2026-12-18T04:41:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T10:50:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Meta","Muse","India","AI Agents","WhatsApp","Consumer AI"]
 ---

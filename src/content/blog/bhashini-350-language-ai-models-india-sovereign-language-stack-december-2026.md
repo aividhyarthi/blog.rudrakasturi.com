@@ -1,9 +1,8 @@
 ---
 title: "BHASHINI Reports 350 AI Language Models as India's Sovereign Language AI Stack Expands"
 description: "The government says BHASHINI technologies now reach 2,353 government platforms and support text and voice services across dozens of Indian languages."
-date: 2026-12-18T04:40:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T16:05:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["BHASHINI","India AI","Indian Languages","Digital Public Infrastructure","MeitY","AI"]
 ---

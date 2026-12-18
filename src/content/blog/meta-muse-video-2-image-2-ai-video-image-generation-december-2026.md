@@ -1,9 +1,8 @@
 ---
 title: "Meta Launches Muse Video 2 and Muse Image 2 for AI Video and Image Creation"
 description: "Meta's new Muse models generate video clips with synchronized audio and improve image creation and editing across its consumer apps and developer platform."
-date: 2026-12-18T04:36:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T12:35:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Meta","Muse","AI Video","AI Image Generation","Generative AI"]
 ---

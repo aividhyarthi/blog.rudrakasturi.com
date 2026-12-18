@@ -1,9 +1,8 @@
 ---
 title: "AWS Adds an AI Agent to Select, Test and Optimise Models in SageMaker"
 description: "SageMaker AI optimizer uses an agent-guided workflow to evaluate foundation models and experiment with prompting, fine-tuning and hosting choices."
-date: 2026-12-18T04:43:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T14:55:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["AWS","Amazon SageMaker","AI Agents","Foundation Models","Cloud AI","Machine Learning"]
 ---

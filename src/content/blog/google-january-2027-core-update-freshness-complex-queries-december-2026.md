@@ -1,9 +1,8 @@
 ---
 title: "Google Preannounces January 2027 Core Update With Freshness and Complex Queries in Focus"
 description: "Google says its January 2027 core update will improve how Search evaluates content, including freshness for longer and more complex queries."
-date: 2026-12-18T04:44:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T09:05:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Google Search","Core Update","SEO","Search Ranking","AI Search"]
 ---

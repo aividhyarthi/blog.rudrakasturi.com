@@ -1,9 +1,8 @@
 ---
 title: "Anthropic Adds Dictation, Live Translation and Enterprise Usage Reports to Claude"
 description: "Anthropic's December 17 updates add Quick Write dictation, live translation and Smart Reports MCP, alongside a zero data retention option for eligible enterprise customers."
-date: 2026-12-18T04:35:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T11:25:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Anthropic","Claude","AI Agents","Enterprise AI","Voice AI","MCP"]
 ---

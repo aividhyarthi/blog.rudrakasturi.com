@@ -1,9 +1,8 @@
 ---
 title: "Databricks Announces $4 Billion Funding at a $236 Billion Valuation as AI Agent Demand Grows"
 description: "Databricks says its revenue run rate has crossed $8 billion. The new funding will support Genie and Unity Ontology, its governed context layer for enterprise AI agents."
-date: 2026-12-18T04:30:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T09:40:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Enterprise AI","Technology","Funding"]
 tags: ["Databricks","AI Agents","Enterprise AI","Unity Ontology","Genie","AI Funding","Data Platforms"]
 ---

@@ -1,9 +1,8 @@
 ---
 title: "Sony, Warner, Universal and T Series Challenge OpenAI's AI Training Position in India"
 description: "Major music labels have challenged an interim interpretation in the ANI versus OpenAI copyright dispute, arguing that commercial AI training should not qualify as private use."
-date: 2026-12-18T04:39:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T13:45:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["OpenAI","India","Copyright","T-Series","Music Industry","AI Regulation"]
 ---

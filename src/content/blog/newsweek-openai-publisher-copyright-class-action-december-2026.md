@@ -1,9 +1,8 @@
 ---
 title: "Newsweek Files Copyright Class Action Against OpenAI on Behalf of Publishers"
 description: "Newsweek's proposed class action alleges OpenAI used copyrighted articles to train its models without permission. The claims have not been proven in court."
-date: 2026-12-18T04:38:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T13:10:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["OpenAI","Copyright","Newsweek","Publishers","AI Regulation","Media"]
 ---

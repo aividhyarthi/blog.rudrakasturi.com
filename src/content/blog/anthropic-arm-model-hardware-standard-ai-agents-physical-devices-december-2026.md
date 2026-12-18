@@ -1,9 +1,8 @@
 ---
 title: "Anthropic and Arm Extend a Hardware Standard That Lets AI Agents Operate Physical Devices"
 description: "The Model Hardware Standard aims to give AI agents a common interface for controlling equipment with device-specific safety limits."
-date: 2026-12-18T04:46:00+05:30
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-18T14:20:00+05:30
+draft: false
 categories: ["Artificial Intelligence","Technology"]
 tags: ["Anthropic","Arm","Robotics","AI Agents","Physical AI","Open Source"]
 ---
