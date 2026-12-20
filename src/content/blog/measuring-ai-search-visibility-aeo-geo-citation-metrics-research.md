@@ -111,3 +111,40 @@ No. The authors explicitly focus on what citation metrics measure and how they s
 AI visibility is not a single fixed property of a website. It is an observed outcome that depends on the question, engine, measurement method and time.
 
 The next stage of AEO reporting should be less about publishing a bigger visibility percentage and more about showing how that percentage was measured.
+
+
+## December 18, 2026: Three platforms, three different AI visibility metrics
+
+A further industry comparison published by Search Engine Journal on December 18 highlights a practical reporting problem: Google, Microsoft and OpenAI do not expose the same type of AI visibility data.
+
+The distinction is important when teams build a combined AEO or GEO dashboard.
+
+| Platform and report | What the reported metric captures | What it does not establish |
+|---|---|---|
+| Google Search Console AI data | Impressions, clicks and CTR for links shown in AI Overviews and AI Mode | Every time a brand influenced an answer without a click |
+| Bing Webmaster Tools AI Performance | Citations from a website in AI answers | The full set of user prompts or all brand exposure |
+| ChatGPT Business Hub | Mentions that directly reference a website | Every unlinked brand mention or the full prompt journey |
+
+These descriptions reflect the platform reporting discussed in the December 18 industry analysis. Product definitions can change, so check each platform's current documentation before building a client report.
+
+The key point is that a click, a citation and a website mention are not interchangeable. A click records a visit. A citation indicates that a source was linked or referenced in an answer. A website mention is a different kind of visibility signal.
+
+None of these reports, as described in the analysis, provides the exact prompts users entered. That makes it difficult to connect a visibility change to the precise question or stage of the customer journey.
+
+### A practical reporting mechanism
+
+Do not combine these platform numbers into one total or label them all as AI visibility.
+
+Keep three separate measurement columns:
+
+1. **AI referral activity:** clicks, sessions, conversions and revenue where the platform can identify them.
+2. **Source citation visibility:** how often the website is cited for a fixed set of prompts or in the platform's own citation report.
+3. **Brand presence:** direct website mentions and broader brand mentions, clearly separated.
+
+For every number, record the platform, metric definition, query set if available, date range, capture method and whether the data is a platform report or an external sample.
+
+The missing prompt data is not a small reporting inconvenience. It limits the ability to explain why a brand appeared, which user need triggered the answer and whether the mention influenced a later visit.
+
+This is a reason to maintain a controlled prompt panel alongside first-party analytics, not a reason to treat third-party visibility scores as revenue.
+
+Source: [Search Engine Journal, 3 AI Visibility Reports Measure 3 Different Things, December 18, 2026](https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/).
