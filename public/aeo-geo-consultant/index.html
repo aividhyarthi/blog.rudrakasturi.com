@@ -123,6 +123,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .rk-bottom{padding-bottom:96px !important}
 }
 </style>
+<!-- ChatGPT Ads Pixel setup code goes here (Ads Manager > Conversions > Data Source > Pixel) -->
 </head>
 <body>
 
@@ -365,9 +366,9 @@ var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl6
   }
   function track(name){
     if (RK.GA_ID) gtag('event', name, {utm_source:store.utm_source||'', utm_medium:store.utm_medium||'', utm_campaign:store.utm_campaign||''});
-    /* ChatGPT Ads: paste the platform's conversion call here once you have its instructions.
-       The four event names to send are: form_submit, whatsapp_click, phone_click, email_click. */
-    if (typeof window.rkAdsEvent === 'function') window.rkAdsEvent(name);
+    /* ChatGPT Ads Pixel. 'lead_created' is the only conversion event created in Ads Manager so far,
+       so only a submitted form reports it. It works once the Pixel setup code is in the page head. */
+    if (name === 'form_submit' && typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', {type: 'customer_action'});
   }
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
