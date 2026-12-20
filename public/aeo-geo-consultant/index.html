@@ -3,6 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ChatGPT Ads Measurement Pixel -->
+<script>
+  (function (w, d, s, u) {
+    if (w.oaiq) return;
+    var q = function () {
+      q.q.push(arguments);
+    };
+    q.q = [];
+    w.oaiq = q;
+    var js = d.createElement(s);
+    js.async = true;
+    js.src = u;
+    var f = d.getElementsByTagName(s)[0];
+    f.parentNode.insertBefore(js, f);
+  })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+
+  oaiq("init", {
+    pixelId: "GRiQMFxWctcJDRmrsKQXvq",
+  });
+</script>
 <title>AEO and GEO Consultant — Rudra Kasturi</title>
 <meta name="description" content="AEO and GEO consulting: get named and recommended in ChatGPT, Gemini, Perplexity and Google AI. Book a free 20-minute AI visibility call with Rudra Kasturi.">
 <link rel="canonical" href="https://blog.rudrakasturi.com/aeo-geo-consultant/">
@@ -337,8 +357,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* ===== Settings Rudra fills in (leave '' until you have them) =====
    FORM_ENDPOINT : the Web App address from the Google Apps Script (see apps-script/SETUP.md)
    GA_ID         : Google Analytics 4 measurement ID, looks like G-XXXXXXXXXX
-   ADS_PIXEL_ID  : ChatGPT Ads pixel / account ID from your ads account */
-var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl64MiLObx_6C6sqza-OH7D4rY_6z90R_QewEvOeBNRCtu0spcTuanB/exec', GA_ID:'G-VP8RBLCBQ2', ADS_PIXEL_ID:''};
+   ADS_PIXEL_ID  : ChatGPT Ads Pixel ID (kept here for reference; the Pixel setup code in the head uses it) */
+var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl64MiLObx_6C6sqza-OH7D4rY_6z90R_QewEvOeBNRCtu0spcTuanB/exec', GA_ID:'G-VP8RBLCBQ2', ADS_PIXEL_ID:'GRiQMFxWctcJDRmrsKQXvq'};
 
 (function(){
   /* --- 1. Remember where the visitor came from (utm_source, utm_medium, utm_campaign) --- */
@@ -365,9 +385,9 @@ var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl6
   }
   function track(name){
     if (RK.GA_ID) gtag('event', name, {utm_source:store.utm_source||'', utm_medium:store.utm_medium||'', utm_campaign:store.utm_campaign||''});
-    /* ChatGPT Ads: paste the platform's conversion call here once you have its instructions.
-       The four event names to send are: form_submit, whatsapp_click, phone_click, email_click. */
-    if (typeof window.rkAdsEvent === 'function') window.rkAdsEvent(name);
+    /* ChatGPT Ads Pixel. A submitted form and a click on WhatsApp, phone or email each count as 'lead_created'.
+       It works once the Pixel setup code is in the page head. */
+    if (typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', {type: 'customer_action'});
   }
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
