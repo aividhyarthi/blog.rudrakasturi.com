@@ -122,3 +122,22 @@ For businesses, the practical response is not to stop measuring search. It is to
 - [Case docket: Google LLC v. SerpApi, LLC](https://docketnexus.com/case/google-llc-v-serpapi-llc-72059948/)
 
 **Legal note:** This is an editorial explanation of public filings, not legal advice. Google's statements are allegations, SerpApi disputes Google's position, and the new complaint has not been adjudicated.
+
+
+## December 17, 2026: Google voluntarily dismisses the case without prejudice
+
+The legal position changed after the article's original December 15 snapshot. On December 17, Google filed a notice voluntarily dismissing the action, including all claims in its second amended complaint, without prejudice.
+
+This means Google has stopped pursuing this particular case for now. A dismissal without prejudice is not a court ruling that the claims were false or that SerpApi's conduct was lawful. It also does not necessarily prevent Google from bringing the claims again.
+
+The distinction is important because the article's earlier section described the case as ongoing and referred to a response expected in January 2027. That is now outdated. SerpApi was no longer required to respond to the dismissed complaint on that original schedule.
+
+Google's spokesperson told Search Engine Roundtable that the company remained committed to protecting its services and partners from unauthorised access and was keeping its legal options open in other similar matters.
+
+The wider questions around automated access to search results, licensing, copyright, platform terms and anti-circumvention law therefore remain unresolved. This dismissal does not settle those issues across the search data industry.
+
+**Editorial update:** The case status above supersedes the original "What happens next?" section. The December 10 allegations remain allegations and were not adjudicated in this dismissal.
+
+Sources:
+- [Search Engine Roundtable, Google Drops Lawsuit Against SerpApi, December 18, 2026](https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html)
+- [SerpApi, Google v. SerpApi: Google abruptly walked away, December 18, 2026](https://serpapi.com/blog/google-v-serpapi-google-drops-its-lawsuit/)
