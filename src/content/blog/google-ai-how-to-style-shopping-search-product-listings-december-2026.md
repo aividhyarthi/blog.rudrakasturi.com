@@ -1,12 +1,11 @@
 ---
 title: "Google Is Testing an AI Shopping Stylist Inside Product Search"
-date: 2026-12-20T08:20:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T12:40:00+05:30
 description: "A new How to style test places AI-generated styling images and clickable related products inside Google's free product listing panels."
 categories: ["SEO", "Ecommerce", "AI Search", "Google Shopping"]
 tags: ["Google Shopping", "AI Mode", "Product listings", "Ecommerce SEO"]
 tldr: "Google is testing a How to style section that shows AI-generated styling images inside some free product listing panels and AI Mode product experiences. It is a limited test, not a confirmed global launch."
-draft: true
+draft: false
 sources:
   - title: "Google free listing gets a new AI-powered How to style section"
     url: "https://searchenginewatch.com/google-free-listing-gets-a-new-ai-powered-how-to-style-section/"

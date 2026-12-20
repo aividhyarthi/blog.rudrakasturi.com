@@ -1,12 +1,11 @@
 ---
 title: "Google's New Business Profile Reviews API Could Change Local SEO Workflows"
-date: 2026-12-20T08:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T11:30:00+05:30
 description: "Google has introduced a standalone Reviews API in alpha, with review search, location summaries and owner replies. What agencies and local businesses should know."
 categories: ["Local SEO", "Google Business Profile", "APIs"]
 tags: ["Reviews API", "Reputation management", "Local search", "Google Business Profile"]
 tldr: "Google released a Business Profile Reviews API in the v1alpha channel in December 2026. It supports listing and searching reviews, retrieving average rating and review count, and managing owner replies. Alpha status means it should not be treated as a stable production dependency."
-draft: true
+draft: false
 sources:
   - title: "Latest updates | Google Business Profile APIs"
     url: "https://developers.google.com/my-business/content/latest-updates?hl=en"

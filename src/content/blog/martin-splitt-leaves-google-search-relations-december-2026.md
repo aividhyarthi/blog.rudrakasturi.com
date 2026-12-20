@@ -1,12 +1,11 @@
 ---
 title: "Martin Splitt Leaves Google After Eight Years in Search Relations"
-date: 2026-12-20T08:50:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T09:10:00+05:30
 description: "Martin Splitt has left Google after more than eight years. His work helped developers and SEO teams understand crawling, rendering and JavaScript search."
 categories: ["SEO", "Google Search", "Industry News"]
 tags: ["Martin Splitt", "Google Search Central", "JavaScript SEO", "Googlebot"]
 tldr: "Martin Splitt confirmed that he has left Google after more than eight years. He was a visible member of the Search Relations team, known for explaining Googlebot, JavaScript rendering and technical SEO. His next role has not been publicly announced."
-draft: true
+draft: false
 sources:
   - title: "Google’s ‘Googlebot Whisperer’ Martin Splitt Leaves The Company"
     url: "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/"

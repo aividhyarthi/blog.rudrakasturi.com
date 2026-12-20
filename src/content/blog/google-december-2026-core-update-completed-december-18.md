@@ -1,12 +1,11 @@
 ---
 title: "Google's December 2026 Core Update Is Complete: What SEO Teams Should Check Now"
-date: 2026-12-20T09:10:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T08:35:00+05:30
 description: "Google confirmed that the December 2026 core update finished on December 18 after a 16-day rollout. How to assess ranking changes without confusing correlation with cause."
 categories: ["SEO", "Google Core Update", "Search"]
 tags: ["December 2026 Core Update", "Google ranking", "Search Console", "SEO analysis"]
 tldr: "Google's Search Status Dashboard says the December 2026 core update completed on December 18, 2026. The rollout began December 2 and took 16 days. Completion allows a more useful before-and-after review, but it does not explain why an individual site gained or lost visibility."
-draft: true
+draft: false
 sources:
   - title: "December 2026 core update incident"
     url: "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X"

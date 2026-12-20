@@ -1,12 +1,12 @@
 ---
 title: "Google AI Overviews Are Citing Product Pages More and Self-Ranking Lists Less"
-date: 2026-12-20T08:00:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T10:20:00+05:30
+author: "rudra-kasturi"
 description: "A 64-query US software study found a sharp change in the pages linked by Google AI Overviews. What the numbers mean for brands, publishers and AEO teams."
 categories: ["SEO", "AEO", "GEO", "Google Search"]
 tags: ["AI Overviews", "AI citations", "B2B software", "YouTube", "Product pages"]
 tldr: "In a comparison of 64 US B2B software searches, self-promotional vendor listicles fell from 37% of linked URLs in June to 2% in December 2026. Vendor product pages and homepages rose from 12% to 45%. This is a useful signal, not a universal rule."
-draft: true
+draft: false
 sources:
   - title: "Self-Promoting Software Lists Fell To 2% Of Links In 64 AI Overviews"
     url: "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/"

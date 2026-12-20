@@ -1,12 +1,12 @@
 ---
 title: "Google Ads in AI Overviews: The Placement Measurement Gap Advertisers Still Face"
-date: 2026-12-20T08:40:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T10:55:00+05:30
+author: "rudra-kasturi"
 description: "Google includes AI Overview and AI Mode ad performance in campaign reports, but advertisers cannot isolate the exact impressions, clicks, spend or conversions from those placements."
 categories: ["Paid Search", "Google Ads", "AI Search"]
 tags: ["AI Overviews", "AI Mode", "Google Ads", "Performance Max", "AI Max"]
 tldr: "Google's reporting includes eligible AI Overview and AI Mode ad activity inside standard campaign totals. Advertisers cannot currently isolate the exact performance of those placements. This makes placement-level ROI difficult to prove."
-draft: true
+draft: false
 sources:
   - title: "Ads in AI Overviews: What advertisers can and can’t measure"
     url: "https://searchengineland.com/ads-ai-overviews-measure-504611"

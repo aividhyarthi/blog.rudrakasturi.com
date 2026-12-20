@@ -1,12 +1,11 @@
 ---
 title: "Google's Sign-In Wall After 30 Results Creates a New Problem for SEO Rank Trackers"
-date: 2026-12-20T08:10:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-20T09:45:00+05:30
 description: "Google is showing a sign-in prompt beyond the first 30 results for some signed-out desktop searches. Rank trackers have reported stale or incomplete data."
 categories: ["SEO", "Google Search", "Search Technology"]
 tags: ["Rank tracking", "SERP data", "Google sign-in", "SEO tools"]
 tldr: "Since December 16, several rank tracking providers have reported that signed-out Google searches encounter a sign-in wall beyond position 30. The behaviour and geographic scope are not fully settled, and at least one provider reported a temporary recovery. Check data freshness before interpreting movements below position 30."
-draft: true
+draft: false
 sources:
   - title: "Google’s Sign-In Wall Stops Some Rank Checks At Position 30"
     url: "https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/"
