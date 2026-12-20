@@ -261,3 +261,35 @@ Thirteen news stories from the December 18 scan are now represented in the repos
 - Keep BHASHINI's metrics attributed to the Government of India.
 - Recheck the January 2027 core update status when Google begins rollout.
 - All 13 articles remain unpublished drafts.
+
+
+## December 20 briefing: SEO, AEO, GEO and search platform updates
+
+Eight new articles were added from the December 18 to 20 search industry review. Two existing articles were updated rather than duplicated. All articles remain drafts and none has been published.
+
+### New drafts
+
+1. [Google AI Overviews Are Citing Product Pages More and Self-Ranking Lists Less](src/content/blog/google-ai-overviews-citation-shift-vendor-pages-youtube-december-2026.md) — Lily Ray's comparison of 64 US B2B software searches found self-promotional vendor listicles fell from 37% of linked URLs in June to 2% in December, while vendor product pages and homepages rose from 12% to 45%. The article limits the finding to the sample and does not treat Google's response as validation of every percentage.
+2. [Google's Sign-In Wall After 30 Results Creates a New Problem for SEO Rank Trackers](src/content/blog/google-signed-out-search-results-30-result-limit-rank-tracking-december-2026.md) — reports of signed-out desktop requests encountering a sign-in prompt beyond position 30. Includes provider differences and a data freshness checklist.
+3. [Google Is Testing an AI Shopping Stylist Inside Product Search](src/content/blog/google-ai-how-to-style-shopping-search-product-listings-december-2026.md) — the experimental How to style section, AI-generated styling images and related product discovery. Clearly labelled as a limited test.
+4. [Google's New Business Profile Reviews API Could Change Local SEO Workflows](src/content/blog/google-business-profile-reviews-api-v1alpha-local-seo-december-2026.md) — Google developer documentation records the v1alpha Reviews API initial release on December 8, including review retrieval, cross-location search, summaries and owner replies. Production stability caveat included.
+5. [Google Ads in AI Overviews: The Placement Measurement Gap Advertisers Still Face](src/content/blog/google-ads-ai-overviews-ai-mode-placement-measurement-gap-december-2026.md) — explains that eligible activity is included in campaign totals but cannot be isolated by AI Overview or AI Mode placement.
+6. [Martin Splitt Leaves Google After Eight Years in Search Relations](src/content/blog/martin-splitt-leaves-google-search-relations-december-2026.md) — industry update on his departure and developer education work. Does not imply a change to Google's ranking systems.
+7. [Google AI Mode Is Testing Timestamps for User Queries. Why It Matters](src/content/blog/google-ai-mode-query-timestamps-test-december-2026.md) — a limited, inconsistently reproducible interface test. Distinguishes query time from source freshness.
+8. [Google's December 2026 Core Update Is Complete: What SEO Teams Should Check Now](src/content/blog/google-december-2026-core-update-completed-december-18.md) — Google's Search Status Dashboard confirms the December 2 to 18 rollout. Provides a post-update diagnostic method and avoids attributing AI citation changes to the core update without evidence.
+
+### Existing articles updated
+
+9. [AI Search Visibility Scores Can Mislead: A Research Guide to Measuring Citations](src/content/blog/measuring-ai-search-visibility-aeo-geo-citation-metrics-research.md) — added a comparison of Google Search Console AI clicks, Bing Webmaster Tools citations and ChatGPT Business Hub website mentions. Clarifies that the three measures are not interchangeable and do not reveal the full prompt journey.
+10. [Google vs SerpApi: Why a Scraping Lawsuit Could Matter to SEO and AI Search Tools](src/content/blog/google-serpapi-second-amended-complaint-searchguard-seo-data-tools-december-2026.md) — added Google's December 17 voluntary dismissal without prejudice. The article now makes clear that the case was not adjudicated and that wider legal questions remain unresolved.
+
+### Editorial checks before publication
+
+- Recheck the Google sign-in behaviour and rank tracker collection status. Reports differed by provider and at least one provider reported a temporary recovery.
+- Treat the 64-query AI Overview citation analysis as a US B2B software sample, not a universal trend.
+- The How to style panel and AI Mode query timestamp are reported tests, not confirmed permanent features.
+- The Business Profile Reviews API is v1alpha. Do not recommend it as a stable production dependency.
+- Do not claim that Google Ads has no reporting. The limitation is that AI placement results are included in aggregate and cannot be isolated.
+- The December core update completion date is confirmed by Google's Search Status Dashboard. The dashboard does not identify site-specific causes or confirm a direct effect on AI citations.
+- The SerpApi dismissal was without prejudice and was not a ruling on the merits.
+- All eight new drafts and both updated articles remain unpublished. No draft status has been removed.
