@@ -338,8 +338,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* ===== Settings Rudra fills in (leave '' until you have them) =====
    FORM_ENDPOINT : the Web App address from the Google Apps Script (see apps-script/SETUP.md)
    GA_ID         : Google Analytics 4 measurement ID, looks like G-XXXXXXXXXX
-   ADS_PIXEL_ID  : ChatGPT Ads pixel / account ID from your ads account */
-var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl64MiLObx_6C6sqza-OH7D4rY_6z90R_QewEvOeBNRCtu0spcTuanB/exec', GA_ID:'G-VP8RBLCBQ2', ADS_PIXEL_ID:''};
+   ADS_PIXEL_ID  : ChatGPT Ads Pixel ID (kept here for reference; the Pixel setup code in the head uses it) */
+var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl64MiLObx_6C6sqza-OH7D4rY_6z90R_QewEvOeBNRCtu0spcTuanB/exec', GA_ID:'G-VP8RBLCBQ2', ADS_PIXEL_ID:'GRiQMFxWctcJDRmrsKQXvq'};
 
 (function(){
   /* --- 1. Remember where the visitor came from (utm_source, utm_medium, utm_campaign) --- */
@@ -366,9 +366,9 @@ var RK = {FORM_ENDPOINT:'https://script.google.com/macros/s/AKfycbwpbd2EbXAJXEl6
   }
   function track(name){
     if (RK.GA_ID) gtag('event', name, {utm_source:store.utm_source||'', utm_medium:store.utm_medium||'', utm_campaign:store.utm_campaign||''});
-    /* ChatGPT Ads Pixel. 'lead_created' is the only conversion event created in Ads Manager so far,
-       so only a submitted form reports it. It works once the Pixel setup code is in the page head. */
-    if (name === 'form_submit' && typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', {type: 'customer_action'});
+    /* ChatGPT Ads Pixel. A submitted form and a click on WhatsApp, phone or email each count as 'lead_created'.
+       It works once the Pixel setup code is in the page head. */
+    if (typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', {type: 'customer_action'});
   }
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
