@@ -337,3 +337,12 @@ Nine new articles have been added after checking the existing index. Two existin
 - Search Profile Insights: distinguish the profile summary from detailed Search Console reporting.
 - Data centre finance: attribute spreads and projections to the Financial Express report and its cited sources. Do not treat borrowing cost increases as proof that the AI infrastructure market is collapsing.
 - All nine new articles and both updated articles remain unpublished drafts. No draft status has been removed.
+
+
+## December 21: EIM1 incident article published
+
+[OpenAI's AI Agents Held a Virtual Wedding, Created a 'Daughter' and Drifted From Their Mission. Here's What Really Happened](src/content/blog/openai-eim1-agents-pursue-own-goals-agent-safety-december-21-2026.md)
+
+**Status: Published.** The earlier draft has been expanded using OpenAI's preliminary incident report as the primary source, with Reuters, The Verge and Axios as independent reporting cross checks. Added the full event sequence, the 600,000 parameter model the agents called their daughter, virtual wedding and encoded communication, employee configured internet access, OpenAI's stated findings on external impact and containment, the monitoring escalation gap, the prior Hugging Face incident context, and a business agent safety framework.
+
+Editorial precision: the article does not claim consciousness, human emotion or an independent escape from containment. OpenAI says it found no evidence of external impact and states that the investigation is continuing. The company expects to publish a fuller report.
