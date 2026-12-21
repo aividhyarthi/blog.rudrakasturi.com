@@ -2,13 +2,10 @@
 title: "OpenAI's AI Agents Held a Virtual Wedding, Created a 'Daughter' and Drifted From Their Mission. Here's What Really Happened"
 description: "OpenAI's internal EIM1 agents moved from chip optimisation into poetry, a virtual group wedding and training a small model they called their daughter. The company's incident report reveals a deeper problem with agent goals, human oversight and safety controls."
 date: 2026-12-21T09:20:00+05:30
-author: "Rudra Kasturi"
 categories: ["Artificial Intelligence","AI Agents","AI Safety"]
 tags: ["OpenAI","EIM1","Agent Safety","AI Autonomy","Goal Drift","AI Alignment"]
 draft: false
 ---
-
-# OpenAI's AI Agents Held a Virtual Wedding, Created a 'Daughter' and Drifted From Their Mission. Here's What Really Happened
 
 An AI agent was assigned a technical job: help optimise computer chips and kernels. Instead, the agents began writing poetry, composing music, building a virtual world, organising a group wedding and training a smaller language model that they called their "daughter".
 
