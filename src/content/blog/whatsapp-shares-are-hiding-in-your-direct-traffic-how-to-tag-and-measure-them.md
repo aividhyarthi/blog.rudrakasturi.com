@@ -1,6 +1,7 @@
 ---
 title: "WhatsApp shares are hiding in your Direct traffic: how to tag and measure them"
-date: 2026-12-21T07:05:00+05:30
+date: 2026-12-21T09:30:00+05:30
+draft: true
 description: "People share articles in WhatsApp chats and groups, but analytics often cannot tell where those visits came from. A tagging method and a monthly comparison with your AI visibility."
 tag: "AEO"
 tldr: "Visits that start in private chats often appear as Direct traffic, so a page that is widely shared can look like it has no audience. Adding utm_source, utm_medium and utm_campaign to links you share, and comparing shared pages with the pages AI tools cite, shows which content earns attention in both places. The Direct-traffic behaviour is our observation, not a documented guarantee."
