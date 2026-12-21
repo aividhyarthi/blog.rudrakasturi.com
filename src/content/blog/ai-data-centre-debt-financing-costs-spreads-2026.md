@@ -98,6 +98,6 @@ The next phase of AI competition will not be decided only by who builds the best
 
 ## Source
 
-1. [Financial Express: From 195 to 257 bps: The rising price of financing AI data centres, December 18, 2026](https://www.financialexpress.com/)
+1. [Financial Express: From 195 to 257 bps: The rising price of financing AI data centres, December 18, 2026](https://www.financialexpress.com/world-news/us-news/from-195-to-257-bps-the-rising-price-of-financing-ai-data-centres/4414291/)
 
 *Editorial note: The financing figures and market examples are attributed to the Financial Express report. Verify the underlying market data and named borrower details against the original report before publication.*
