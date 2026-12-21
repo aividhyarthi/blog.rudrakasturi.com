@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Anthropic's three crawlers: ClaudeBot for training, Claude-SearchBot for search indexing, Claude-User for fetching a page when a person asks">
+<rect width="800" height="640" rx="24" fill="#f1f4ff"/>
+<g font-family="Archivo, Arial, Helvetica, sans-serif">
+<text x="40" y="66" font-size="36" font-weight="800" fill="#0b1030">Three Claude bots, three jobs</text>
+<text x="40" y="102" font-size="22" fill="#4a5280">Each has its own robots.txt name</text>
+<rect x="40" y="136" width="720" height="130" rx="18" fill="#7a3cff"/>
+<text x="70" y="184" font-size="30" font-weight="800" fill="#fff">ClaudeBot</text>
+<text x="70" y="222" font-size="23" fill="#ece1ff">Collects public pages for model training</text>
+<text x="70" y="250" font-size="23" fill="#ece1ff">Blocking it is about training, not answers</text>
+<rect x="40" y="286" width="720" height="130" rx="18" fill="#2340f5"/>
+<text x="70" y="334" font-size="30" font-weight="800" fill="#fff">Claude-SearchBot</text>
+<text x="70" y="372" font-size="23" fill="#e3e8ff">Indexes pages to improve Claude search results</text>
+<text x="70" y="400" font-size="23" fill="#e3e8ff">Block it and you may be left out of search</text>
+<rect x="40" y="436" width="720" height="130" rx="18" fill="#0b8f6a"/>
+<text x="70" y="484" font-size="30" font-weight="800" fill="#fff">Claude-User</text>
+<text x="70" y="522" font-size="23" fill="#e8fff6">Fetches a page when a person asks about it</text>
+<text x="70" y="550" font-size="23" fill="#e8fff6">Block it and that live fetch can fail</text>
+<text x="40" y="606" font-size="20" fill="#4a5280">Source: Anthropic help page, as reported by Search Engine Journal</text>
+</g></svg>

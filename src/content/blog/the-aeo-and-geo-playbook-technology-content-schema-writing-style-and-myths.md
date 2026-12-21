@@ -63,9 +63,13 @@ Guides: the [schema decision table](/schema-for-aeo-and-geo-a-decision-table-by-
 - [Organization markup and sameAs for brand clarity](/organization-markup-and-sameas-for-brand-clarity-what-google-recommends-and-a-six-step-rollout/)
 - [Video structured data and key moments](/video-structured-data-and-key-moments-a-five-step-guide-for-watch-pages/)
 
+- [Can Claude see your website? ClaudeBot, Claude-SearchBot and Claude-User explained](/can-claude-see-your-website-claudebot-claude-searchbot-and-claude-user-explained/)
+
 ## 4. Measurement
 
 Google points to the Generative AI performance report in Search Console and warns against third-party tools that claim to use internal Google metrics. See [what the report shows and leaves out](/search-console-generative-ai-report-what-it-shows-and-what-it-leaves-out/) and [Bing's AI Performance report compared](/bing-webmaster-tools-ai-performance-report-compared-with-googles-what-each-shows/). Our view: add a monthly set of 20 test prompts and record whether your brand and pages appear, and use our [20-prompt AI visibility test](/a-20-prompt-ai-visibility-test-template-scoring-rubric-and-monthly-routine/) with a scoring sheet. For a deeper view of trust, see [testing whether AI engines trust your site](/how-to-test-if-ai-engines-trust-your-website/). To check what AI tools say about your business, use our [six-question brand audit worksheet](/how-to-audit-what-ai-tools-say-about-your-brand-a-six-question-worksheet/). To see what AI traffic does reach you, use our [four-step analytics setup](/how-to-track-ai-referral-traffic-in-analytics-a-four-step-setup-and-its-limits/).
+
+- [WhatsApp shares are hiding in your Direct traffic: how to tag and measure them](/whatsapp-shares-are-hiding-in-your-direct-traffic-how-to-tag-and-measure-them/)
 
 ## 5. Myths to ignore
 

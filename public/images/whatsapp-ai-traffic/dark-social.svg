@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Without tags a WhatsApp share lands in Direct; with a tagged link it shows as whatsapp in analytics">
+<rect width="800" height="560" rx="24" fill="#f1f4ff"/>
+<g font-family="Archivo, Arial, Helvetica, sans-serif">
+<text x="40" y="66" font-size="36" font-weight="800" fill="#0b1030">Make WhatsApp shares visible</text>
+<rect x="40" y="110" width="330" height="190" rx="18" fill="#ff5a1f"/>
+<text x="64" y="160" font-size="28" font-weight="800" fill="#fff">Plain link</text>
+<text x="64" y="204" font-size="22" fill="#fff">Shared in a chat</text>
+<text x="64" y="236" font-size="22" fill="#fff">Often lands in Direct</text>
+<text x="64" y="268" font-size="22" fill="#fff">Source unknown</text>
+<rect x="430" y="110" width="330" height="190" rx="18" fill="#0b8f6a"/>
+<text x="454" y="160" font-size="28" font-weight="800" fill="#fff">Tagged link</text>
+<text x="454" y="204" font-size="22" fill="#fff">utm_source=whatsapp</text>
+<text x="454" y="236" font-size="22" fill="#fff">utm_medium=share</text>
+<text x="454" y="268" font-size="22" fill="#fff">Counted as WhatsApp</text>
+<path d="M400 330 v30" stroke="#7a3cff" stroke-width="8" stroke-linecap="round"/><path d="M380 354 l20 24 l20 -24z" fill="#7a3cff"/>
+<rect x="40" y="396" width="720" height="110" rx="18" fill="#7a3cff"/>
+<text x="70" y="446" font-size="28" font-weight="800" fill="#fff">Then compare: which pages get shared,</text>
+<text x="70" y="482" font-size="28" font-weight="800" fill="#fff">and which also appear in AI answers</text>
+</g></svg>
