@@ -41,10 +41,10 @@ Status: [x] published, [ ] open. "Gap" = no article on the site yet (checked 21 
 - [ ] "Does schema help ChatGPT?" (exists; keep fresh)
 - [ ] "How to write for AI without sounding robotic" (before/after rewrites)
 
-## Timing (in sync with the news drafts)
-- Guides are written as `draft: true`, like the news drafts, and listed in the same day's editorial index for review.
-- Planned times continue the news grid: the next free slot after the day's last news draft (10-minute spacing on 21 Dec, 35-minute on 20 Dec). Never earlier than the news block starts (about 08:00 IST).
-- Nothing is published until the owner removes `draft: true`.
+## Timing (fixed, every day, IST)
+- Nothing is dated before 09:10. News starts at 09:10.
+- Guides go out at 11:00, 15:00 and 18:00: slot 1 (11:00) = LLM or crawl/feed story, slot 2 (15:00) = social, video or messaging or measurement story, slot 3 (18:00) = optional beginner question.
+- Guides are written as `draft: true` like the news drafts and listed in the day's editorial index. Nothing publishes until the owner removes `draft: true`.
 
 ## Daily rhythm
 1. One LLM-specific or crawl/feed story.

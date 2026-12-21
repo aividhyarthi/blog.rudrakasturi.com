@@ -278,10 +278,10 @@ Eight new articles were added from the December 18 to 20 search industry review.
 7. [Google AI Mode Is Testing Timestamps for User Queries. Why It Matters](src/content/blog/google-ai-mode-query-timestamps-test-december-2026.md) — a limited, inconsistently reproducible interface test. Distinguishes query time from source freshness.
 8. [Google's December 2026 Core Update Is Complete: What SEO Teams Should Check Now](src/content/blog/google-december-2026-core-update-completed-december-18.md) — Google's Search Status Dashboard confirms the December 2 to 18 rollout. Provides a post-update diagnostic method and avoids attributing AI citation changes to the core update without evidence.
 
-### Daily AEO/GEO guides (from AEO-DEMAND-MAP.md), timed after the news block
+### Daily AEO/GEO guides (from AEO-DEMAND-MAP.md), fixed slots 11:00, 15:00 and 18:00 IST
 
-12. [Can Claude see your website? ClaudeBot, Claude-SearchBot and Claude-User explained](src/content/blog/can-claude-see-your-website-claudebot-claude-searchbot-and-claude-user-explained.md): planned 09:20 IST. Verified against Anthropic's help page.
-13. [WhatsApp shares are hiding in your Direct traffic: how to tag and measure them](src/content/blog/whatsapp-shares-are-hiding-in-your-direct-traffic-how-to-tag-and-measure-them.md): planned 09:30 IST. The Direct-traffic behaviour is our observation; Meta's own pages were not opened.
+12. [Can Claude see your website? ClaudeBot, Claude-SearchBot and Claude-User explained](src/content/blog/can-claude-see-your-website-claudebot-claude-searchbot-and-claude-user-explained.md): planned 11:00 IST. Verified against Anthropic's help page.
+13. [WhatsApp shares are hiding in your Direct traffic: how to tag and measure them](src/content/blog/whatsapp-shares-are-hiding-in-your-direct-traffic-how-to-tag-and-measure-them.md): planned 15:00 IST. The Direct-traffic behaviour is our observation; Meta's own pages were not opened.
 
 ### Existing articles updated
 

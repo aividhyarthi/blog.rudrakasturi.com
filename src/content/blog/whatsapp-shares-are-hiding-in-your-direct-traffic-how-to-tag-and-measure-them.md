@@ -1,6 +1,6 @@
 ---
 title: "WhatsApp shares are hiding in your Direct traffic: how to tag and measure them"
-date: 2026-12-21T09:30:00+05:30
+date: 2026-12-21T15:00:00+05:30
 draft: true
 description: "People share articles in WhatsApp chats and groups, but analytics often cannot tell where those visits came from. A tagging method and a monthly comparison with your AI visibility."
 tag: "AEO"
