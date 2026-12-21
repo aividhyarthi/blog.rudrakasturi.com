@@ -12,7 +12,7 @@ draft: true
 
 Website owners are trying to understand how AI systems discover pages, decide what a page is about and select sources for answers. Cloudflare's Agent Readiness tools add another layer to that conversation by allowing participating AI and search services to receive selected website and page metadata.
 
-The important point is what is shared and what is not. Cloudflare's documentation says the feature shares domain and page metadata. It does not share the page's full content or visitor data through this feature.
+The important point is what is shared and what is not. Cloudflare's documentation says the feature shares metadata about the domain and its pages, not the page content itself. The documentation describes network observations, page addresses, reachability, change signals and other insights used to help participating services discover pages and decide when to revisit them.
 
 The setting is also not a promise of indexing, ranking, traffic or citations.
 
@@ -20,7 +20,7 @@ The setting is also not a promise of indexing, ranking, traffic or citations.
 
 Cloudflare's Agent Readiness overview includes a setting to share site and page insights with participating search and AI services.
 
-According to Cloudflare's documentation, the setting is enabled by default for a domain unless the site owner turns it off. The information is sent in batches that summarise observations over a 24 hour period.
+According to Cloudflare's documentation, the setting is enabled by default for a domain unless the site owner turns it off. The documentation describes insights derived from Cloudflare's network observations, its verifier and its processing of page content. It does not promise that every page or request is represented.
 
 The shared information is metadata about the domain and pages. Cloudflare says the feature does not send the full page content or visitor data.
 
@@ -78,6 +78,6 @@ Cloudflare's feature is one piece of that infrastructure. It can help share sele
 
 ## Source
 
-1. [Cloudflare: Share site and page insights in Agent Readiness](https://developers.cloudflare.com/)
+1. [Cloudflare: Share site and page insights in Agent Readiness](https://developers.cloudflare.com/agent-readiness/features/page-insights/)\n2. [Cloudflare: Making sites using Cloudflare easier to find, December 8, 2026](https://blog.cloudflare.com/ai-discovery)
 
 *Editorial note: The setting and its defaults should be checked in the current Cloudflare dashboard and documentation before publication. The article does not claim that metadata sharing improves rankings or citations.*
