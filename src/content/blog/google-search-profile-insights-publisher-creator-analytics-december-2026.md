@@ -82,6 +82,6 @@ For creators and publishers, the useful question is not simply whether Google is
 
 ## Source
 
-1. [Google Search documentation and Search Profile Insights feature information](https://support.google.com/websearch/)
+1. [Google Search Help: Find content insights on your Search profile](https://support.google.com/websearch/answer/19005756?hl=en)\n2. [Search Engine Land: Google rolling out Insights in Search profiles globally, December 15, 2026](https://searchengineland.com/google-rolling-out-insights-in-search-profiles-globally-504402)
 
 *Editorial note: The feature rollout and exact metric availability should be verified in the current Google product interface before publication. Do not present profile analytics as a substitute for Search Console or native platform analytics.*
