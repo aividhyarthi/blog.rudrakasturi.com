@@ -32,7 +32,7 @@ function doPost(e) {
   sheet.appendRow(row);
 
   var body =
-    'New free 20-minute call request\n\n' +
+    'New enquiry\n\n' +
     'Name: ' + row[1] + '\nEmail: ' + row[2] + '\nWebsite: ' + row[3] +
     '\nWhatsApp: ' + row[4] + '\nType: ' + row[5] + '\nMessage: ' + row[6] +
     '\n\nAd source: ' + [row[7], row[8], row[9]].join(' / ') +
@@ -40,7 +40,7 @@ function doPost(e) {
   MailApp.sendEmail({
     to: NOTIFY_EMAIL,
     replyTo: row[2],
-    subject: 'New call request: ' + row[1] + (row[3] ? ' (' + row[3] + ')' : ''),
+    subject: 'New enquiry: ' + row[1] + (row[3] ? ' (' + row[3] + ')' : ''),
     body: body
   });
   return ok_();
