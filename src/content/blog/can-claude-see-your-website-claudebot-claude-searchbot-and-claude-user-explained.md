@@ -16,7 +16,7 @@ sources:
   - title: "What is ClaudeBot?"
     url: "https://support.claude.com/en/articles/8896518-what-is-claude-bot"
     publisher: "Anthropic Help Center"
-    reviewed: "2026-12-21 (via search summary; page not opened)"
+    reviewed: "2026-12-21 (page read)"
 categories: ["AEO", "GEO", "AI Search", "Technical SEO"]
 tags: ["Claude", "ClaudeBot", "Claude-SearchBot", "Claude-User", "robots.txt", "AI crawlers"]
 ---
@@ -25,15 +25,15 @@ People now ask Claude to research products, compare tools and summarise pages. W
 
 ## What Anthropic says each bot does
 
-As reported by Search Engine Journal and Search Engine Land, from Anthropic's help page:
+From Anthropic's help page, also covered by Search Engine Journal and Search Engine Land:
 
 - **ClaudeBot** collects public web content that may be used to train Anthropic's models. Blocking it signals that your future content should be excluded from training data.
 - **Claude-SearchBot** crawls pages to improve the quality of Claude's search results. Anthropic says blocking it stops indexing for search and may reduce your visibility and accuracy in those results.
 - **Claude-User** fetches a page when a Claude user asks a question that needs it. Anthropic says blocking it may reduce visibility in user-directed search responses.
 
-Anthropic also says its bots respect standard robots.txt rules, that IP blocking is unreliable because it uses public cloud addresses, and that it does not publish IP ranges. The rules apply per host, so repeat them for each subdomain.
+Anthropic also says its bots honour robots.txt, support the non-standard Crawl-delay rule, and do not try to bypass CAPTCHAs. It warns that blocking IP addresses may not work reliably, because that can stop the bot reading your robots.txt, and it links a list of source addresses you can use to confirm a visit is genuinely from Anthropic. Rules apply per host, so repeat them for each subdomain.
 
-One point of disagreement in the coverage: some reports treat Claude-User as bound by robots.txt, while OpenAI and Perplexity document their user-triggered fetchers as a separate case. We could not open Anthropic's page, so check it before you rely on this detail.
+New since 30 October 2026, per the same page: Anthropic says it will honour a machine-readable "no AI training" preference signal based on an IETF aipref working draft, and is rolling this out over time. The page describes the standard as still in draft, so treat it as an addition to robots.txt, not a replacement.
 
 ## Why this matters for visibility
 
