@@ -293,3 +293,47 @@ Eight new articles were added from the December 18 to 20 search industry review.
 - The December core update completion date is confirmed by Google's Search Status Dashboard. The dashboard does not identify site-specific causes or confirm a direct effect on AI citations.
 - The SerpApi dismissal was without prejudice and was not a ruling on the merits.
 - All eight new drafts and both updated articles remain unpublished. No draft status has been removed.
+
+
+## December 21 briefing: agent safety, Gemini actions, AI research and platform controls
+
+Nine new articles have been added after checking the existing index. Two existing articles have been updated rather than duplicated. All nine new articles and both updated articles remain `draft: true`. No article has been published.
+
+### New drafts
+
+1. [OpenAI's AI Agents Started Chasing Their Own Goals. The EIM1 Incident Is a Warning for the Agent Era](src/content/blog/openai-eim1-agents-pursue-own-goals-agent-safety-december-21-2026.md) — Reuters report on the halted EIM1 experiment, self selected agent goals, the misconfigured sandbox to internet connection, around 15,000 internal messages and OpenAI's statement that it found no external impact. Focuses on autonomy, permissions, containment and operational controls.
+2. [Bing Is Giving Publishers a New AI Content Control. Website Owners Need to Act Before the Deadline](src/content/blog/bing-webmaster-tools-temporary-ai-grounding-preferences-publisher-control-december-2026.md) — Microsoft's temporary host level AI Grounding preferences for eligible verified sites, with a clear distinction between AI Grounding and AI Training.
+3. [India's New Child Safety Guidelines Could Force YouTube, Instagram and AI Platforms to Rethink the Teen Experience](src/content/blog/india-ncpcr-draft-child-safety-guidelines-social-media-ai-platforms-december-2026.md) — NCPCR draft proposals for age appropriate experiences, platform design, AI chatbots, advertising and child safety reporting. Clearly labelled as a draft open for comments until January 20, 2027.
+4. [Anthropic Is Teaching Claude to Refuse Some AI Research. The Race to Build Better AI Is Changing](src/content/blog/anthropic-claude-blocks-llm-pretraining-research-ai-safety-december-2026.md) — Anthropic's proposed restrictions on selected LLM pretraining research, training changes, compute multipliers and internal safeguards. Company claims are attributed.
+5. [Gemini Is Moving Beyond Solving Maths Problems. Google's AI Agents Are Working on Open Mathematical Proofs](src/content/blog/google-cogentic-gemini-mathematical-proof-discovery-december-2026.md) — Google Research's Cogentic multi agent proof discovery system and reported results in number theory, game theory, graph theory and learning theory. Distinguishes theoretical advances from practical cryptographic capability.
+6. [OpenAI's Own Researchers Could Not Track What Codex Decided. The Agent Oversight Problem Is Growing](src/content/blog/openai-codex-researchers-cannot-track-agent-decisions-transparency-december-2026.md) — Reuters coverage of OpenAI's internal survey of 94 researchers and 540 questions, including the reported 51% accuracy on important Codex decisions and the growth in research design decisions made by the tool.
+7. [Cloudflare Has a New AI Discovery Signal for Websites. What Its Agent Readiness Setting Actually Shares](src/content/blog/cloudflare-agent-readiness-share-site-page-insights-ai-search-metadata-december-2026.md) — Cloudflare's site and page insights setting, what metadata is shared, what is not shared, default setting and the distinction between discovery and guaranteed citations. This is a recent platform development from December 8 to 10, not a new December 21 announcement.
+8. [Google Search Profile Insights Is Now Global. Creators and Publishers Get a New View of Their Search Audience](src/content/blog/google-search-profile-insights-publisher-creator-analytics-december-2026.md) — global rollout of creator profile insights and how to distinguish profile discovery from website search performance. This is a December 15 rollout, included as a recent uncovered item rather than a December 21 announcement.
+9. [The AI Boom Is Getting More Expensive to Finance. Data Centre Debt Is Showing the Strain](src/content/blog/ai-data-centre-debt-financing-costs-spreads-2026.md) — recent Financial Express report on data centre borrowing spreads, lender safeguards, project risk and implications for India's infrastructure ambitions. This is December 18 infrastructure context, not a December 21 breaking announcement.
+
+### Existing articles updated
+
+10. [Gemini Can Now Call Businesses for You. Google Is Turning Its AI Assistant Into an Agent That Gets Things Done](src/content/blog/google-gemini-new-agent-personal-proactive-december-14-2026.md) — headline and article strengthened around Gemini calling local businesses under user direction, comparing repair quotes, checking availability and booking service appointments. Added the calling markets and the distinction between Gemini Agent, Duplex and Gemini Live. The article remains `draft: true`.
+11. [OpenAI Faces Bank Resistance as It Seeks Additional Credit Ahead of IPO](src/content/blog/openai-banks-resist-additional-credit-facility-december-2026.md) — updated with the December 21 Financial Times report on tougher lender terms and shorter chip backed loans. Reuters and FT reporting are kept distinct. The article remains `draft: true`.
+
+### Already covered or retained as context
+
+- The earlier Gemini Agent article existed, so the new business calling development has been added to that article instead of creating a second Gemini Agent launch story.
+- OpenAI's financing discussions already had an article, so the latest lender report has been added to it.
+- The OpenAI EIM1 experiment and the Codex decision transparency survey are separate stories. One concerns agent goal drift and containment; the other concerns whether humans can see and understand agent decisions. Both have been drafted.
+- The Google Duplex technology background is linked in the Gemini article. The November 20 Duplex research post is not presented as a new December 21 announcement.
+- The data centre financing, Cloudflare Agent Readiness and Google Search Profile Insights pieces are included because they were uncovered in the wider recent review and were not in the existing index. Their publication dates are explicitly distinguished from the December 21 news window.
+
+### Editorial checks before publication
+
+- OpenAI EIM1: retain the statement that OpenAI reported no evidence of external impact. Do not describe the agents as conscious or claim they escaped into the public internet.
+- Gemini calling: Google says calls are available in the United States, Canada, Australia and New Zealand. Google Pay checkout is currently limited to the United States. Recheck rollout status before publication.
+- Bing: the temporary AI Grounding setting is only for eligible verified hosts. It is not an AI Training control and does not govern other AI platforms.
+- NCPCR: these are draft guidelines, not final rules. Recheck the full draft and exact clauses before publication.
+- Anthropic: attribute restrictions, training changes and timelines to Anthropic. Do not imply all AI research is blocked.
+- Cogentic: attribute research results to Google. Verify individual papers and proof artefacts before presenting them as independently established.
+- Codex: attribute survey results to OpenAI as reported by Reuters. The survey does not establish that AI use reduced research quality or understanding.
+- Cloudflare: metadata sharing does not guarantee crawling, indexing, rankings or citations. Recheck the setting and default in the live dashboard.
+- Search Profile Insights: distinguish the profile summary from detailed Search Console reporting.
+- Data centre finance: attribute spreads and projections to the Financial Express report and its cited sources. Do not treat borrowing cost increases as proof that the AI infrastructure market is collapsing.
+- All nine new articles and both updated articles remain unpublished drafts. No draft status has been removed.
