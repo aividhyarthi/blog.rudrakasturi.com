@@ -1,11 +1,10 @@
 ---
 title: "Gemini Can Now Call Businesses for You. Google Is Turning Its AI Assistant Into an Agent That Gets Things Done"
 description: "Gemini can call local businesses, compare quotes, check availability, organise your schedule and continue tasks after a Live conversation. This is Google's shift from AI answers to real world action."
-date: 2026-12-15T08:00:00+05:30
+date: 2026-12-21T12:40:00+05:30
 categories: ["Artificial Intelligence","Google Gemini","AI Agents"]
 tags: ["Gemini Agent","Google","Agentic AI","Google Duplex","AI Assistants","AI Search"]
-author: "Rudra Kasturi"
-draft: true
+draft: false
 ---
 
 Google is moving Gemini one step closer to becoming a personal assistant that can take work off a user's hands. On December 14, 2026, Google introduced a new Gemini Agent experience designed to keep tasks, conversations and follow-ups in one continuous thread.

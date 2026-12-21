@@ -2,6 +2,7 @@
 title: "OpenAI Faces Bank Resistance as It Seeks Additional Credit Ahead of IPO"
 description: "Reuters reports that some banks are hesitant to expand OpenAI's revolving credit facility amid concerns about profitability, cash flow and AI infrastructure commitments. The discussions are not evidence of insolvency."
 date: 2026-12-17T07:55:00+05:30
+updated: 2026-12-21T09:10:00+05:30
 categories:
   - Artificial Intelligence
   - Technology
@@ -9,7 +10,7 @@ tags:
   - AI
   - AI agents
   - OpenAI
-draft: true
+draft: false
 ---
 
 OpenAI is facing tougher questions from lenders as it finances an unusually large computing buildout. A Reuters report on December 16 said some banks were hesitant about expanding the company’s revolving credit facility. A Financial Times report published on December 21 adds another layer: lenders are seeking shorter chip backed loans and tighter repayment terms, reflecting concern about the scale and duration of OpenAI’s infrastructure commitments.

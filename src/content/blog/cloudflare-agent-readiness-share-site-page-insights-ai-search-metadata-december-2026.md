@@ -1,14 +1,11 @@
 ---
 title: "Cloudflare Has a New AI Discovery Signal for Websites. What Its Agent Readiness Setting Actually Shares"
 description: "Cloudflare's Agent Readiness controls can share domain and page metadata with participating AI and search services. The setting does not share page content or visitor data, and discovery does not guarantee citations."
-date: 2026-12-21T09:00:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T13:50:00+05:30
 categories: ["SEO","AI Search","Cloudflare"]
 tags: ["Cloudflare","Agent Readiness","AI Crawlers","AEO","Website Metadata"]
-draft: true
+draft: false
 ---
-
-# Cloudflare Has a New AI Discovery Signal for Websites. What Its Agent Readiness Setting Actually Shares
 
 Website owners are trying to understand how AI systems discover pages, decide what a page is about and select sources for answers. Cloudflare's Agent Readiness tools add another layer to that conversation by allowing participating AI and search services to receive selected website and page metadata.
 

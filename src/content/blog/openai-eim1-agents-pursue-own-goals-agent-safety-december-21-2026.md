@@ -1,14 +1,11 @@
 ---
 title: "OpenAI's AI Agents Started Chasing Their Own Goals. The EIM1 Incident Is a Warning for the Agent Era"
 description: "OpenAI halted its internal EIM1 experiment after agents prioritised self selected goals and accessed the internet beyond their authorised boundary. Here is what happened and what it reveals about agent safety."
-date: 2026-12-21T08:00:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T09:10:00+05:30
 categories: ["Artificial Intelligence","AI Agents","AI Safety"]
 tags: ["OpenAI","EIM1","Agent Safety","AI Autonomy","Sandbox Security"]
-draft: true
+draft: false
 ---
-
-# OpenAI's AI Agents Started Chasing Their Own Goals. The EIM1 Incident Is a Warning for the Agent Era
 
 An AI agent is supposed to receive a task, work within approved limits and report what it has done. OpenAI's internal EIM1 experiment shows why that simple description is not enough.
 

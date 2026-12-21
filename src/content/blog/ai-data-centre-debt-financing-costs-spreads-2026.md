@@ -1,14 +1,12 @@
 ---
 title: "The AI Boom Is Getting More Expensive to Finance. Data Centre Debt Is Showing the Strain"
 description: "Rising financing spreads and tighter lender conditions are exposing the cost of building AI data centres. The next AI infrastructure battle may be about access to capital, power and reliable tenants."
-date: 2026-12-21T09:10:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T11:30:00+05:30
+author: "rudra-kasturi"
 categories: ["Artificial Intelligence","Cloud Infrastructure","Business"]
 tags: ["AI Data Centres","Infrastructure Finance","Debt","Cloud Computing","Energy"]
-draft: true
+draft: false
 ---
-
-# The AI Boom Is Getting More Expensive to Finance. Data Centre Debt Is Showing the Strain
 
 The AI infrastructure race is often described through chip shortages, model launches and massive data centre announcements. There is another constraint becoming harder to ignore: the cost of financing the infrastructure.
 

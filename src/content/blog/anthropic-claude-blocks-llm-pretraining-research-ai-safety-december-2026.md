@@ -1,14 +1,11 @@
 ---
 title: "Anthropic Is Teaching Claude to Refuse Some AI Research. The Race to Build Better AI Is Changing"
 description: "Anthropic says its next Opus model will block selected LLM pretraining research and slow capability gains in AI development. The move raises questions about open research, safety and who controls progress."
-date: 2026-12-21T08:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T10:20:00+05:30
 categories: ["Artificial Intelligence","AI Safety","AI Research"]
 tags: ["Anthropic","Claude","LLM Pretraining","Compute Multipliers","AI Governance"]
-draft: true
+draft: false
 ---
-
-# Anthropic Is Teaching Claude to Refuse Some AI Research. The Race to Build Better AI Is Changing
 
 AI companies have spent years making their models better at writing code, analysing research and helping scientists. Anthropic is now taking a more unusual step: it says its next Claude Opus model will refuse selected work that helps researchers build more capable large language models.
 

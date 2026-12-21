@@ -1,14 +1,11 @@
 ---
 title: "Bing Is Giving Publishers a New AI Content Control. Website Owners Need to Act Before the Deadline"
 description: "Microsoft's Temporary AI Preferences in Bing Webmaster Tools give eligible sites a temporary host level control over AI Grounding while Bing recrawls permanent page level instructions."
-date: 2026-12-21T08:10:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T13:15:00+05:30
 categories: ["SEO","AI Search","Microsoft Bing"]
 tags: ["Bing Webmaster Tools","AI Grounding","Publisher Controls","Robots.txt","AEO"]
-draft: true
+draft: false
 ---
-
-# Bing Is Giving Publishers a New AI Content Control. Website Owners Need to Act Before the Deadline
 
 Website owners have spent years managing how search engines crawl, index and display their content. AI systems have added a new question: can a publisher control whether its pages are used to ground an AI generated answer?
 

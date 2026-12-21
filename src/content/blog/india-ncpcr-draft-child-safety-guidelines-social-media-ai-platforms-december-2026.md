@@ -1,14 +1,11 @@
 ---
 title: "India's New Child Safety Guidelines Could Force YouTube, Instagram and AI Platforms to Rethink the Teen Experience"
 description: "NCPCR has opened draft child safety guidelines for social media and gaming platforms. The proposals cover age based settings, AI chatbots, addictive design, advertising and platform accountability."
-date: 2026-12-21T08:20:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T12:05:00+05:30
 categories: ["India","Technology Policy","Social Media"]
 tags: ["NCPCR","Child Safety","Social Media","AI Chatbots","Gaming"]
-draft: true
+draft: false
 ---
-
-# India's New Child Safety Guidelines Could Force YouTube, Instagram and AI Platforms to Rethink the Teen Experience
 
 India is considering a much wider approach to online child safety. The National Commission for Protection of Child Rights has placed draft guidelines in the public domain that ask social media, gaming, messaging, video sharing, AI and education platforms to make safety the default for users below 18.
 

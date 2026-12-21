@@ -1,14 +1,11 @@
 ---
 title: "OpenAI's Own Researchers Could Not Track What Codex Decided. The Agent Oversight Problem Is Growing"
 description: "A Reuters report on OpenAI's internal survey found researchers often could not identify important decisions made by Codex during experiments. The findings expose a growing challenge in AI agent oversight."
-date: 2026-12-21T08:50:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T09:45:00+05:30
 categories: ["Artificial Intelligence","AI Agents","AI Research"]
 tags: ["OpenAI","Codex","Agent Oversight","AI Governance","Research Automation"]
-draft: true
+draft: false
 ---
-
-# OpenAI's Own Researchers Could Not Track What Codex Decided. The Agent Oversight Problem Is Growing
 
 AI agents are increasingly being asked to do more than write code. They can run experiments, change configurations, prepare datasets and make decisions that influence the outcome of research.
 

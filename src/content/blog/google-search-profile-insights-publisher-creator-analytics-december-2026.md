@@ -1,14 +1,11 @@
 ---
 title: "Google Search Profile Insights Is Now Global. Creators and Publishers Get a New View of Their Search Audience"
 description: "Google has expanded Search Profile Insights globally, giving eligible creators and publishers a view of clicks, impressions, top posts, follower growth, audience reach and topics."
-date: 2026-12-21T09:05:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T14:25:00+05:30
 categories: ["SEO","Google Search","Creator Economy"]
 tags: ["Google Search","Profile Insights","Creators","Publishers","Search Analytics"]
-draft: true
+draft: false
 ---
-
-# Google Search Profile Insights Is Now Global. Creators and Publishers Get a New View of Their Search Audience
 
 Creators and publishers often know how their websites perform in search, but they have less visibility into how their individual public profiles and posts are discovered.
 

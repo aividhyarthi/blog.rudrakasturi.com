@@ -1,14 +1,11 @@
 ---
 title: "Gemini Is Moving Beyond Solving Maths Problems. Google's AI Agents Are Working on Open Mathematical Proofs"
 description: "Google Research says its Cogentic multi agent system made progress on long standing problems in number theory, game theory and computer science, with results checked by experts or Lean 4."
-date: 2026-12-21T08:40:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-21T10:55:00+05:30
 categories: ["Artificial Intelligence","Research","Google Gemini"]
 tags: ["Cogentic","Gemini","Mathematical Proofs","Multi Agent AI","Google Research"]
-draft: true
+draft: false
 ---
-
-# Gemini Is Moving Beyond Solving Maths Problems. Google's AI Agents Are Working on Open Mathematical Proofs
 
 Most people have seen an AI model solve a school mathematics question. Google's latest research announcement is about something very different: using a team of AI agents to work on research problems that mathematicians and computer scientists have studied for years.
 
