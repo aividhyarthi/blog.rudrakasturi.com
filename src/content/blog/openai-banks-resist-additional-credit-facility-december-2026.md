@@ -9,10 +9,12 @@ tags:
   - AI
   - AI agents
   - OpenAI
-draft: false
+draft: true
 ---
 
-OpenAI is facing resistance from some banks as it explores expanding its revolving credit facility ahead of a planned initial public offering, according to a Reuters report published on December 16, 2026.
+OpenAI is facing tougher questions from lenders as it finances an unusually large computing buildout. A Reuters report on December 16 said some banks were hesitant about expanding the company’s revolving credit facility. A Financial Times report published on December 21 adds another layer: lenders are seeking shorter chip backed loans and tighter repayment terms, reflecting concern about the scale and duration of OpenAI’s infrastructure commitments.
+
+The two reports describe related but distinct financing developments. They do not establish that OpenAI is insolvent or that its access to capital has closed.
 
 The report, citing people familiar with the matter, says OpenAI has approached banks in recent weeks about increasing its multibillion-dollar credit facility. Some lenders are concerned about taking on additional exposure to a company whose path to profitability and infrastructure spending remain under scrutiny.
 
@@ -44,6 +46,14 @@ Credit facilities can provide flexibility ahead of a listing, but lenders will s
 
 An IPO plan does not guarantee that a listing will happen on a particular timetable or valuation.
 
+## What changed in the latest lender report?
+
+The Financial Times reported on December 21 that lenders are imposing tougher conditions on OpenAI, including shorter chip backed loans. The report describes financing structures in which repayment periods may be limited by the remaining term of the underlying chip or infrastructure lease. This matters because lenders want the loan to be repaid before the asset or lease supporting it loses value.
+
+The FT report also places the discussions against the scale of OpenAI’s planned computing commitments and the pressure to turn infrastructure spending into sustainable revenue. The full report is behind a subscription wall, so figures and detailed contractual terms should be checked against the published article before use.
+
+The key development is not simply whether banks will lend. It is that the structure, duration and security of AI infrastructure financing are becoming more demanding as capital requirements rise.
+
 ## What should readers not conclude?
 
 The report does not establish that OpenAI is insolvent, that its lenders have withdrawn all support or that an IPO has been cancelled.
@@ -59,5 +69,6 @@ The broader issue is how AI companies finance the gap between large upfront infr
 ## Source
 
 - [Reuters: OpenAI faces resistance from banks in bid for additional credit](https://www.investing.com/news/economy-news/exclusiveopenai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say-5090475)
+- [Financial Times: OpenAI faces harsher demands from lenders, December 21, 2026](https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432)
 
 *This article reports financing discussions attributed to sources familiar with the matter. It does not make a claim about OpenAI's solvency.*
