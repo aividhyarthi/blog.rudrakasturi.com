@@ -2025,3 +2025,14 @@ https://blog.rudrakasturi.com/india-ai-data-centres-water-power-land-local-backl
 https://blog.rudrakasturi.com/india-ayurveda-ai-challenge-ayurparam-iit-bombay-december-2026/	2026-12-22
 https://blog.rudrakasturi.com/openai-voyager-gpt-ada-restricted-frontier-model-access-december-21-2026/	2026-12-22
 https://blog.rudrakasturi.com/us-export-controls-ai-chip-bill-china-nvidia-december-21-2026/	2026-12-22
+https://blog.rudrakasturi.com/argus-runtime-supervision-small-models-safer-ai-agents-research-december-2026/	2026-12-22
+https://blog.rudrakasturi.com/aws-efav5-ai-data-centre-networking-disaggregated-inference-december-2026/	2026-12-22
+https://blog.rudrakasturi.com/blog/page/89/	2026-12-22
+https://blog.rudrakasturi.com/google-antigravity-mobile-app-ai-agent-supervision-december-2026/	2026-12-22
+https://blog.rudrakasturi.com/india-meity-summons-meta-content-takedowns-whatsapp-ai-agents-december-2026/	2026-12-22
+https://blog.rudrakasturi.com/nvidia-jensen-huang-apology-compliance-board-oversight-december-2026/	2026-12-22
+https://blog.rudrakasturi.com/robot-ai-safety-refusal-does-not-generalise-embodied-models-research-december-2026/	2026-12-22
+https://blog.rudrakasturi.com/tag/ai-agents/page/6/	2026-12-22
+https://blog.rudrakasturi.com/tag/ai-chips/	2026-12-22
+https://blog.rudrakasturi.com/tag/inference/	2026-12-22
+https://blog.rudrakasturi.com/tag/robotics/	2026-12-22
