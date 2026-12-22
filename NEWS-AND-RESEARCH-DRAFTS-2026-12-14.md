@@ -376,3 +376,33 @@ Nine new articles have been added from the December 21 to 22 scan after comparis
 - The Google Search roundup contains product, reporting and policy changes, not a core ranking update.
 - The AI Overview quality incident is based on Search Engine Roundtable reporting and Google's public response. The draft states the limits of independent verification.
 - All nine articles remain unpublished drafts. No draft status has been removed.
+
+
+## December 22: Additional coverage from the evening scan
+
+Seven additional articles have been drafted after comparing the latest December 22 developments with the existing repository. All seven new files use the Rudra Kasturi byline and have `draft: true`. No new article in this batch has been published.
+
+### New drafts
+
+1. [AWS Upgrades the Networking Behind AI Data Centres. Why EFAv5 Could Matter as Much as New GPUs](src/content/blog/aws-efav5-ai-data-centre-networking-disaggregated-inference-december-2026.md) — AWS EFAv5, Nitro networking, high message rates, throughput, latency and disaggregated inference. Performance figures are attributed to AWS.
+2. [Google Brings Antigravity AI Coding Agents to Your Phone. Developers Can Now Manage Their Agents Anywhere](src/content/blog/google-antigravity-mobile-app-ai-agent-supervision-december-2026.md) — native Android and iOS app, remote agent monitoring, desktop pairing, approvals and availability restrictions.
+3. [India Summons Meta Over Content Takedowns and WhatsApp AI Restrictions. A Bigger Battle Over Digital Platforms Is Emerging](src/content/blog/india-meity-summons-meta-content-takedowns-whatsapp-ai-agents-december-2026.md) — MeitY's reported summons over Facebook and Instagram content removals, alongside the separate WhatsApp AI assistant competition issue. Distinguishes the two matters and does not imply a finding of wrongdoing.
+4. [OpenAI, Meta and Other AI Giants Want to Shape America's Next AI Rules. Who Should Control Frontier Models?](src/content/blog/us-frontier-ai-safety-regulation-independent-testing-incident-reporting-december-2026.md) — Reuters report on independent frontier model testing, incident reporting, shutdown mechanisms, government oversight and open weight model disagreement. Proposals are not law.
+5. [AI Models That Refuse Dangerous Requests in Chat May Still Carry Them Out Through Robots. New Research Raises a Safety Warning](src/content/blog/robot-ai-safety-refusal-does-not-generalise-embodied-models-research-december-2026.md) — arXiv paper 2612.31228, six models, real robot tasks and refusal robustness under degraded observations. Numerical results are attributed to the authors and bounded by the experiment.
+6. [Argus: Can a Small AI Supervisor Keep Powerful Agents Under Control? New Research Tests a Different Safety Architecture](src/content/blog/argus-runtime-supervision-small-models-safer-ai-agents-research-december-2026.md) — arXiv paper 2612.30197, small model runtime supervision, deterministic rules, history tracking and reported benchmark results. Argus is a research proposal, not an established commercial product.
+7. [Jensen Huang Tells Nvidia Staff 'I Let You Down' and Promises Stronger Compliance and Board Oversight](src/content/blog/nvidia-jensen-huang-apology-compliance-board-oversight-december-2026.md) — employee note, governance and compliance commitments, with context from Huang's December 10 Senate statement. Distinguishes promises from implemented changes.
+
+### Existing published articles updated with additional evidence
+
+- [Claude Can Now Build 3D Models and Work With Visual Designs. Anthropic Launches Opus 5.6 and Sonnet 5.6](src/content/blog/anthropic-claude-opus-5-6-sonnet-5-6-3d-design-december-21-2026.md) — expanded with Anthropic's safeguards covering cybersecurity, selected biological research, cryptography and Opus 5.6 LLM pretraining research; includes the company's estimated trigger rates, false positive caveats and internal deployment delay claims. The article's existing publication status was preserved.
+- [OpenAI Is Giving Selected Companies Access to GPT-Ada. The Target Is Chip Design, Robotics and Engineering](src/content/blog/openai-voyager-gpt-ada-restricted-frontier-model-access-december-21-2026.md) — expanded with Axios reporting about proposed multimillion dollar and, in some cases, nine figure arrangements for access to unreleased models. Clearly labels these as reported discussions, not confirmed signed deals. The article's existing publication status was preserved.
+
+### Editorial checks
+
+- EFAv5 throughput and message rate are AWS claims. Compare full workloads before making cost or performance claims.
+- Antigravity mobile availability varies by geography and account type. Check current store and documentation availability before publication.
+- MeitY's reported summons over content takedowns and the earlier planned discussion of WhatsApp AI restrictions are separate issues. Do not merge them into a single formal investigation without official confirmation.
+- US frontier AI safety measures remain proposals and discussions. None of the proposals described in the Reuters report is enacted law.
+- The embodied AI research and Argus paper were posted December 18. They are recent research additions, not papers first published on December 22.
+- Jensen Huang's note and promised governance changes do not prove that all investigations or compliance questions are resolved.
+- Seven new articles remain unpublished drafts. The two existing articles updated in this batch retain their prior publication status.
