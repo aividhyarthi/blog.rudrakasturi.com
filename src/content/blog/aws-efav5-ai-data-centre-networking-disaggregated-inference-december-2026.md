@@ -1,10 +1,11 @@
 ---
 title: "AWS Upgrades the Networking Behind AI Data Centres. Why EFAv5 Could Matter as Much as New GPUs"
 description: "AWS EFAv5 brings higher message rates, throughput and lower latency to supported EC2 instances. The update highlights why networking and KV cache movement matter in large AI clusters."
-author: "Rudra Kasturi"
+date: 2026-12-22T20:20:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AWS", "EFAv5", "AI Infrastructure", "Data Centres", "NVIDIA", "Inference"]
-draft: true
+tldr: "AWS introduced EFAv5, its fifth-generation Elastic Fabric Adapter, bringing higher message rates, more throughput and lower latency to supported EC2 instances. As inference workloads grow more distributed, the networking layer moving data between accelerators is becoming as important as the chips themselves."
+draft: false
 ---
 
 AWS has introduced the fifth generation of Elastic Fabric Adapter, or EFAv5, a networking technology designed to connect compute instances inside large cloud clusters. The announcement may sound like a routine infrastructure upgrade. It is not. As AI models grow and inference becomes more distributed, the speed at which accelerators exchange data can become as important as the accelerators themselves.

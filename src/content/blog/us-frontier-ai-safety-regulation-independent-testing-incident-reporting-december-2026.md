@@ -1,10 +1,11 @@
 ---
 title: "OpenAI, Meta and Other AI Giants Want to Shape America's Next AI Rules. Who Should Control Frontier Models?"
 description: "Major AI companies and US lawmakers are debating independent frontier model testing, incident reporting, shutdown powers and safeguards for open weight models. None of the proposals is yet law."
-author: "Rudra Kasturi"
+date: 2026-12-22T23:15:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Regulation", "United States", "OpenAI", "Meta", "AI Safety", "Frontier Models"]
-draft: true
+tldr: "Major AI companies including OpenAI and Meta are debating mandatory independent frontier model testing, faster incident reporting and government shutdown powers with US lawmakers. None of the proposals discussed is law yet."
+draft: false
 ---
 
 The debate over how to regulate the most powerful artificial intelligence systems in the United States is entering a new phase. Major AI companies and lawmakers are discussing mandatory independent testing, faster reporting of serious safety incidents and government powers to stop systems considered unacceptably dangerous.

@@ -1,10 +1,11 @@
 ---
 title: "Google Brings Antigravity AI Coding Agents to Your Phone. Developers Can Now Manage Their Agents Anywhere"
 description: "Google's Antigravity mobile app for Android and iOS lets developers monitor remote agents, review changes, respond to requests and control desktop or cloud tasks from a phone."
-author: "Rudra Kasturi"
+date: 2026-12-22T20:55:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Google", "Antigravity", "AI Agents", "Software Development", "Mobile Apps"]
-draft: true
+tldr: "Google released native Android and iOS apps for Antigravity, its agent-based development environment, letting developers monitor remote coding agents, review changes and respond to requests from their phone."
+draft: false
 ---
 
 Google has released native Android and iOS apps for Antigravity, its agent based development environment. The mobile app is designed to let developers monitor and guide coding agents when they are away from their computers.

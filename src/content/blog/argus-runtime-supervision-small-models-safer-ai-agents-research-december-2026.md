@@ -1,10 +1,11 @@
 ---
 title: "Argus: Can a Small AI Supervisor Keep Powerful Agents Under Control? New Research Tests a Different Safety Architecture"
 description: "A December 18 paper proposes a runtime control plane that pairs a powerful task agent with a smaller supervisor and deterministic rules to detect risky actions and multi step drift."
-author: "Rudra Kasturi"
+date: 2026-12-22T19:45:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Agents", "AI Safety", "Runtime Supervision", "Research", "Agent Security"]
-draft: true
+tldr: "A December 18 arXiv paper proposes Argus, a runtime supervision framework that pairs a powerful task agent with a smaller supervisor model and deterministic rules, checking each proposed action for risky behaviour and multi-step drift before it executes."
+draft: false
 ---
 
 As AI agents become capable of writing code, calling APIs and accessing sensitive data, one safety question becomes harder to ignore: who watches the agent while it works?

@@ -1,10 +1,11 @@
 ---
 title: "India Summons Meta Over Content Takedowns and WhatsApp AI Restrictions. A Bigger Battle Over Digital Platforms Is Emerging"
 description: "MeitY has summoned Meta officials over reported Facebook and Instagram post removals, amid a separate government challenge to WhatsApp restrictions on rival AI assistants."
-author: "Rudra Kasturi"
+date: 2026-12-22T21:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["India", "MeitY", "Meta", "WhatsApp", "AI Regulation", "Digital Competition"]
-draft: true
+tldr: "India's IT ministry has summoned Meta officials over reported Facebook and Instagram post removals, according to a Times of India report, alongside a separate government challenge to WhatsApp's restrictions on rival AI assistants."
+draft: false
 ---
 
 India's Ministry of Electronics and Information Technology has summoned Meta officials to explain the removal or blocking of posts on Facebook and Instagram, according to a Times of India report published on December 22.

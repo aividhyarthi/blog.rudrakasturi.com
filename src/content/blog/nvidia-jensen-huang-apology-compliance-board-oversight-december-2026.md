@@ -1,10 +1,11 @@
 ---
 title: "Jensen Huang Tells Nvidia Staff 'I Let You Down' and Promises Stronger Compliance and Board Oversight"
 description: "Nvidia CEO Jensen Huang sent employees an end of year note apologising for personal failings and promising stronger board oversight, compliance, security and intelligence leadership."
-author: "Rudra Kasturi"
+date: 2026-12-22T22:05:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Nvidia", "Jensen Huang", "AI Chips", "Corporate Governance", "Semiconductor Industry"]
-draft: true
+tldr: "Nvidia CEO Jensen Huang apologised to employees in an end-of-year note, saying he let them down, and promised stronger board oversight, compliance controls and security and intelligence leadership as the chipmaker faces a period of scrutiny."
+draft: false
 ---
 
 Nvidia CEO Jensen Huang has apologised to employees in an end of year note and promised stronger board oversight and compliance controls as the chipmaker deals with a difficult period of scrutiny.
