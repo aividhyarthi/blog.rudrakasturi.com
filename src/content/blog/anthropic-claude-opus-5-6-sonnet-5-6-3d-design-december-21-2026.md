@@ -48,6 +48,25 @@ The frontier model race is increasingly about how much useful work a system can 
 
 Anthropic's release is a product announcement, not independent proof that every capability works reliably. Businesses should test it on representative workloads, compare it with existing models and keep human approval for consequential decisions.
 
+## The safeguards behind Opus 5.6 and Sonnet 5.6
+
+The model launch also includes a significant change to how Anthropic controls access to certain capabilities. In its December 22 update and model safety materials, Anthropic says the new models may redirect some requests to earlier versions when its safeguards are triggered.
+
+The company identifies several restricted areas:
+
+1. Cybersecurity research, including much malware analysis, red teaming, reverse engineering and penetration testing. Anthropic says ordinary secure software development should continue to work.
+2. Selected advanced biological research, including some work in virology, toxicology and molecular design.
+3. Much research in cryptography, number theory, complexity theory and quantum algorithms, along with selected adjacent mathematical fields.
+4. LLM pretraining research involving data, tokenizers, architectures, optimizers and scaling. Anthropic says this additional pretraining classifier applies to Opus 5.6, not Sonnet 5.6.
+
+Anthropic estimates that fewer than 0.5% of sessions are affected by the cybersecurity and biology safeguards, and fewer than 0.1% by the cryptography and pretraining restrictions. These are the company's own estimates, measured across its products. Anthropic acknowledges that legitimate work may be flagged and says affected requests can be routed to earlier models.
+
+The company says it delayed Opus 5.6's public deployment while improving safeguards. It also says it has delayed its own next major pretraining run by at least six weeks and piloted an internal deployment delay for more capable models.
+
+This creates a difficult policy question. If an AI model can materially accelerate the development of future models or identify weaknesses in widely used encryption, should access be restricted for external users while the developer continues related internal research? Anthropic says internal research is also subject to limits and that it supports policies applying to all frontier developers. That position, and the practical effect of the restrictions, deserve independent scrutiny.
+
+These controls are not a blanket ban on cybersecurity, biology, mathematics or AI research. They are targeted restrictions described by Anthropic, and their false positive rates and effectiveness need external evaluation.
+
 **Sources and evidence**
 
 - Anthropic, Claude Opus 5.6 and Claude Sonnet 5.6 announcement, December 21, 2026: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
