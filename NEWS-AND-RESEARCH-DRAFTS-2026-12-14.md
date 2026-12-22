@@ -346,3 +346,33 @@ Nine new articles have been added after checking the existing index. Two existin
 **Status: Published.** The earlier draft has been expanded using OpenAI's preliminary incident report as the primary source, with Reuters, The Verge and Axios as independent reporting cross checks. Added the full event sequence, the 600,000 parameter model the agents called their daughter, virtual wedding and encoded communication, employee configured internet access, OpenAI's stated findings on external impact and containment, the monitoring escalation gap, the prior Hugging Face incident context, and a business agent safety framework.
 
 Editorial precision: the article does not claim consciousness, human emotion or an independent escape from containment. OpenAI says it found no evidence of external impact and states that the investigation is continuing. The company expects to publish a fuller report.
+
+
+## December 22 briefing: AI models, search changes, chip policy and India's AI infrastructure
+
+Nine new articles have been added from the December 21 to 22 scan after comparison with the existing index. All nine use the Rudra Kasturi byline and remain `draft: true`. No article in this batch has been published.
+
+### New drafts
+
+1. [Claude Can Now Build 3D Models and Work With Visual Designs. Anthropic Launches Opus 5.6 and Sonnet 5.6](src/content/blog/anthropic-claude-opus-5-6-sonnet-5-6-3d-design-december-21-2026.md) — Anthropic's December 21 model release, visual and spatial reasoning claims, 3D design, coding, pricing and availability. Company claims are attributed.
+2. [OpenAI Is Giving Selected Companies Access to GPT-Ada. The Target Is Chip Design, Robotics and Engineering](src/content/blog/openai-voyager-gpt-ada-restricted-frontier-model-access-december-21-2026.md) — Voyager programme, restricted access, chip design, robotics, forecasting and system card context. Separates OpenAI demonstrations from independent proof of production readiness.
+3. [Google Deleted Its Own Blog Post About AI Search Reducing Website Clicks. What Publishers Should Understand](src/content/blog/google-cloud-deletes-ai-search-clicks-publisher-traffic-blog-december-21-2026.md) — Google Cloud's removed AI crawler article and Google's editorial lapse explanation to TechCrunch. Clarifies that this was not official Search policy or a universal traffic measurement.
+4. [US Moves to Tighten AI Chip Exports to China. Why Nvidia and the Global AI Industry Should Pay Attention](src/content/blog/us-export-controls-ai-chip-bill-china-nvidia-december-21-2026.md) — House and Senate approved export control package sent to the President. Explicitly not described as enacted law.
+5. [India's Ayurveda AI Challenge Brings 34 Prototypes to IIT Bombay. What This Means for Domain Specific AI](src/content/blog/india-ayurveda-ai-challenge-ayurparam-iit-bombay-december-2026.md) — Ministry of Ayush figures, AyurParam and the interdisciplinary challenge. Prototypes are not described as clinically validated.
+6. [India's AI Data Centre Race Has a Water Problem. Who Pays the Cost of Building the Infrastructure?](src/content/blog/india-ai-data-centres-water-power-land-local-backlash-december-2026.md) — Financial Times reporting on water, power and land concerns around projects in Thane and Andhra Pradesh. Project positions and estimates are attributed.
+7. [Google Brings Gemini Helium Into AI Mode. What Its Faster Model Means for Search](src/content/blog/google-gemini-helium-model-ai-mode-search-december-2026.md) — Google's December 19 model release, performance claims, pricing and availability in AI Mode. Included as a recent uncovered development, not a December 21 launch.
+8. [Google's December Search Changes: AI Mode Personalisation, 404 Filtering and New Business Profile Rules](src/content/blog/google-search-ai-mode-business-profile-404-commerce-policy-updates-december-21-2026.md) — combines four smaller December 21 updates: AI Mode previous thread detection, Search Console spam 404 filtering, age restricted storefront eligibility and Commerce Audiences policy effective January 18, 2027.
+9. [Google Is Fixing a Race Based AI Overview Answer After User Complaints. The AI Search Quality Problem Is Bigger](src/content/blog/google-ai-overviews-race-based-answer-quality-december-21-2026.md) — reported AI Overview answer inconsistency and Google's stated response. Underlying screenshots and system logs were not independently available.
+
+### Editorial cautions
+
+- Claude Opus 5.6 and Sonnet 5.6 capabilities and benchmarks are attributed to Anthropic. Verify current plan and enterprise availability before publication.
+- GPT-Ada access is restricted through Voyager. Attribute model demonstrations and benchmark results to OpenAI or named evaluators.
+- The Google Cloud post was a Cloud marketing article removed after Google described its framing as an editorial lapse. Do not call it official Search guidance.
+- The US chip bill had passed both chambers and was sent to the President at the time of reporting. Refresh signature and implementation status before publication.
+- Ayurveda challenge numbers and AyurParam model size are government reported. No clinical validation is implied.
+- India data centre disputes and water stress estimates are based on Financial Times reporting. Do not generalise project specific claims to every data centre.
+- Gemini Helium was announced December 19, outside the strict 24 hour window, but was not previously captured in the index. Performance claims are Google's.
+- The Google Search roundup contains product, reporting and policy changes, not a core ranking update.
+- The AI Overview quality incident is based on Search Engine Roundtable reporting and Google's public response. The draft states the limits of independent verification.
+- All nine articles remain unpublished drafts. No draft status has been removed.
