@@ -1,7 +1,7 @@
 ---
 title: "AI Models That Refuse Dangerous Requests in Chat May Still Carry Them Out Through Robots. New Research Raises a Safety Warning"
 description: "A December 18 research paper tested six frontier multimodal models on unsafe tasks using real robot control. It found that refusal behaviour weakened when models acted through physical control interfaces."
-date: 2026-12-22T22:40:00+05:30
+date: 2026-12-22T22:35:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "Robotics", "Multimodal AI", "Research", "Embodied AI"]
 tldr: "A December 18 research paper tested six frontier multimodal models on unsafe tasks using real robot control and found that refusal behaviour that holds up in chat weakens once the same model acts through a physical control interface."
