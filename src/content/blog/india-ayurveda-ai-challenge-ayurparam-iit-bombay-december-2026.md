@@ -1,8 +1,11 @@
 ---
 title: "India's Ayurveda AI Challenge Brings 34 Prototypes to IIT Bombay. What This Means for Domain Specific AI"
 description: "The Ministry of Ayush says 34 teams presented prototypes using IIT Bombay's AyurParam 2.9 billion parameter Ayurveda language model. What the challenge demonstrates and what clinical validation still requires."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T14:55:00+05:30
+categories: ["India", "Artificial Intelligence", "Research"]
+tags: ["AyurParam", "IIT Bombay", "Ayurveda", "AI Research", "India AI"]
+tldr: "India's National Ayurveda AI Challenge concluded at IIT Bombay, with 34 of 64 registered teams presenting prototypes built on AyurParam, a 2.9-billion-parameter open-source Ayurveda language model. The Ministry of Ayush announced the results on December 21."
+draft: false
 ---
 
 India's National Ayurveda AI Challenge has brought together Ayurveda students, engineers and technology researchers to build artificial intelligence applications around classical texts, clinical practice and public health.

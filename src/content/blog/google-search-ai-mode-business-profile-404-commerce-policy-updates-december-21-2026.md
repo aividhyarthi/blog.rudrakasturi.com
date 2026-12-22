@@ -1,8 +1,11 @@
 ---
 title: "Google's December Search Changes: AI Mode Personalisation, 404 Filtering and New Business Profile Rules"
 description: "A roundup of Google's December 21 search and advertising changes, including AI Mode thread detection, Search Console 404 filtering, storefront eligibility for age restricted businesses and Commerce Audiences policy clarification."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T14:20:00+05:30
+categories: ["SEO", "Google Search", "AI Search"]
+tags: ["AI Mode", "Search Console", "Google Business Profile", "Commerce Audiences"]
+tldr: "Google made several smaller December 21 changes: AI Mode now tries to detect whether a query starts a new conversation or continues an old thread, Search Console is filtering certain 404 noise, storefront eligibility rules shifted for age-restricted businesses, and Commerce Audiences policy was clarified."
+draft: false
 ---
 
 Google made several smaller changes across Search, AI Mode, Business Profiles and advertising on December 21. None is a broad core ranking update. Together, they show how Google is refining conversational search, search reporting, local business eligibility and commerce advertising rules.

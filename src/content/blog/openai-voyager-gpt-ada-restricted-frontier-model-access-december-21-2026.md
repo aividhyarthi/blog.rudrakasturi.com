@@ -1,8 +1,11 @@
 ---
 title: "OpenAI Is Giving Selected Companies Access to GPT-Ada. The Target Is Chip Design, Robotics and Engineering"
 description: "OpenAI's Voyager programme gives selected organisations access to GPT-Ada, a restricted model for advanced engineering and research. What the programme demonstrates, what remains unproven, and why access is limited."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T10:50:00+05:30
+categories: ["Artificial Intelligence", "OpenAI", "AI Research"]
+tags: ["OpenAI", "GPT-Ada", "Voyager", "Frontier Models", "AI Agents"]
+tldr: "OpenAI launched Voyager, a restricted-access programme giving selected companies and researchers access to GPT-Ada, an internal model aimed at chip design, robotics, 3D product design and forecasting rather than general chatbot use."
+draft: false
 ---
 
 OpenAI has introduced Voyager, a programme that gives selected companies and research organisations access to advanced models that the company is using internally. The first model offered through the programme is GPT-Ada.

@@ -1,8 +1,11 @@
 ---
 title: "Google Brings Gemini Helium Into AI Mode. What Its Faster Model Means for Search"
 description: "Google's December 19 Gemini Helium release brings a faster, lower cost model to several products, including AI Mode for Google AI Pro and Ultra subscribers. What the company claims and what search teams should watch."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T12:00:00+05:30
+categories: ["Artificial Intelligence", "Google Gemini", "AI Search"]
+tags: ["Gemini Helium", "Google AI Mode", "AI Models", "Google Search"]
+tldr: "Google introduced Gemini Helium, a faster, lower-cost model now rolling out across the Gemini API, Google AI Studio, Antigravity, Gemini for business and AI Mode for Google AI Pro and Ultra subscribers. It is a model availability change, not a ranking update."
+draft: false
 ---
 
 Google has introduced Gemini Helium, a model designed for high volume workloads, parallel subagents and complex everyday tasks. The December 19 announcement includes availability in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app. Google also says Helium is rolling out in AI Mode for Google AI Pro and Ultra subscribers.

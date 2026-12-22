@@ -1,8 +1,11 @@
 ---
 title: "Google Is Fixing a Race Based AI Overview Answer After User Complaints. The AI Search Quality Problem Is Bigger"
 description: "Google said it was rolling out an update after users flagged inconsistent race related answers in AI Overviews. What the incident reveals about open ended questions, source selection and AI answer quality."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T12:35:00+05:30
+categories: ["SEO", "AEO", "Google Search", "AI Search"]
+tags: ["AI Overviews", "Google Search", "AI Answer Quality"]
+tldr: "Google said on December 21 it was rolling out a fix after users flagged inconsistent AI Overviews answers to differently framed questions about which communities built America. Google says its systems do not inject viewpoints and that open-ended questions can reflect uneven source material online."
+draft: false
 ---
 
 Google said on December 21 that it was rolling out an update after users flagged inconsistent answers from AI Overviews to questions about the historical contributions of different communities to the United States.

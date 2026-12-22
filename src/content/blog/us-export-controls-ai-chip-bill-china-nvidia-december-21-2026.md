@@ -1,8 +1,11 @@
 ---
 title: "US Moves to Tighten AI Chip Exports to China. Why Nvidia and the Global AI Industry Should Pay Attention"
 description: "The US House approved an export controls bill and sent it to the President after Senate approval. The legislation covers advanced chips, tracking, diversion and allied semiconductor equipment controls."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T10:15:00+05:30
+categories: ["Artificial Intelligence", "Technology Policy", "Business"]
+tags: ["AI Chips", "Export Controls", "Nvidia", "China", "US Policy"]
+tldr: "The US House passed the Export Controls Modernization Act 331-0 and sent it to the President after Senate approval. It tightens oversight of advanced AI chip exports, adds diversion tracking and coordinates with allies on chipmaking equipment controls. It has not yet been signed into law."
+draft: false
 ---
 
 The United States Congress has moved closer to a tougher system for controlling exports of advanced artificial intelligence chips. The House approved the Export Controls Modernization Act on December 21 and sent it to President Donald Trump after the Senate had also approved the measure. Reuters reported that the House vote was 331 to zero. At the time of reporting, the bill had been sent to the President. It should not be described as enacted law until the signature and implementation position are confirmed.

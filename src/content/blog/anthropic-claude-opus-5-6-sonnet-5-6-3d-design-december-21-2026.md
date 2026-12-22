@@ -1,8 +1,11 @@
 ---
 title: "Claude Can Now Build 3D Models and Work With Visual Designs. Anthropic Launches Opus 5.6 and Sonnet 5.6"
 description: "Anthropic's December 21 model release expands Claude's coding, visual reasoning, chart reading and 3D design capabilities. What changed, who can use the models, and what teams should test."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T11:25:00+05:30
+categories: ["Artificial Intelligence", "Anthropic", "Developer Tools"]
+tags: ["Anthropic", "Claude Opus", "Claude Sonnet", "AI Models", "3D Design"]
+tldr: "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, adding stronger chart reading, front-end development, simulation and 3D design capabilities. Sonnet 5.6 is now the default model for free Claude accounts."
+draft: false
 ---
 
 Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, two models aimed at coding, analysis and professional work. The announcement matters for a reason beyond another model score. Anthropic is positioning Claude as a system that can work across code, charts, diagrams, visual interfaces and 3D designs, not just produce text.

@@ -1,8 +1,12 @@
 ---
 title: "India's AI Data Centre Race Has a Water Problem. Who Pays the Cost of Building the Infrastructure?"
 description: "India's data centre expansion is drawing local opposition over water, electricity and land. The Thane and Andhra Pradesh disputes expose the environmental and governance questions behind AI infrastructure growth."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T13:45:00+05:30
+author: "rudra-kasturi"
+categories: ["India", "Artificial Intelligence", "Technology Policy"]
+tags: ["AI Data Centres", "India", "Water", "Infrastructure"]
+tldr: "A Financial Times report describes growing local opposition to data centre projects in India, including protests near Amazon's proposed 422MW Thane facility and legal challenges to a Google-Adani project in Andhra Pradesh, centred on water scarcity, siting and the distribution of local benefits."
+draft: false
 ---
 
 India wants to become a major destination for artificial intelligence infrastructure. But the expansion is creating a difficult local question. Who bears the cost when a large data centre arrives in a place already facing pressure on water, electricity and land?

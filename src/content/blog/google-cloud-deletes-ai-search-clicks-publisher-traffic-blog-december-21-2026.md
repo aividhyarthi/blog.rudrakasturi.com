@@ -1,8 +1,11 @@
 ---
 title: "Google Deleted Its Own Blog Post About AI Search Reducing Website Clicks. What Publishers Should Understand"
 description: "Google removed a Cloud blog post that said fewer people click through to original sources in AI search. The company called its framing an editorial lapse. What the episode reveals and what it does not prove."
-author: "Rudra Kasturi"
-draft: true
+date: 2026-12-22T13:10:00+05:30
+categories: ["SEO", "AEO", "Google Search", "Publishing"]
+tags: ["Google Cloud", "AI Search", "Publisher Traffic", "Click Through Rate"]
+tldr: "Google removed a Google Cloud blog post that said AI search experiences mean far fewer people click through to original sources, calling its framing an editorial lapse. The episode fed into the ongoing debate over whether AI answers are reshaping the economics of the open web."
+draft: false
 ---
 
 Google removed a Google Cloud blog post after it drew attention for saying that AI search experiences mean fewer people click through to original sources. The episode has become an important moment in the debate over whether AI answers are changing the economics of the open web.
