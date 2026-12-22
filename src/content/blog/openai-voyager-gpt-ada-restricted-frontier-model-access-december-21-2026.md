@@ -57,6 +57,20 @@ OpenAI says it plans to use lessons from Voyager to improve broadly available mo
 
 Voyager is best understood as a controlled route for putting frontier capabilities into demanding real world work while learning from a limited set of partners.
 
+## The commercial question: who gets access to unreleased frontier models
+
+A December 21 Axios report adds a second dimension to Voyager. Citing people familiar with discussions, Axios reported that OpenAI and Anthropic had floated multimillion dollar and, in some cases, nine figure arrangements for selected companies to access unreleased frontier models.
+
+These were reported proposals and discussions, not evidence that every deal was signed or that a standard price list exists. The structures reportedly vary by partner and use case.
+
+Axios said OpenAI's Voyager programme gives a small group of corporate and research partners access to GPT-Ada and potentially other internal models. In some cases, OpenAI researchers may run experiments on behalf of partners rather than handing over direct access.
+
+This raises a major market question. If the most capable systems are offered through private arrangements, access to frontier intelligence could become another competitive advantage available primarily to organisations with large budgets and close relationships with model developers.
+
+Supporters can argue that controlled access is a sensible way to test powerful capabilities with vetted users. Critics may worry that it creates a private tier of AI capability that smaller companies, universities and public interest researchers cannot access.
+
+A useful way to evaluate this market is to track who receives access, what capabilities are included, whether partners can run models themselves, what safety conditions apply, and whether findings eventually benefit the wider developer community.
+
 **Sources and evidence**
 
 - OpenAI, Introducing OpenAI Voyager, December 21, 2026: https://openai.com/index/voyager/
