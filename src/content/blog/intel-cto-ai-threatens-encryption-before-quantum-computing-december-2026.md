@@ -1,16 +1,12 @@
 ---
 title: "Intel CTO Warns AI Could Challenge Today's Encryption Before Quantum Computers Do"
 description: "Intel's CTO says advanced AI may help discover weaknesses in widely used cryptographic systems sooner than expected, strengthening the case for a planned transition to post quantum cryptography."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T11:10:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Intel", "Cybersecurity", "Cryptography", "Post Quantum Cryptography", "AI Security", "Encryption"]
 tldr: "Intel CTO Pushkar Ranade argues that advanced AI could accelerate the discovery of weaknesses in current cryptographic systems. His December 14 article is a warning about a possible risk, not proof that AI has broken widely deployed encryption."
-draft: true
+draft: false
 ---
-
-# Intel CTO Warns AI Could Challenge Today's Encryption Before Quantum Computers Do
-
 For years, the cybersecurity industry has prepared for a future in which powerful quantum computers could threaten some of the encryption systems used today. That work has driven the development of post quantum cryptography.
 
 Intel CTO Pushkar Ranade has raised another possibility: advanced artificial intelligence running on conventional computers could help discover weaknesses in cryptographic algorithms sooner than expected.

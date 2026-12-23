@@ -1,16 +1,12 @@
 ---
 title: "The White House Says Existing US Laws Can Hold AI Companies Accountable. What the New Memo Actually Covers"
 description: "A White House AI task force has mapped existing federal laws that could apply to AI related harm, including fraud, cybercrime, child safety and national security."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T14:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["United States", "AI Regulation", "White House", "AI Governance", "Cybersecurity", "AI Liability"]
 tldr: "A White House task force says existing federal laws already cover many AI related harms and identifies enforcement powers across several agencies. The memo is a legal policy position, not a new AI statute or a blanket ruling on developer liability."
-draft: true
+draft: false
 ---
-
-# The White House Says Existing US Laws Can Hold AI Companies Accountable. What the New Memo Actually Covers
-
 The United States may not need to wait for a new artificial intelligence law to investigate some forms of AI related harm.
 
 A White House AI task force has circulated a legal memorandum mapping existing federal laws that agencies can use when AI systems are involved in unlawful activity. The document was reported on December 22 by Reuters, Politico and the Associated Press.

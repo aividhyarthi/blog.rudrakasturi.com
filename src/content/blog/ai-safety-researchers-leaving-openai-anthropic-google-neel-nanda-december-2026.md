@@ -1,16 +1,12 @@
 ---
 title: "AI Safety Researchers Are Leaving OpenAI, Google and Anthropic. Is the Industry Losing Its Internal Watchdogs?"
 description: "An Axios analysis counts at least 24 senior safety and ethics departures since June. Neel Nanda's exit from Google DeepMind has renewed questions about whether safety research can keep pace with AI development."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T09:10:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "OpenAI", "Google DeepMind", "Anthropic", "Neel Nanda", "AI Governance"]
 tldr: "At least 24 senior AI safety and ethics personnel have left leading US AI companies since June, according to an Axios analysis. The count includes resignations, moves to independent work and disputed terminations, so it should not be described as 24 people all quitting in protest."
-draft: true
+draft: false
 ---
-
-# AI Safety Researchers Are Leaving OpenAI, Google and Anthropic. Is the Industry Losing Its Internal Watchdogs?
-
 The people responsible for understanding the risks of advanced AI are not always staying inside the companies building it.
 
 An Axios analysis published on December 19, 2026, counted at least 24 senior safety researchers, engineers and ethics leaders who had left leading US AI companies since June. The departures involved OpenAI, Anthropic and Google. The latest high profile exit was Neel Nanda, who led Google DeepMind's mechanistic interpretability team.

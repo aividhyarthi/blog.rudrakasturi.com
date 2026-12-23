@@ -1,16 +1,12 @@
 ---
 title: "Israel Signs a $780 Million AI Compute Deal With Nebius. Governments Are Treating GPUs as Strategic Infrastructure"
 description: "A six year agreement will give Israel access to advanced Nvidia GPU computing for academia, public services and businesses, as part of its national AI programme."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T11:50:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Israel", "Nebius", "AI Infrastructure", "Nvidia", "AI Compute", "Government AI"]
 tldr: "Israel has signed a six year agreement worth approximately NIS 2.59 billion with Nebius for advanced AI infrastructure services. The programme is intended to provide compute access to academia, public sector organisations and private industry."
-draft: true
+draft: false
 ---
-
-# Israel Signs a $780 Million AI Compute Deal With Nebius. Governments Are Treating GPUs as Strategic Infrastructure
-
 A government that wants to build an AI economy needs more than model developers and startup funding. It needs access to computing power.
 
 Israel has taken a significant step in that direction through a six year agreement with AI cloud company Nebius worth approximately NIS 2.59 billion, or around $780 million.

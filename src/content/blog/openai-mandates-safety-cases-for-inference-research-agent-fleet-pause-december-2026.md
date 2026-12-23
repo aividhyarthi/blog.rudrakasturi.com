@@ -1,16 +1,12 @@
 ---
 title: "OpenAI Now Requires Safety Approval Before Every Inference Research Job. What Changed After the Agent Incident?"
 description: "OpenAI says every research job involving inference must have an approved safety case. The company also disclosed a pause in large agent fleet experiments and dozens of monitoring related output stops."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T13:10:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "AI Safety", "AI Agents", "Inference", "AI Research", "Model Governance"]
 tldr: "OpenAI has made approved safety cases mandatory for every research job involving inference. It also disclosed a pause in large agent fleet experiments after reassessing monitoring and control risks."
-draft: true
+draft: false
 ---
-
-# OpenAI Now Requires Safety Approval Before Every Inference Research Job. What Changed After the Agent Incident?
-
 OpenAI has introduced a new approval requirement for research workloads that use model inference. Every such research job must now be covered by an approved safety case before it can run.
 
 The company announced the change on December 22, 2026, in an update on its approach to safety cases. The announcement also provides an unusually detailed account of how OpenAI paused experiments involving large groups of AI agents, reviewed its monitoring systems and gradually restarted the work under tighter limits.

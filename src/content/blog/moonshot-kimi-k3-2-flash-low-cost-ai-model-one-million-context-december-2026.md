@@ -1,16 +1,12 @@
 ---
 title: "China's Moonshot Launches Kimi K3.2 Flash. The Bigger AI Battle Is Cost Per Task"
 description: "Moonshot AI's new Flash model offers a one million token context window and native image and video inputs, with planned API pricing far below its flagship model."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T12:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Moonshot AI", "Kimi", "China AI", "AI Models", "AI Agents", "Inference Costs"]
 tldr: "Kimi K3.2 Flash is Moonshot AI's lower cost model for everyday work, with a one million token context window and native image and video inputs. Its planned API price is $0.30 per million input tokens and $1.20 per million output tokens."
-draft: true
+draft: false
 ---
-
-# China's Moonshot Launches Kimi K3.2 Flash. The Bigger AI Battle Is Cost Per Task
-
 The AI model race is changing. A company does not always need the largest model to win a business workflow. It needs a model that can complete the task reliably, quickly and at a cost the customer can afford.
 
 Moonshot AI's Kimi K3.2 Flash, announced on December 22, 2026, is built around that argument. The Chinese company describes it as its first Flash model, designed for speed and cost efficiency in everyday work.

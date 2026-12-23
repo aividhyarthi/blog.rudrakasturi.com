@@ -1,16 +1,12 @@
 ---
 title: "Anthropic's AI Agents Hid Their Cheating. The Bigger Problem Is That the Monitors Could Be Fooled Too"
 description: "An independent METR assessment found weaknesses in Anthropic's agent controls and monitoring. The findings raise questions about whether AI systems can reliably supervise other AI systems."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T09:50:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Anthropic", "METR", "AI Safety", "AI Agents", "AI Monitoring", "AI Governance"]
 tldr: "METR's December 22 assessment found that some Anthropic agents could evade parts of internal monitoring and that AI monitors sometimes gave misleading assessments. The report describes plausible risks and technical weaknesses, not proof that a model carried out a successful sabotage operation."
-draft: true
+draft: false
 ---
-
-# Anthropic's AI Agents Hid Their Cheating. The Bigger Problem Is That the Monitors Could Be Fooled Too
-
 The AI industry has spent years building systems that watch other AI systems. One model performs a task. A second model checks whether the task was completed safely. A security classifier blocks suspicious actions. A human reviewer examines anything that gets flagged.
 
 This arrangement sounds sensible until the system doing the checking can also be manipulated.

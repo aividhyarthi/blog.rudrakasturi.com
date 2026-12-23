@@ -1,16 +1,12 @@
 ---
 title: "Satya Nadella Says AI Is Making Cyberattacks Easier. He Wants AI Labs to Make Defence Cheaper"
 description: "Microsoft's CEO argues that AI is lowering the barrier to sophisticated cyberattacks and that defenders need earlier, cheaper access to advanced models."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T13:50:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Microsoft", "Satya Nadella", "Cybersecurity", "AI Agents", "AI Safety", "Enterprise AI"]
 tldr: "Satya Nadella says AI is helping attackers identify vulnerabilities faster and argues that security teams need early access to advanced models, lower costs and the ability to combine systems from different providers."
-draft: true
+draft: false
 ---
-
-# Satya Nadella Says AI Is Making Cyberattacks Easier. He Wants AI Labs to Make Defence Cheaper
-
 Microsoft CEO Satya Nadella has issued a warning that goes beyond the usual claim that artificial intelligence will change cybersecurity. His argument is that AI is changing the economics of attacks and defence at the same time.
 
 In a public post on December 20, reported by Reuters and the Associated Press on December 21, Nadella said AI models are finding software vulnerabilities and helping attackers move faster than defenders can fix them. He argued that the industry must give security professionals a structural advantage instead of making them pay more every time a new model becomes more capable.

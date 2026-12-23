@@ -1,16 +1,12 @@
 ---
 title: "India's Competition Watchdog Is Examining Meta Over WhatsApp's AI Restrictions. Can Muse Compete Without Rival Agents?"
 description: "A nonprofit has asked the Competition Commission of India to restrict Meta's Muse on WhatsApp unless competing AI assistants regain access. The regulator has acknowledged the complaint but has not made a finding."
-date: 2026-12-23T07:30:00+05:30
-author: "Rudra Kasturi"
+date: 2026-12-23T10:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["India", "Meta", "WhatsApp", "Competition Commission of India", "AI Agents", "Digital Competition"]
 tldr: "Together We Fight Society has asked India's CCI to restrict Meta's Muse on WhatsApp unless rival AI assistants are allowed back. The regulator has acknowledged the complaint; no final finding or interim order is established in the cited reporting."
-draft: true
+draft: false
 ---
-
-# India's Competition Watchdog Is Examining Meta Over WhatsApp's AI Restrictions. Can Muse Compete Without Rival Agents?
-
 WhatsApp is becoming more than a messaging service. It is turning into a distribution channel for AI assistants that can help people shop, book services, make plans and complete tasks.
 
 That creates a competition question for India. What happens when the company that controls the messaging platform also offers its own AI assistant, while restricting competing assistants from using the same business interface?
