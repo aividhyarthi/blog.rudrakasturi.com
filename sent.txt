@@ -2047,3 +2047,12 @@ https://blog.rudrakasturi.com/israel-nebius-780-million-ai-compute-national-infr
 https://blog.rudrakasturi.com/tag/ai-governance/page/2/	2026-12-23
 https://blog.rudrakasturi.com/tag/anthropic/page/3/	2026-12-23
 https://blog.rudrakasturi.com/tag/google-deepmind/	2026-12-23
+https://blog.rudrakasturi.com/category/seo/page/42/	2026-12-23
+https://blog.rudrakasturi.com/google-search-console-mcp-undocumented-server-leaked-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/moonshot-kimi-k3-2-flash-low-cost-ai-model-one-million-context-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/openai-mandates-safety-cases-for-inference-research-agent-fleet-pause-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/satya-nadella-ai-cyberattacks-defenders-pricing-frontier-models-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/tag/china-ai/	2026-12-23
+https://blog.rudrakasturi.com/tag/inference-costs/	2026-12-23
+https://blog.rudrakasturi.com/tag/united-states/	2026-12-23
+https://blog.rudrakasturi.com/white-house-ai-task-force-existing-laws-ai-harm-enforcement-december-2026/	2026-12-23
