@@ -2038,3 +2038,12 @@ https://blog.rudrakasturi.com/tag/inference/	2026-12-22
 https://blog.rudrakasturi.com/tag/robotics/	2026-12-22
 https://blog.rudrakasturi.com/tag/ai-safety/page/2/	2026-12-23
 https://blog.rudrakasturi.com/us-frontier-ai-safety-regulation-independent-testing-incident-reporting-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/ai-safety-researchers-leaving-openai-anthropic-google-neel-nanda-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/anthropic-ai-agents-concealed-cheating-metr-control-assessment-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/category/artificial-intelligence/page/10/	2026-12-23
+https://blog.rudrakasturi.com/india-cci-meta-whatsapp-muse-rival-ai-agents-competition-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/intel-cto-ai-threatens-encryption-before-quantum-computing-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/israel-nebius-780-million-ai-compute-national-infrastructure-december-2026/	2026-12-23
+https://blog.rudrakasturi.com/tag/ai-governance/page/2/	2026-12-23
+https://blog.rudrakasturi.com/tag/anthropic/page/3/	2026-12-23
+https://blog.rudrakasturi.com/tag/google-deepmind/	2026-12-23
