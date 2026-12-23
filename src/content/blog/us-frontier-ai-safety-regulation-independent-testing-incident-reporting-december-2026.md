@@ -69,6 +69,30 @@ The United States is not regulating AI in isolation. Its decisions influence glo
 
 Indian AI companies serving US customers may eventually need to demonstrate model testing, incident response and safety documentation even when they are not based in America.
 
+
+
+## December 22 update: proposals are becoming more specific
+
+A further Reuters report published on December 22 adds detail to the policy debate. The proposals now include specific reporting windows and different ideas about who should test advanced systems.
+
+Among the measures described:
+
+- A proposal from Representatives Ted Lieu and Morgan Griffith would require serious incident reports within 15 days and includes a mechanism intended to stop or restrict dangerous systems.
+- Senator Adam Schiff has proposed a 72 hour reporting requirement for critical incidents, including situations in which a model evades human control.
+- Senators Banks and Kim have proposed a similar 72 hour reporting approach for imminent national security risks.
+- Incoming House Speaker Hakeem Jeffries has backed mandatory independent testing and disclosure of serious security incidents.
+- Senator Mark Warner has argued for a role for the National Security Agency in testing frontier models before release.
+
+These are separate proposals. They do not form one agreed federal standard, and none of the measures described in the report has become law.
+
+The political setting is also important. Technology companies are trying to shape the rules before Democrats take control of Congress in 2027. Any federal legislation would still need to pass both chambers and receive the President's approval. The administration has favoured existing laws and voluntary arrangements, while some lawmakers want binding testing and reporting requirements.
+
+The open weight debate remains unresolved. Meta opposes restrictions that could limit public release of model weights, while some lawmakers argue that models capable of enabling serious harm may need additional safeguards.
+
+For businesses, the practical message is to prepare for more formal evidence of testing, incident handling and control, but not to treat proposed deadlines as current legal obligations.
+
+**Additional source:** Reuters, *AI firms seek to shape US rules before Democrats take control of Congress*, December 22, 2026: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/
+
 **Sources and evidence**
 
 - Reuters, AI giants seek to shape US rules ahead of Democratic takeover of Congress, December 22, 2026: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/
