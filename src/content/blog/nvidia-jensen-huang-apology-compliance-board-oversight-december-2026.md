@@ -47,6 +47,22 @@ The AI industry has spent years discussing model safety. It now needs equally se
 
 The companies supplying the world's AI infrastructure need to demonstrate that they can protect the technology, follow export rules and maintain public trust.
 
+
+
+## December 23 update: Nvidia wants to track where its chips operate
+
+In a separate interview reported by the Associated Press on December 23, Huang said Nvidia would strengthen its ability to track where its AI chips are being used and reduce the risk of diversion to restricted markets.
+
+He described selling to trusted partners while retaining ownership of hardware in higher risk arrangements, effectively renting the chips and monitoring them through their lifecycle. Nvidia is also expanding export control and security measures, including tools that can help overseas data centres verify chip identity and location.
+
+Huang's comments follow scrutiny over reports that advanced chips reached China despite US export controls. He has previously told US lawmakers that Nvidia chips were smuggled through a complex supply chain. The new tracking approach is a stated company direction; it should not be described as a fully deployed global tracking system unless Nvidia publishes implementation details.
+
+The interview also touched on succession planning. Huang said he had written a succession plan and shared it with the board and management. He did not name a single successor, preferring to develop a broader group of internal leaders.
+
+The distinction between a promise and an implemented control remains important. Customers and regulators will need evidence of the tracking system's coverage, accuracy, auditability and response when a chip is detected in an unauthorised location.
+
+**Additional source:** Associated Press, *Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go*, December 23, 2026: https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7
+
 **Sources and evidence**
 
 - CNN, Jensen Huang tells employees 'I let you down', December 21, 2026: https://abc17news.com/money/cnn-business-consumer/2026/12/21/i-let-you-down-nvidia-ceo-promises-board-and-compliance-oversight/
