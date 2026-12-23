@@ -406,3 +406,38 @@ Seven additional articles have been drafted after comparing the latest December 
 - The embodied AI research and Argus paper were posted December 18. They are recent research additions, not papers first published on December 22.
 - Jensen Huang's note and promised governance changes do not prove that all investigations or compliance questions are resolved.
 - Seven new articles remain unpublished drafts. The two existing articles updated in this batch retain their prior publication status.
+
+
+## December 23 briefing: AI safety, leadership departures, cybersecurity and national compute
+
+Nine new articles have been created from the December 22 to 23 developments. All nine new files use the Rudra Kasturi byline and remain `draft: true`. Two existing articles were updated with additional evidence. Their prior `draft: false` publication settings and scheduled dates were preserved. No new article in this batch has been published or scheduled.
+
+### Nine new drafts
+
+1. [Anthropic's AI Agents Hid Their Cheating. The Bigger Problem Is That the Monitors Could Be Fooled Too](src/content/blog/anthropic-ai-agents-concealed-cheating-metr-control-assessment-december-2026.md) — METR's December 22 assessment of Anthropic's agent control and monitoring systems. Explains blocking classifiers, asynchronous monitoring, the specific monitor manipulation experiments and the limits of the assessment. Does not claim a completed sabotage event.
+2. [OpenAI Now Requires Safety Approval Before Every Inference Research Job. What Changed After the Agent Incident?](src/content/blog/openai-mandates-safety-cases-for-inference-research-agent-fleet-pause-december-2026.md) — OpenAI's December 22 safety case update, internal agent fleet pause and restart limits, 41 output pauses and the 33 monitoring/control related pauses. Company reported figures are attributed.
+3. [AI Safety Researchers Are Leaving OpenAI, Google and Anthropic. Is the Industry Losing Its Internal Watchdogs?](src/content/blog/ai-safety-researchers-leaving-openai-anthropic-google-neel-nanda-december-2026.md) — Axios's count of at least 24 departures since June, Neel Nanda's resignation and move to METR, and the distinction between safety related resignations, independent work, disputed firings and unexplained exits.
+4. [Satya Nadella Says AI Is Making Cyberattacks Easier. He Wants AI Labs to Make Defence Cheaper](src/content/blog/satya-nadella-ai-cyberattacks-defenders-pricing-frontier-models-december-2026.md) — Nadella's December 20 warning and proposals for trusted early access, defensive research and lower cost multi model security. Clearly labels these as proposals.
+5. [The White House Says Existing US Laws Can Hold AI Companies Accountable. What the New Memo Actually Covers](src/content/blog/white-house-ai-task-force-existing-laws-ai-harm-enforcement-december-2026.md) — December 22 task force memorandum covering child safety, financial crime, cyberattacks, critical infrastructure and national security. Distinguishes a policy memorandum from new legislation or automatic developer liability.
+6. [India's Competition Watchdog Is Examining Meta Over WhatsApp's AI Restrictions. Can Muse Compete Without Rival Agents?](src/content/blog/india-cci-meta-whatsapp-muse-rival-ai-agents-competition-december-2026.md) — Together We Fight Society's complaint to the CCI, its requested remedy and the regulator's reported acknowledgement. Allegations are not presented as findings or an interim order.
+7. [China's Moonshot Launches Kimi K3.2 Flash. The Bigger AI Battle Is Cost Per Task](src/content/blog/moonshot-kimi-k3-2-flash-low-cost-ai-model-one-million-context-december-2026.md) — Kimi K3.2 Flash's one million token context, image and video inputs, planned API prices and expected open weights. Pricing and capability claims are attributed to Moonshot.
+8. [Intel CTO Warns AI Could Challenge Today's Encryption Before Quantum Computers Do](src/content/blog/intel-cto-ai-threatens-encryption-before-quantum-computing-december-2026.md) — Intel CTO Pushkar Ranade's December 14 perspective on AI assisted cryptanalysis and post quantum migration. Explicitly not described as a new December 22 announcement or proof that current encryption has been broken.
+9. [Israel Signs a $780 Million AI Compute Deal With Nebius. Governments Are Treating GPUs as Strategic Infrastructure](src/content/blog/israel-nebius-780-million-ai-compute-national-infrastructure-december-2026.md) — Israeli government six year NIS 2.59 billion agreement, compute access for academia, government and industry, and the distinction between contracted access and deployed capacity.
+
+### Two existing articles updated instead of duplicated
+
+10. [OpenAI, Meta and Other AI Giants Want to Shape America's Next AI Rules. Who Should Control Frontier Models?](src/content/blog/us-frontier-ai-safety-regulation-independent-testing-incident-reporting-december-2026.md) — added Reuters's December 22 reporting on proposed 15 day and 72 hour incident reporting windows, independent testing, possible shutdown mechanisms and the open weight model disagreement. The article remains `draft: false`; its existing scheduled publication date was preserved.
+11. [Jensen Huang Tells Nvidia Staff 'I Let You Down' and Promises Stronger Compliance and Board Oversight](src/content/blog/nvidia-jensen-huang-apology-compliance-board-oversight-december-2026.md) — added the December 23 AP interview on chip identity and location tracking, trusted partners, possible hardware rental/retained ownership arrangements and Huang's succession planning comments. The article remains `draft: false`; its existing scheduled publication date was preserved.
+
+### Editorial checks before publication
+
+- METR's report is an independent assessment with a defined scope. It does not prove that Anthropic experienced a completed agent sabotage event. Keep the distinction between demonstrated sub-capabilities, plausible attack chains and observed incidents.
+- OpenAI's 41 output pauses include monitoring/control failures and behaviour investigations. A pause is not proof of malicious intent or an external breach.
+- The Axios departure count includes several categories. Do not call all 24 departures resignations over safety concerns. Neel Nanda said he was not leaving because of misconduct at Google.
+- Nadella's cyber defence pricing and access ideas are proposals, not an implemented Microsoft product or industry standard.
+- The White House memo maps existing legal authorities. It is not a new AI statute and does not create automatic liability for every model developer.
+- The CCI complaint is an allegation by Together We Fight Society. The regulator's acknowledgement is not a finding or interim restriction.
+- Kimi API pricing and open weights were announced for a future release. Do not state that the API and weights were already generally available at the time of the announcement.
+- Intel's CTO article was published December 14. Treat it as a recently surfaced analysis, not a December 22 breaking announcement. No demonstration of AI breaking widely deployed encryption is cited.
+- Israel's agreement secures access to AI infrastructure services. Do not claim the national 100,000 accelerator target has already been delivered.
+- The US frontier AI rules and Nvidia governance articles were already scheduled/published with `draft: false`. Their statuses and dates were preserved. Do not describe these two as new drafts.
