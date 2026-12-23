@@ -5,6 +5,13 @@ date: 2026-12-23T10:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["India", "Meta", "WhatsApp", "Competition Commission of India", "AI Agents", "Digital Competition"]
 tldr: "Together We Fight Society has asked India's CCI to restrict Meta's Muse on WhatsApp unless rival AI assistants are allowed back. The regulator has acknowledged the complaint; no final finding or interim order is established in the cited reporting."
+sources:
+  - title: "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+    url: "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    publisher: "TechCrunch"
+  - title: "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents"
+    url: "https://www.reuters.com/world/india/whatsapp-hit-with-india-antitrust-scrutiny-over-blocking-rival-ai-agents-2026-12-22/"
+    publisher: "Reuters"
 draft: false
 ---
 WhatsApp is becoming more than a messaging service. It is turning into a distribution channel for AI assistants that can help people shop, book services, make plans and complete tasks.
@@ -71,10 +78,5 @@ The CCI may seek additional information, assess the complaint and decide whether
 The case could become an important test of how Indian competition law applies when a dominant digital platform enters a new AI services market while controlling access to a distribution channel.
 
 The outcome will matter to Meta, but it will also matter to every Indian startup building an AI assistant that needs access to users.
-
-**Sources and evidence**
-
-- TechCrunch, *Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed*, December 22, 2026: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
-- Reuters, *WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents*, December 22, 2026: https://www.reuters.com/world/india/whatsapp-hit-with-india-antitrust-scrutiny-over-blocking-rival-ai-agents-2026-12-22/
 
 The complaint's allegations and requested remedies are attributed to the complainant. The article does not present them as CCI findings.

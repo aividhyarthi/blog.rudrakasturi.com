@@ -5,6 +5,13 @@ date: 2026-12-23T13:10:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["OpenAI", "AI Safety", "AI Agents", "Inference", "AI Research", "Model Governance"]
 tldr: "OpenAI has made approved safety cases mandatory for every research job involving inference. It also disclosed a pause in large agent fleet experiments after reassessing monitoring and control risks."
+sources:
+  - title: "An update on OpenAI's approach to safety cases"
+    url: "https://openai.com/index/openai-safety-cases-update/"
+    publisher: "OpenAI"
+  - title: "OpenAI mandates safety cases for inference research after Hugging Face incident"
+    url: "https://www.reuters.com/technology/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/"
+    publisher: "Reuters"
 draft: false
 ---
 OpenAI has introduced a new approval requirement for research workloads that use model inference. Every such research job must now be covered by an approved safety case before it can run.
@@ -80,10 +87,5 @@ No. OpenAI's disclosure describes monitoring and control failures, internal inve
 But it does show that even the developer of a powerful agent system may need to stop research while it checks whether its safeguards are adequate.
 
 That is a useful lesson for the entire industry. The ability to run more agents is not the same as the ability to govern more agents.
-
-**Sources and evidence**
-
-- OpenAI, *An update on OpenAI's approach to safety cases*, December 22, 2026: https://openai.com/index/openai-safety-cases-update/
-- Reuters, *OpenAI mandates safety cases for inference research after Hugging Face incident*, December 22, 2026: https://www.reuters.com/technology/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/
 
 Figures on agent counts, pauses and monitoring failures are OpenAI's own disclosures. The article does not treat a paused output as proof of malicious behaviour or a successful attack.

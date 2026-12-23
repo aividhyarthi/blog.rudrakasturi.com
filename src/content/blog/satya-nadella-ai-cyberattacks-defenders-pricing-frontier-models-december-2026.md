@@ -5,6 +5,16 @@ date: 2026-12-23T13:50:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Microsoft", "Satya Nadella", "Cybersecurity", "AI Agents", "AI Safety", "Enterprise AI"]
 tldr: "Satya Nadella says AI is helping attackers identify vulnerabilities faster and argues that security teams need early access to advanced models, lower costs and the ability to combine systems from different providers."
+sources:
+  - title: "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences"
+    url: "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/"
+    publisher: "Reuters"
+  - title: "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense"
+    url: "https://apnews.com/article/44c3bf347f455001c8d15725333e6984"
+    publisher: "Associated Press"
+  - title: "Microsoft CEO warns AI-powered cyberattacks risk imposing a permanent tax on the world"
+    url: "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/"
+    publisher: "Fortune"
 draft: false
 ---
 Microsoft CEO Satya Nadella has issued a warning that goes beyond the usual claim that artificial intelligence will change cybersecurity. His argument is that AI is changing the economics of attacks and defence at the same time.
@@ -76,11 +86,5 @@ The practical conclusion is not that AI can defend every system by itself. Secur
 AI can increase the speed of analysis. It can also increase the speed of attacks. The advantage will depend on how quickly organisations combine automated tools with sound security processes.
 
 Nadella's message is that the AI industry should not sell increasingly powerful tools while leaving defenders to absorb the growing cost of protecting everyone else.
-
-**Sources and evidence**
-
-- Reuters, *Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences*, December 21, 2026: https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/
-- Associated Press, *Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defense*, December 20, 2026: https://apnews.com/article/44c3bf347f455001c8d15725333e6984
-- Fortune, *Microsoft CEO warns AI-powered cyberattacks risk imposing a permanent tax on the world*, December 21, 2026: https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/
 
 Nadella's statements are presented as his assessment and proposals. The article does not claim that AI has made all cyberattacks autonomous or that a multi model defence system is already available.

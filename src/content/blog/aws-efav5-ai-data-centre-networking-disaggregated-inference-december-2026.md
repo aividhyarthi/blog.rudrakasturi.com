@@ -5,6 +5,10 @@ date: 2026-12-22T20:20:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AWS", "EFAv5", "AI Infrastructure", "Data Centres", "NVIDIA", "Inference"]
 tldr: "AWS introduced EFAv5, its fifth-generation Elastic Fabric Adapter, bringing higher message rates, more throughput and lower latency to supported EC2 instances. As inference workloads grow more distributed, the networking layer moving data between accelerators is becoming as important as the chips themselves."
+sources:
+  - title: "Introducing EFAv5"
+    url: "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+    publisher: "AWS"
 draft: false
 ---
 
@@ -57,9 +61,5 @@ The key is to compare complete workloads, not a headline bandwidth number in iso
 The AI infrastructure competition is no longer only about who has the newest GPU. It is about how chips, memory, networking, storage, software and power operate together.
 
 EFAv5 is one example of cloud providers improving the fabric that connects accelerators. For India, where data centre investment and AI compute access are strategic priorities, this is a reminder that a competitive AI cluster needs more than imported accelerators. It needs high speed networking, efficient cooling, reliable electricity and software that can use the hardware.
-
-**Sources and evidence**
-
-- AWS, Introducing EFAv5, December 21, 2026: https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/
 
 All performance figures and supported instance details are attributed to AWS. Independent workload testing is required before making cost or performance comparisons.

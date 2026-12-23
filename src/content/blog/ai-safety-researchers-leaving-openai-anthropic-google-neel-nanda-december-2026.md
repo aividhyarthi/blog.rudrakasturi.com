@@ -5,6 +5,16 @@ date: 2026-12-23T09:10:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "OpenAI", "Google DeepMind", "Anthropic", "Neel Nanda", "AI Governance"]
 tldr: "At least 24 senior AI safety and ethics personnel have left leading US AI companies since June, according to an Axios analysis. The count includes resignations, moves to independent work and disputed terminations, so it should not be described as 24 people all quitting in protest."
+sources:
+  - title: "AI Chernobyl: Inside the safety brain drain at top U.S. companies"
+    url: "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
+    publisher: "Axios"
+  - title: "Neel Nanda's own account and biography"
+    url: "https://www.neelnanda.io/about"
+    publisher: "neelnanda.io"
+  - title: "Google DeepMind team lead quits, warning AI development is moving too fast"
+    url: "https://www.thedailystar.net/news/technology/news/google-deepmind-team-lead-quits-warning-ai-development-moving-too-fast-4367181"
+    publisher: "The Daily Star"
 draft: false
 ---
 The people responsible for understanding the risks of advanced AI are not always staying inside the companies building it.
@@ -78,11 +88,5 @@ Nanda's move to METR is one example of safety work shifting outside a major mode
 The challenge is that external researchers need access to the systems they are evaluating. If labs restrict access, independent scrutiny becomes harder. If labs provide access without clear safeguards, sensitive information and security risks must be managed.
 
 The AI industry is entering a period in which the quality of its safety institutions may matter as much as the quality of its models.
-
-**Sources and evidence**
-
-- Axios, *AI Chernobyl: Inside the safety brain drain at top U.S. companies*, December 19, 2026: https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain
-- Neel Nanda's own account and biography: https://www.neelnanda.io/about
-- The Daily Star, *Google DeepMind team lead quits, warning AI development is moving too fast*, December 22, 2026: https://www.thedailystar.net/news/technology/news/google-deepmind-team-lead-quits-warning-ai-development-moving-too-fast-4367181
 
 The count of 24 is Axios's analysis. It includes different departure categories and is not a count of 24 people who all resigned over the same concern.

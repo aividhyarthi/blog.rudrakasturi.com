@@ -5,6 +5,10 @@ date: 2026-12-22T21:05:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Google", "Antigravity", "AI Agents", "Software Development", "Mobile Apps"]
 tldr: "Google released native Android and iOS apps for Antigravity, its agent-based development environment, letting developers monitor remote coding agents, review changes and respond to requests from their phone."
+sources:
+  - title: "Introducing Antigravity on Android and iOS"
+    url: "https://antigravity.google/blog/antigravity-mobile/"
+    publisher: "Google Antigravity"
 draft: false
 ---
 
@@ -51,9 +55,5 @@ Google says the app is available on Android and iOS in markets where Antigravity
 The mobile app is not simply another way to chat with an AI model. It is a control interface for work that an agent is already performing elsewhere.
 
 As coding agents become more capable, the bottleneck may shift from generating code to supervising, reviewing and approving work. The winning development tools will need to make that supervision visible and reliable.
-
-**Sources and evidence**
-
-- Google Antigravity, Introducing Antigravity on Android and iOS, December 21, 2026: https://antigravity.google/blog/antigravity-mobile/
 
 Feature descriptions and availability are based on Google's announcement. Actual availability can vary by country, account type and plan.

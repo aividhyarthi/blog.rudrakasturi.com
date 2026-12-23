@@ -5,6 +5,13 @@ date: 2026-12-23T11:50:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Israel", "Nebius", "AI Infrastructure", "Nvidia", "AI Compute", "Government AI"]
 tldr: "Israel has signed a six year agreement worth approximately NIS 2.59 billion with Nebius for advanced AI infrastructure services. The programme is intended to provide compute access to academia, public sector organisations and private industry."
+sources:
+  - title: "Israel secures access to advanced AI computing power for academia, the public sector, and industry"
+    url: "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
+    publisher: "Government of Israel"
+  - title: "Israel signs $780 million deal with Nebius for AI computing power"
+    url: "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/"
+    publisher: "Reuters"
 draft: false
 ---
 A government that wants to build an AI economy needs more than model developers and startup funding. It needs access to computing power.
@@ -84,10 +91,5 @@ Electricity grids, roads and telecom networks helped economies scale earlier tec
 Israel's agreement with Nebius shows one way a government can secure access through a strategic service provider rather than relying only on public sector owned facilities.
 
 For India, the lesson is to build a compute access system that connects national infrastructure with actual users. The goal should be to make advanced AI affordable and usable across the economy, not simply to announce a large capacity number.
-
-**Sources and evidence**
-
-- Government of Israel, Prime Minister's Office, National AI Directorate and Finance Ministry, *Israel secures access to advanced AI computing power for academia, the public sector, and industry*, December 22, 2026: https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026
-- Reuters, *Israel signs $780 million deal with Nebius for AI computing power*, December 22, 2026: https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/
 
 Financial values, programme targets and service arrangements are based on the Israeli government's announcement. The article distinguishes planned access from already deployed national capacity.

@@ -5,6 +5,10 @@ date: 2026-12-22T23:05:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Regulation", "United States", "OpenAI", "Meta", "AI Safety", "Frontier Models"]
 tldr: "Major AI companies including OpenAI and Meta are debating mandatory independent frontier model testing, faster incident reporting and government shutdown powers with US lawmakers. None of the proposals discussed is law yet."
+sources:
+  - title: "AI giants seek to shape US rules ahead of Democratic takeover of Congress"
+    url: "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/"
+    publisher: "Reuters"
 draft: false
 ---
 
@@ -69,8 +73,6 @@ The United States is not regulating AI in isolation. Its decisions influence glo
 
 Indian AI companies serving US customers may eventually need to demonstrate model testing, incident response and safety documentation even when they are not based in America.
 
-
-
 ## December 22 update: proposals are becoming more specific
 
 A further Reuters report published on December 22 adds detail to the policy debate. The proposals now include specific reporting windows and different ideas about who should test advanced systems.
@@ -90,11 +92,5 @@ The political setting is also important. Technology companies are trying to shap
 The open weight debate remains unresolved. Meta opposes restrictions that could limit public release of model weights, while some lawmakers argue that models capable of enabling serious harm may need additional safeguards.
 
 For businesses, the practical message is to prepare for more formal evidence of testing, incident handling and control, but not to treat proposed deadlines as current legal obligations.
-
-**Additional source:** Reuters, *AI firms seek to shape US rules before Democrats take control of Congress*, December 22, 2026: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/
-
-**Sources and evidence**
-
-- Reuters, AI giants seek to shape US rules ahead of Democratic takeover of Congress, December 22, 2026: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/
 
 This article reports proposals and policy discussions. It does not describe them as enacted law or imply that all AI companies support the same framework.

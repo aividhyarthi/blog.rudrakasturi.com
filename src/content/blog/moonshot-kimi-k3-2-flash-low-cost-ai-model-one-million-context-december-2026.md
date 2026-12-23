@@ -5,6 +5,16 @@ date: 2026-12-23T12:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Moonshot AI", "Kimi", "China AI", "AI Models", "AI Agents", "Inference Costs"]
 tldr: "Kimi K3.2 Flash is Moonshot AI's lower cost model for everyday work, with a one million token context window and native image and video inputs. Its planned API price is $0.30 per million input tokens and $1.20 per million output tokens."
+sources:
+  - title: "Kimi K3.2 Flash launch information"
+    url: "https://kimi.ai/blog/kimi-k3-2-flash"
+    publisher: "Moonshot AI"
+  - title: "China's Moonshot AI launches cheaper, faster AI model"
+    url: "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869"
+    publisher: "The Wall Street Journal"
+  - title: "Moonshot AI launches Kimi K3.2 Flash with 1M context"
+    url: "https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/"
+    publisher: "TestingCatalog"
 draft: false
 ---
 The AI model race is changing. A company does not always need the largest model to win a business workflow. It needs a model that can complete the task reliably, quickly and at a cost the customer can afford.
@@ -85,11 +95,5 @@ The launch of Kimi K3.2 Flash reflects a wider shift from raw model capability t
 The model that wins a business contract may not be the one with the highest benchmark score. It may be the one that delivers acceptable quality at the lowest total cost, with predictable latency and reliable integration.
 
 The important comparison is not simply Kimi versus another chatbot. It is the cost of completing a real business task across different models.
-
-**Sources and evidence**
-
-- Moonshot AI, Kimi K3.2 Flash launch information: https://kimi.ai/blog/kimi-k3-2-flash
-- The Wall Street Journal, *China's Moonshot AI launches cheaper, faster AI model*, December 22, 2026: https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869
-- TestingCatalog, *Moonshot AI launches Kimi K3.2 Flash with 1M context*, December 22, 2026: https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context/
 
 Feature and pricing details are attributed to Moonshot. The article does not claim independent benchmark validation or that API access and open weights are already generally available.

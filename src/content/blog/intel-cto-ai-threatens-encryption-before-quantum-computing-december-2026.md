@@ -5,6 +5,10 @@ date: 2026-12-23T11:10:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Intel", "Cybersecurity", "Cryptography", "Post Quantum Cryptography", "AI Security", "Encryption"]
 tldr: "Intel CTO Pushkar Ranade argues that advanced AI could accelerate the discovery of weaknesses in current cryptographic systems. His December 14 article is a warning about a possible risk, not proof that AI has broken widely deployed encryption."
+sources:
+  - title: "Recent cryptography developments: Intel's perspective"
+    url: "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
+    publisher: "Intel (Pushkar Ranade)"
 draft: false
 ---
 For years, the cybersecurity industry has prepared for a future in which powerful quantum computers could threaten some of the encryption systems used today. That work has driven the development of post quantum cryptography.
@@ -78,9 +82,5 @@ The industry has traditionally treated AI and cryptography as separate technolog
 If AI makes it easier to discover weaknesses, it can help defenders find and repair them too. The outcome will depend on who has access to the tools, how quickly vulnerabilities are fixed and whether organisations have prepared their systems for cryptographic change.
 
 The sensible response is not panic. It is to map cryptographic dependencies, plan migration and test systems before the pressure becomes urgent.
-
-**Sources and evidence**
-
-- Intel, Pushkar Ranade, *Recent cryptography developments: Intel's perspective*, December 14, 2026: https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html
 
 This article reports Intel's CTO's assessment. It does not claim that AI has broken current encryption or that a practical attack against widely deployed cryptography has been demonstrated.

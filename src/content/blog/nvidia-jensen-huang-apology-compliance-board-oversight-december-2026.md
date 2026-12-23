@@ -5,6 +5,19 @@ date: 2026-12-22T22:05:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["Nvidia", "Jensen Huang", "AI Chips", "Corporate Governance", "Semiconductor Industry"]
 tldr: "Nvidia CEO Jensen Huang apologised to employees in an end-of-year note, saying he let them down, and promised stronger board oversight, compliance controls and security and intelligence leadership as the chipmaker faces a period of scrutiny."
+sources:
+  - title: "Jensen Huang tells employees 'I let you down'"
+    url: "https://abc17news.com/money/cnn-business-consumer/2026/12/21/i-let-you-down-nvidia-ceo-promises-board-and-compliance-oversight/"
+    publisher: "CNN"
+  - title: "Nvidia's Jensen Huang tells employees 'I let you down'"
+    url: "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-tells-employees-i-let-you-down"
+    publisher: "The Straits Times"
+  - title: "Jensen Huang's prepared statement to the US Senate"
+    url: "https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf"
+    publisher: "US Senate testimony, December 10, 2026"
+  - title: "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go"
+    url: "https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7"
+    publisher: "Associated Press"
 draft: false
 ---
 
@@ -47,8 +60,6 @@ The AI industry has spent years discussing model safety. It now needs equally se
 
 The companies supplying the world's AI infrastructure need to demonstrate that they can protect the technology, follow export rules and maintain public trust.
 
-
-
 ## December 23 update: Nvidia wants to track where its chips operate
 
 In a separate interview reported by the Associated Press on December 23, Huang said Nvidia would strengthen its ability to track where its AI chips are being used and reduce the risk of diversion to restricted markets.
@@ -60,13 +71,5 @@ Huang's comments follow scrutiny over reports that advanced chips reached China 
 The interview also touched on succession planning. Huang said he had written a succession plan and shared it with the board and management. He did not name a single successor, preferring to develop a broader group of internal leaders.
 
 The distinction between a promise and an implemented control remains important. Customers and regulators will need evidence of the tracking system's coverage, accuracy, auditability and response when a chip is detected in an unauthorised location.
-
-**Additional source:** Associated Press, *Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go*, December 23, 2026: https://apnews.com/article/ce8712a2732b093281e8a3153bbf3be7
-
-**Sources and evidence**
-
-- CNN, Jensen Huang tells employees 'I let you down', December 21, 2026: https://abc17news.com/money/cnn-business-consumer/2026/12/21/i-let-you-down-nvidia-ceo-promises-board-and-compliance-oversight/
-- The Straits Times, Nvidia's Jensen Huang tells employees 'I let you down', December 22, 2026: https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-tells-employees-i-let-you-down
-- Jensen Huang's prepared statement to the US Senate, December 10, 2026: https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf
 
 This article distinguishes Huang's statements from independently verified corporate changes. The apology is not evidence that all investigations or compliance questions are resolved.

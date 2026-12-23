@@ -5,6 +5,13 @@ date: 2026-12-22T21:35:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["India", "MeitY", "Meta", "WhatsApp", "AI Regulation", "Digital Competition"]
 tldr: "India's IT ministry has summoned Meta officials over reported Facebook and Instagram post removals, according to a Times of India report, alongside a separate government challenge to WhatsApp's restrictions on rival AI assistants."
+sources:
+  - title: "Government summons Meta over takedowns of posts on Facebook and Instagram"
+    url: "https://timesofindia.indiatimes.com/business/india-business/government-summons-meta-over-takedowns-of-posts-on-facebook-instagram/articleshow/136948343.cms"
+    publisher: "Times of India"
+  - title: "Government to question Meta over WhatsApp block on rival AI assistants"
+    url: "https://theprint.in/tech/meta-whatsapp-ai-ban-rival-assistants/3131143/"
+    publisher: "The Print"
 draft: false
 ---
 
@@ -53,10 +60,5 @@ A useful platform dependency scorecard should track:
 The next important evidence will be the ministry's formal communication, Meta's response and any public explanation of the scope of the summons. The WhatsApp AI policy discussion may proceed separately.
 
 India's digital economy needs both platform accountability and room for new AI companies to compete. The challenge is to protect users and lawful moderation while preventing distribution rules from becoming a barrier to innovation.
-
-**Sources and evidence**
-
-- Times of India, Government summons Meta over takedowns of posts on Facebook and Instagram, December 22, 2026: https://timesofindia.indiatimes.com/business/india-business/government-summons-meta-over-takedowns-of-posts-on-facebook-instagram/articleshow/136948343.cms
-- The Print, Government to question Meta over WhatsApp block on rival AI assistants, December 19, 2026: https://theprint.in/tech/meta-whatsapp-ai-ban-rival-assistants/3131143/
 
 The reported summons and planned discussions are attributed to the cited reporting. This article does not imply a regulatory finding against Meta.

@@ -5,6 +5,10 @@ date: 2026-12-22T19:45:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Agents", "AI Safety", "Runtime Supervision", "Research", "Agent Security"]
 tldr: "A December 18 arXiv paper proposes Argus, a runtime supervision framework that pairs a powerful task agent with a smaller supervisor model and deterministic rules, checking each proposed action for risky behaviour and multi-step drift before it executes."
+sources:
+  - title: "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs"
+    url: "https://arxiv.org/abs/2612.30197"
+    publisher: "arXiv (Zhengyang Shan et al.)"
 draft: false
 ---
 
@@ -66,9 +70,5 @@ A supervisor should not be treated as a substitute for least privilege, sandboxi
 Argus is a research proposal and evaluation. Independent replication, testing against adaptive adversaries, integration with real enterprise permission systems and long running deployment evidence will be needed before organisations rely on it for critical operations.
 
 The paper points towards a useful direction: agents may need a separate runtime control plane, not just a better prompt telling them to behave.
-
-**Sources and evidence**
-
-- Zhengyang Shan and coauthors, *Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs*, arXiv:2612.30197, December 18, 2026: https://arxiv.org/abs/2612.30197
 
 All numerical results are attributed to the authors' experiments. Argus is not described as an established commercial product.

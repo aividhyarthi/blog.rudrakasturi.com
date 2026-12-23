@@ -5,6 +5,16 @@ date: 2026-12-23T14:30:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["United States", "AI Regulation", "White House", "AI Governance", "Cybersecurity", "AI Liability"]
 tldr: "A White House task force says existing federal laws already cover many AI related harms and identifies enforcement powers across several agencies. The memo is a legal policy position, not a new AI statute or a blanket ruling on developer liability."
+sources:
+  - title: "White House AI task force says US already has laws to protect Americans"
+    url: "https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/"
+    publisher: "Reuters"
+  - title: "Trump's AI task force maps laws it could use to hold companies accountable for cybercrime"
+    url: "https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020"
+    publisher: "Politico"
+  - title: "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans"
+    url: "https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c"
+    publisher: "Associated Press"
 draft: false
 ---
 The United States may not need to wait for a new artificial intelligence law to investigate some forms of AI related harm.
@@ -76,11 +86,5 @@ Indian companies that develop or deploy AI for US customers may face questions u
 For Indian enterprises, the practical response is to create an AI accountability record before deploying agents in sensitive workflows. It is much harder to reconstruct who authorised an action after an incident than to record it from the start.
 
 The legal debate is moving from whether AI should be regulated to how existing responsibilities apply when software can make decisions and take actions on behalf of people.
-
-**Sources and evidence**
-
-- Reuters, *White House AI task force says US already has laws to protect Americans*, December 22, 2026: https://www.reuters.com/legal/litigation/white-house-ai-task-force-says-us-already-has-laws-protect-americans-2026-12-22/
-- Politico, *Trump's AI task force maps laws it could use to hold companies accountable for cybercrime*, December 22, 2026: https://www.politico.com/news/2026/12/22/trump-ai-task-force-cybercrime-01224020
-- Associated Press, *Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans*, December 22, 2026: https://apnews.com/article/6c095e3a3ca9e7fe69ff90e9dbfdde0c
 
 This article summarises a policy memorandum and reporting about it. It does not provide legal advice or claim that the memo itself changes the law.

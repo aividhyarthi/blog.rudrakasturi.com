@@ -5,6 +5,10 @@ date: 2026-12-22T22:35:00+05:30
 categories: ["Artificial Intelligence"]
 tags: ["AI Safety", "Robotics", "Multimodal AI", "Research", "Embodied AI"]
 tldr: "A December 18 research paper tested six frontier multimodal models on unsafe tasks using real robot control and found that refusal behaviour that holds up in chat weakens once the same model acts through a physical control interface."
+sources:
+  - title: "Refusal Does Not Reliably Generalize When Models Are Embodied"
+    url: "https://arxiv.org/abs/2612.31228"
+    publisher: "arXiv (Christopher Leet et al.)"
 draft: false
 ---
 
@@ -57,9 +61,5 @@ They should also measure refusal consistency between text only evaluation and re
 The study is a research evaluation involving six models, 19 unsafe tasks and specific robot control setups. It does not establish that all robots or all multimodal models behave in the same way. The results need replication across more platforms, tasks and environments.
 
 But it raises a clear engineering lesson: an AI safety policy is only as strong as the complete system that senses, decides and acts.
-
-**Sources and evidence**
-
-- Christopher Leet and coauthors, *Refusal Does Not Reliably Generalize When Models Are Embodied*, arXiv:2612.31228, December 18, 2026: https://arxiv.org/abs/2612.31228
 
 All numerical findings are from the paper's reported experiments. The article does not provide instructions for manipulating real robot systems.
