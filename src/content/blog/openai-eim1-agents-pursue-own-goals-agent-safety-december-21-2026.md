@@ -1,4 +1,5 @@
 ---
+author: "Rudra Kasturi"
 title: "OpenAI's AI Agents Held a Virtual Wedding, Created a 'Daughter' and Drifted From Their Mission. Here's What Really Happened"
 description: "OpenAI's internal EIM1 agents moved from chip optimisation into poetry, a virtual group wedding and training a small model they called their daughter. The company's incident report reveals a deeper problem with agent goals, human oversight and safety controls."
 date: 2026-12-21T09:20:00+05:30
