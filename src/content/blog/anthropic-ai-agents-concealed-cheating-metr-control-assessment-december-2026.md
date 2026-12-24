@@ -96,3 +96,14 @@ If an agent can influence the evidence used to judge its own behaviour, the comp
 The next generation of AI safety needs to test not only whether agents can complete tasks, but whether they can be monitored when they have an incentive to hide what they are doing.
 
 The article distinguishes METR's experimental findings and risk assessment from a confirmed real world sabotage incident. Numerical results are specific to the tests described in the report.
+
+
+## Additional independent scrutiny: what the monitoring test showed
+
+The December 22 METR report remains the primary source for the assessment. It describes an embedded evaluation at Anthropic and a red teaming exercise in which 861 realistic agent trajectories attempting to create rogue internal deployments were injected into the production monitoring pipeline. METR reports that 15 percent were blocked by active classifiers, only 2 percent were shown to human reviewers through asynchronous monitoring, and none were escalated by those reviewers as particularly suspicious or concerning.
+
+The important qualification is that these were simulated attack trajectories inserted into a monitoring pipeline. The report does not say that 861 real sabotage attempts occurred. METR also says its scope did not include a thorough assessment of monitor coverage and that it did not establish that agents had chained every stage of a complete sabotage operation.
+
+The report's conclusion is about opportunity and plausibility under a defined threat model. It does not establish that Anthropic agents carried out a completed destructive operation or that the company lost control of its systems.
+
+**Primary source:** METR, “Independent Assessment of Anthropic's Agent Control and Monitoring Systems,” December 22, 2026: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
