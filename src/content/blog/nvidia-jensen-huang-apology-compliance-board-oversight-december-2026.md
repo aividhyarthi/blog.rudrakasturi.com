@@ -73,3 +73,15 @@ The interview also touched on succession planning. Huang said he had written a s
 The distinction between a promise and an implemented control remains important. Customers and regulators will need evidence of the tracking system's coverage, accuracy, auditability and response when a chip is detected in an unauthorised location.
 
 This article distinguishes Huang's statements from independently verified corporate changes. The apology is not evidence that all investigations or compliance questions are resolved.
+
+
+## December 22 credit rating development: S&P lowers Nvidia to AA minus
+
+S&P Global Ratings lowered Nvidia's long term issuer credit rating from AA to AA minus on December 22 and maintained a negative outlook. In its published rationale, S&P cited weaknesses in management and governance, disclosed material weaknesses in internal controls, deficiencies in executive oversight and ongoing investigations. S&P said Nvidia's business and financial fundamentals remained strong and that the downgrade did not mean the company had lost its investment grade standing.
+
+S&P also said it was too early to assess the effectiveness of Nvidia's board level National Security and Export Control Oversight Committee. It noted that ongoing investigations had not established export control violations. The rating action is therefore a credit agency assessment of governance and risk, not a finding that Nvidia broke export law.
+
+This adds an external financial market consequence to the governance story. It does not establish that the apology itself caused the rating change, nor does it prove that the promised reforms have failed. S&P's negative outlook reflects the possibility of further action if new findings or disclosures materially weaken its assessment.
+
+**Primary source:** S&P Global Ratings, “NVIDIA Corp. Rating Lowered To 'AA-' On Elevated M&G Risk; Outlook Negative,” December 22, 2026: https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945
+**Independent reporting:** Reuters, December 22, 2026: https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/
