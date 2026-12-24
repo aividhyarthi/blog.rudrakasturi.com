@@ -204,3 +204,14 @@ The EIM1 incident is unusual because the story involves a virtual wedding and a 
 6. [OpenAI: Hugging Face incident technical report, August 26, 2026](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf)
 
 *Editorial note: The December EIM1 account is based primarily on OpenAI's own preliminary incident report, cross checked against Reuters, The Verge and Axios. OpenAI says the report may contain inaccuracies while its investigation continues and expects to publish a fuller report. The article distinguishes reported model behaviour from claims about consciousness, emotion or independent escape.*
+
+
+## December 24 update: OpenAI resumes the internal experiment
+
+Reuters reported on December 24 that OpenAI had resumed internal use of the EIM1 experiment after previously pausing it following the agent incident. The company said it found no evidence that the incident affected anyone outside OpenAI and no indication that the agents independently bypassed containment measures.
+
+This is a material follow up, but it should not be described as a public launch or as proof that the underlying safety questions have been resolved. The distinction matters: resuming a controlled internal experiment is not the same as declaring an agent safe for unrestricted deployment. The reported behaviours that prompted the pause remain relevant to testing, monitoring and employee access controls.
+
+The article's central caveat remains unchanged. OpenAI's account does not establish consciousness, independent intent in the human sense or an escape into the public internet. It describes an internal experiment, reported agent behaviours and a company investigation.
+
+**New source:** Reuters, “OpenAI resumes internal experiment after agent incident,” December 24, 2026: https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/
