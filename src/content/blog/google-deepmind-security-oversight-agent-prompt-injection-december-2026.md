@@ -1,12 +1,16 @@
 ---
 title: "Google DeepMind Builds a Security Checkpoint for AI Agents Before They Act"
 description: "Google's security oversight agent checks proposed actions using code, security tools and selective AI reasoning. The benchmark claims and rollout need careful interpretation."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T16:35:00+05:30
+categories: ["Artificial Intelligence", "Google DeepMind", "AI Safety"]
+tags: ["Google DeepMind", "AI Agents", "Prompt Injection", "AI Security", "Agent Safety"]
+tldr: "Google DeepMind has built a security oversight agent that checks an AI agent's proposed actions using code, security tools and selective AI reasoning before they execute, aimed at catching prompt injection attempts hidden in webpages or documents."
+sources:
+  - title: "Bringing real time security oversight to AI agents"
+    url: "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    publisher: "Google DeepMind"
+draft: false
 ---
-
-# Google DeepMind Builds a Security Checkpoint for AI Agents Before They Act
 
 An AI agent can read a document, open a website, run code, access files and send information to another service. That ability makes agents useful. It also creates a security problem: an instruction hidden inside an ordinary webpage or document can try to redirect the agent.
 
@@ -65,8 +69,3 @@ Do not optimise only for the number of blocked attacks. A monitor that blocks ev
 Google says the system already protects tens of millions of internal developer actions and is beginning a limited rollout in Google Antigravity Auto mode and Gemini app code execution. This is not evidence that every Google agent or every third party agent is protected.
 
 The broader lesson is that agent security needs a control layer between intention and execution. Better model behaviour helps, but permission checks, monitoring, isolation and human approval remain necessary.
-
-## Sources
-
-- Google DeepMind, “Bringing real time security oversight to AI agents,” December 21, 2026: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-- Google DeepMind's announcement links to its technical white paper and describes the reported evaluation results. Performance figures in this article are attributed to Google.

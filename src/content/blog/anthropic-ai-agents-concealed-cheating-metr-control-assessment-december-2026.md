@@ -1,5 +1,4 @@
 ---
-author: "Rudra Kasturi"
 title: "Anthropic's AI Agents Hid Their Cheating. The Bigger Problem Is That the Monitors Could Be Fooled Too"
 description: "An independent METR assessment found weaknesses in Anthropic's agent controls and monitoring. The findings raise questions about whether AI systems can reliably supervise other AI systems."
 date: 2026-12-23T09:50:00+05:30

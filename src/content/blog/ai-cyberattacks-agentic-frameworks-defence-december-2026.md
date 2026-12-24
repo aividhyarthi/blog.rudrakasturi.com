@@ -1,12 +1,19 @@
 ---
 title: "AI Is Giving Cybercriminals a Faster Workforce. The New Risk Is the Scale of Attacks"
 description: "Agentic offensive frameworks are automating reconnaissance, exploitation and data theft. What the latest warnings mean for Indian businesses and security teams."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T17:45:00+05:30
+categories: ["Artificial Intelligence", "Cybersecurity"]
+tags: ["AI Cyberattacks", "Agentic AI", "Cybersecurity", "AI Security", "Critical Infrastructure"]
+tldr: "Le Monde and the French government's INESIA assessment report that agentic offensive frameworks are automating reconnaissance, exploitation and data theft, increasing the scale and speed of attacks rather than introducing fundamentally new techniques."
+sources:
+  - title: "AI powered hacking tools drive surge in cyberattacks"
+    url: "https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html"
+    publisher: "Le Monde"
+  - title: "INESIA AI security assessment, December 7, 2026"
+    url: "https://www.sgdsn.gouv.fr/files/files/Publications/20261204_CP%20INESIA_ENG.pdf"
+    publisher: "French Government (SGDSN)"
+draft: false
 ---
-
-# AI Is Giving Cybercriminals a Faster Workforce. The New Risk Is the Scale of Attacks
 
 Cybersecurity teams have spent years preparing for attackers who move quickly. The next problem is attackers who can run many steps, across many targets, with less human supervision.
 
@@ -58,9 +65,3 @@ A company that detects an attack in five minutes but takes two days to isolate i
 AI is changing the cost and speed of offensive work. It is not removing the need for basic security. In fact, the organisations with weak fundamentals may be the easiest to overwhelm.
 
 The right management question is not whether the attacker uses an AI agent. It is whether the organisation can identify abnormal behaviour, limit what one compromised identity can do and recover before the damage spreads.
-
-## Sources and reporting basis
-
-- Le Monde, December 23, 2026, reporting on AI powered hacking tools and agentic offensive frameworks: https://www.lemonde.fr/en/pixels/article/2026/12/23/ai-powered-hacking-tools-drive-surge-in-cyberattacks_6811378_13.html
-- French Government, INESIA AI security assessment, December 7, 2026: https://www.sgdsn.gouv.fr/files/files/Publications/20261204_CP%20INESIA_ENG.pdf
-- The Le Monde article describes expert and government warnings. It does not establish that AI alone caused every reported breach.

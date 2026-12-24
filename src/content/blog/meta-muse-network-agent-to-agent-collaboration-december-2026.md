@@ -1,12 +1,19 @@
 ---
 title: "Meta's Muse Agents Can Now Coordinate With Other People's Agents. Who Controls What They Share?"
 description: "Muse Network lets personal AI agents coordinate plans and tasks through encrypted channels. The key questions are consent, data boundaries and human oversight."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T18:20:00+05:30
+categories: ["Artificial Intelligence", "Meta", "AI Agents"]
+tags: ["Meta", "Muse", "AI Agents", "Agent-to-Agent Collaboration", "Privacy"]
+tldr: "Meta's Muse Network lets personal AI agents coordinate plans and tasks with other people's agents through encrypted channels, raising questions about consent, data boundaries and human oversight that remain largely dependent on Meta's own stated safeguards."
+sources:
+  - title: "Muse Network: Connect Your Muses and Get More Done Together"
+    url: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    publisher: "Meta"
+  - title: "Muse Is Now Available in India"
+    url: "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+    publisher: "Meta"
+draft: false
 ---
-
-# Meta's Muse Agents Can Now Coordinate With Other People's Agents. Who Controls What They Share?
 
 A personal AI assistant usually works for one person. Meta wants those assistants to coordinate with one another.
 
@@ -61,9 +68,3 @@ Businesses should add role based access, retention rules and audit logs before a
 Agent to agent communication could reduce routine coordination, but it also creates a new kind of data sharing. The quality of the experience will depend less on how clever the agents sound and more on whether they respect boundaries consistently.
 
 The important question is not whether two agents can talk. It is whether their owners remain in control of what gets shared.
-
-## Sources
-
-- Meta, “Muse Network: Connect Your Muses and Get More Done Together,” December 21, 2026: https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
-- Meta, “Muse Is Now Available in India,” December 15, 2026: https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/
-- Privacy and security capabilities described here are Meta's statements, not an independent security audit.

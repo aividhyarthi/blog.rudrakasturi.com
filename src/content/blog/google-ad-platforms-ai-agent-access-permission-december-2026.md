@@ -1,12 +1,16 @@
 ---
 title: "Google Is Tightening AI Agent Access to Its Advertising Platforms. Marketers Need to Check Their Automations"
 description: "Google's advertising platform teams have told customers that AI agents and agentic browsers need permission for covered web interfaces. Approved APIs remain the intended route."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T17:10:00+05:30
+categories: ["AEO", "Google Ads", "AI Agents"]
+tags: ["Google Ads", "Display & Video 360", "AI Agents", "Agentic Browsers", "Marketing Automation"]
+tldr: "Google's advertising platform teams have told customers that AI agents and agentic browsers need permission to access covered web interfaces such as Display & Video 360, with approved APIs remaining the intended route for automation."
+sources:
+  - title: "Google To Require Permission For AI Agents In Display & Video 360"
+    url: "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/"
+    publisher: "Search Engine Journal"
+draft: false
 ---
-
-# Google Is Tightening AI Agent Access to Its Advertising Platforms. Marketers Need to Check Their Automations
 
 Marketing teams are beginning to use AI agents to inspect campaign performance, collect reports and make changes inside advertising accounts. Google is drawing a clearer boundary around how those agents can interact with its advertising products.
 
@@ -62,8 +66,3 @@ The objective is not to stop automation. It is to move automation into an audita
 ## What remains to be confirmed
 
 The reporting is based on customer communications and Google's existing platform policy language. Teams should check the latest official terms and direct notices in their own accounts before changing production workflows. The exact enforcement date and product specific exceptions should be confirmed from the relevant Google documentation.
-
-## Sources
-
-- Search Engine Journal, “Google To Require Permission For AI Agents In Display & Video 360,” December 23, 2026: https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/
-- The report reproduces customer communications from Google's product teams and notes that policy pages had not yet been updated at the time of publication.

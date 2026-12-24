@@ -1,12 +1,19 @@
 ---
 title: "Anthropic Rewrites Claude's Constitution for a World of AI Agents Working Together"
 description: "Anthropic's updated Claude Constitution adds explicit guidance for autonomous multi agent collaboration, reporting misconduct and seeking human approval."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T16:00:00+05:30
+categories: ["Artificial Intelligence", "Anthropic"]
+tags: ["Anthropic", "Claude", "AI Agents", "AI Safety", "Multi-Agent Systems"]
+tldr: "Anthropic has updated Claude's Constitution with explicit guidance for autonomous multi-agent collaboration, covering when Claude should trust another agent's instructions, report misconduct, or stop and seek human approval."
+sources:
+  - title: "Updating Claude's constitution"
+    url: "https://www.anthropic.com/news/updating-claudes-constitution"
+    publisher: "Anthropic"
+  - title: "Claude Constitution v2, December 2026"
+    url: "https://assets.claude.com/1babb3dbc132ac08c8de98faee626c819267b69c.pdf"
+    publisher: "Anthropic"
+draft: false
 ---
-
-# Anthropic Rewrites Claude's Constitution for a World of AI Agents Working Together
 
 When an AI assistant works alone, its behaviour is mostly judged through its conversation with a user. When it works with many other agents, the questions become more complicated. Should it trust another agent's instructions? What should it do if a colleague agent proposes an improper action? When should it stop and ask a human?
 
@@ -61,9 +68,3 @@ A system that reports every minor disagreement will overwhelm people. A system t
 Anthropic's constitution is a statement of intended behaviour and a training reference. It is not an independent certification that Claude will always behave accordingly. The company says the updated document is released under a Creative Commons CC0 1.0 licence, so others can reuse it.
 
 The larger signal is that agent collaboration is becoming important enough for AI developers to define explicit norms for how agents should work with, question and report on one another.
-
-## Sources
-
-- Anthropic, “Updating Claude's constitution,” December 21, 2026: https://www.anthropic.com/news/updating-claudes-constitution
-- Claude Constitution v2, December 2026: https://assets.claude.com/1babb3dbc132ac08c8de98faee626c819267b69c.pdf
-- The descriptions of intended behaviour above reflect Anthropic's published guidance, not an independent test of model compliance.

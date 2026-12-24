@@ -1,12 +1,19 @@
 ---
 title: "Google Creative Lab's GemJam Gives AI Agents Skills for Music, MIDI and Browser Audio"
 description: "GemJam packages reusable open source skills for musical reasoning and browser audio. It is a developer toolkit, not a finished consumer music product."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T21:15:00+05:30
+categories: ["Artificial Intelligence", "Google", "Developer Tools"]
+tags: ["Google Creative Lab", "GemJam", "AI Agents", "Music Technology", "Open Source"]
+tldr: "Google Creative Lab's GemJam packages reusable open source skills that give AI agents musical reasoning, MIDI handling and browser audio control, positioned explicitly as a developer toolkit rather than a finished consumer music product."
+sources:
+  - title: "Google Creative Lab, Agent Skills repository"
+    url: "https://github.com/googlecreativelab/agent-skills"
+    publisher: "GitHub (Google Creative Lab)"
+  - title: "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio"
+    url: "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+    publisher: "The Decoder"
+draft: false
 ---
-
-# Google Creative Lab's GemJam Gives AI Agents Skills for Music, MIDI and Browser Audio
 
 AI agents are becoming better at writing code, but a coding agent does not automatically understand music theory, musical notation or how to control sound in a browser. Google Creative Lab's GemJam project tries to give agents a more structured starting point.
 
@@ -49,9 +56,3 @@ For developers, the opportunity is to build small applications around a speciali
 ## How to evaluate a creative agent
 
 Measure task completion, musical correctness, response latency, user correction rate and rights compliance. A demo that produces an impressive sound once is not enough. A teaching tool must give accurate feedback repeatedly, and a production tool must behave predictably across different browsers and devices.
-
-## Sources
-
-- Google Creative Lab, Agent Skills repository: https://github.com/googlecreativelab/agent-skills
-- The Decoder, December 23, 2026, reporting on GemJam and its sample applications: https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/
-- The repository states that it is not an officially supported Google product.

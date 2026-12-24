@@ -1,12 +1,16 @@
 ---
 title: "OpenAI Shows How AI Could Build Editable Animated Worlds, Not Just Generate Video"
 description: "OpenAI's Animating Worlds preview describes GPT-Ada using code and professional 3D tools to create editable characters, environments and camera movements."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T20:05:00+05:30
+categories: ["Artificial Intelligence", "OpenAI", "AI Models"]
+tags: ["OpenAI", "GPT-Ada", "AI Animation", "3D Design", "AI Video"]
+tldr: "OpenAI's Animating Worlds preview shows GPT-Ada using code and professional 3D tools to build editable animated characters, environments and camera movements, a limited preview for selected partners rather than a public product launch."
+sources:
+  - title: "Animating worlds"
+    url: "https://openai.com/index/animating-worlds/"
+    publisher: "OpenAI"
+draft: false
 ---
-
-# OpenAI Shows How AI Could Build Editable Animated Worlds, Not Just Generate Video
 
 Most AI video tools are judged by the clip they produce. OpenAI is showing a different direction: models that help build the underlying world, where artists can change characters, lighting, camera movement and timing separately.
 
@@ -49,8 +53,3 @@ Studios should test whether the tool saves production hours, preserves artistic 
 Track time spent creating a first scene, number of revision cycles, proportion of generated assets accepted by artists, rework hours and cost per approved shot. Also measure whether the workflow reduces the time to produce a playable prototype.
 
 The central metric is not how quickly AI makes a clip. It is how much professional work remains after the clip is generated.
-
-## Sources
-
-- OpenAI, “Animating worlds,” December 23, 2026: https://openai.com/index/animating-worlds/
-- OpenAI describes this as a preview for selected companies and research organisations. Availability and capabilities should not be represented as a public product launch.

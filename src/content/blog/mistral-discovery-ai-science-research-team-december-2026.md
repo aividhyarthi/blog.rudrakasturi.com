@@ -1,12 +1,16 @@
 ---
 title: "Mistral Creates a Science Research Team. Can Smaller AI Models Become Useful Lab Instruments?"
 description: "Mistral Discovery brings scientists, AI researchers and engineers together to build AI tools for physics, materials and scientific reasoning. Its claims need independent validation."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T18:55:00+05:30
+categories: ["Artificial Intelligence", "Mistral AI", "AI Research"]
+tags: ["Mistral AI", "Mistral Discovery", "AI Research", "Scientific Computing", "AI Models"]
+tldr: "Mistral has launched Mistral Discovery, bringing scientists, AI researchers and engineers together to build AI tools for physics, materials science and scientific reasoning, with the company's performance claims still needing independent validation."
+sources:
+  - title: "Mistral Discovery: Frontier AI in the hands of scientists"
+    url: "https://mistral.ai/news/mistral-discovery/"
+    publisher: "Mistral AI"
+draft: false
 ---
-
-# Mistral Creates a Science Research Team. Can Smaller AI Models Become Useful Lab Instruments?
 
 The next competition in AI may not be decided only by who builds the largest chatbot. It may also be decided by who helps scientists run better simulations, test hypotheses and work with complex data at a lower cost.
 
@@ -57,8 +61,3 @@ A model that produces hundreds of plausible suggestions but none that can be rep
 Mistral Discovery is a new research initiative, not evidence that AI has independently solved major scientific problems. The team's public examples and benchmark claims need independent replication and practical validation.
 
 The more important development is institutional: an AI company is building a dedicated group to connect model development with scientific research and physical simulation.
-
-## Sources
-
-- Mistral, “Mistral Discovery: Frontier AI in the hands of scientists,” December 22, 2026: https://mistral.ai/news/mistral-discovery/
-- Mistral's article links to the relevant preprints and partner work. Performance claims are attributed to the company unless independently established by the cited research.

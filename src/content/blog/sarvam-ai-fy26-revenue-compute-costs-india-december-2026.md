@@ -1,12 +1,19 @@
 ---
 title: "Sarvam AI's Revenue Grew 30 Times, but Its Loss Reached ₹366 Crore. India's AI Economics Are Coming Into Focus"
 description: "Sarvam AI's FY26 financials show rapid revenue growth alongside rising losses and compute costs. The numbers reveal the economics of building frontier AI in India."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T21:50:00+05:30
+categories: ["Artificial Intelligence", "India", "Business"]
+tags: ["Sarvam AI", "India AI", "AI Economics", "Compute Costs", "Startup Funding"]
+tldr: "Sarvam AI's FY26 financials show revenue growing 30-fold to approximately Rs 45 crore while losses widened to Rs 366 crore, driven largely by compute costs, a concrete look at the economics of building frontier AI in India."
+sources:
+  - title: "Sarvam AI's revenue jumps 30-fold to Rs 45 cr in FY26, loss widens to Rs 366 cr"
+    url: "https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-revenue-jumps-30-fold-to-rs-45-cr-in-fy26-loss-widens-to-rs-366-cr/articleshow/136991411.cms"
+    publisher: "The Times of India"
+  - title: "Sarvam AI's FY26 growth comes with a steep compute bill"
+    url: "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill"
+    publisher: "YourStory"
+draft: false
 ---
-
-# Sarvam AI's Revenue Grew 30 Times, but Its Loss Reached ₹366 Crore. India's AI Economics Are Coming Into Focus
 
 India wants to build its own AI models, infrastructure and applications. But the difficult question is not only whether Indian companies can build capable models. It is whether they can afford to train, serve and improve them while generating enough revenue to sustain the business.
 
@@ -59,9 +66,3 @@ For customers, the question is whether a domestic AI product solves a real probl
 Sarvam's reported revenue growth is a meaningful signal that Indian AI businesses are moving beyond prototypes. Its reported losses show that the economics remain demanding. Neither number alone tells us whether the company will succeed.
 
 The larger test for India's AI ecosystem is whether companies can turn infrastructure, research and language capability into products that customers pay for repeatedly.
-
-## Sources
-
-- The Times of India, Sarvam AI FY26 financial results, December 24, 2026: https://timesofindia.indiatimes.com/business/india-business/sarvam-ais-revenue-jumps-30-fold-to-rs-45-cr-in-fy26-loss-widens-to-rs-366-cr/articleshow/136991411.cms
-- YourStory, “Sarvam AI's FY26 growth comes with a steep compute bill,” December 23, 2026: https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill
-- Figures are reported from company financial statements and media coverage. Revenue, total income, other income, compute support and net loss are distinct measures.

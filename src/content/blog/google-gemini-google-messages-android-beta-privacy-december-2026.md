@@ -1,12 +1,16 @@
 ---
 title: "Gemini Can Now Search Your Google Messages. The Convenience Comes With a Privacy Decision"
 description: "Google's Android beta connects Gemini to Google Messages for search, summaries and replies. The feature is limited by device, account, language and geography."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T20:40:00+05:30
+categories: ["Artificial Intelligence", "Google Gemini", "Privacy"]
+tags: ["Google Gemini", "Google Messages", "Android", "Privacy", "AI Assistants"]
+tldr: "Google's Android beta connects Gemini to Google Messages for search, summaries and replies, a feature limited by device, account, language and geography that trades convenience for a real privacy decision about message access."
+sources:
+  - title: "Manage messages and get personalized answers from Google Messages in Android beta"
+    url: "https://support.google.com/gemini/answer/19072376"
+    publisher: "Google Gemini Apps Help"
+draft: false
 ---
-
-# Gemini Can Now Search Your Google Messages. The Convenience Comes With a Privacy Decision
 
 A useful personal assistant needs context. It is difficult to ask an AI to remind you what a friend said about a trip if the assistant cannot access the conversation.
 
@@ -60,8 +64,3 @@ For organisations, personal messaging integrations should not be confused with a
 The value of a personal AI assistant increasingly depends on the context it can retrieve. Search, email, calendars and messages are becoming connected sources. The benefit is less manual searching. The risk is that users may not always realise how much personal context they have made available.
 
 The right approach is to make each connection deliberate, visible and reversible.
-
-## Sources
-
-- Google Gemini Apps Help, “Manage messages and get personalized answers from Google Messages in Android beta”: https://support.google.com/gemini/answer/19072376
-- Google documents the eligibility and availability restrictions. Check the live help page before publication because beta access can change.

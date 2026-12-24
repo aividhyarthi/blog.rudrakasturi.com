@@ -1,12 +1,22 @@
 ---
 title: "Mistral Voxtral 3.1 Targets Multilingual Voice Work. The Bigger Opportunity Is Real Time Agents"
 description: "Mistral's Voxtral 3.1 public preview adds transcription, real time speech recognition and text to speech models, with developer pricing and language coverage."
-author: "Rudra Kasturi"
-date: "2026-12-24T08:22:00+05:30"
-draft: true
+date: 2026-12-24T19:30:00+05:30
+categories: ["Artificial Intelligence", "Mistral AI", "AI Models"]
+tags: ["Mistral AI", "Voxtral", "Voice AI", "AI Agents", "Speech Recognition"]
+tldr: "Mistral's Voxtral 3.1 public preview adds transcription, real-time speech recognition and text-to-speech models with multilingual coverage, positioned as groundwork for real-time voice agents rather than a transcription tool alone."
+sources:
+  - title: "Voxtral 3.1 release notes, December 21, 2026"
+    url: "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/"
+    publisher: "Mistral AI documentation"
+  - title: "Voxtral 3 and Voice Agent SDK"
+    url: "https://mistral.ai/news/voxtral-3/"
+    publisher: "Mistral AI"
+  - title: "Mistral Voice documentation"
+    url: "https://docs.mistral.ai/studio/audio"
+    publisher: "Mistral AI documentation"
+draft: false
 ---
-
-# Mistral Voxtral 3.1 Targets Multilingual Voice Work. The Bigger Opportunity Is Real Time Agents
 
 Voice AI is moving beyond speech to text. Businesses increasingly want systems that can listen to a customer, understand the request, retrieve information, take an approved action and speak back without making the caller wait through several disconnected steps.
 
@@ -49,10 +59,3 @@ Good early use cases include meeting transcription, call summaries, multilingual
 Do not begin with payments, medical decisions or other high impact actions without strong identity verification and explicit user confirmation.
 
 A sensible pilot should measure word error rate, speaker attribution accuracy, interruption handling, end to end response latency, task completion and human handoff rate. Cost per minute should be measured alongside the cost of errors and repeat calls.
-
-## Sources
-
-- Mistral documentation, Voxtral 3.1 release notes, December 21, 2026: https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/
-- Mistral, Voxtral 3 and Voice Agent SDK: https://mistral.ai/news/voxtral-3/
-- Mistral Voice documentation: https://docs.mistral.ai/studio/audio
-- Model specifications, language counts and prices in this article are attributed to Mistral.
