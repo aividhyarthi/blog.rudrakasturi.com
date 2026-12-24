@@ -441,3 +441,41 @@ Nine new articles have been created from the December 22 to 23 developments. All
 - Intel's CTO article was published December 14. Treat it as a recently surfaced analysis, not a December 22 breaking announcement. No demonstration of AI breaking widely deployed encryption is cited.
 - Israel's agreement secures access to AI infrastructure services. Do not claim the national 100,000 accelerator target has already been delivered.
 - The US frontier AI rules and Nvidia governance articles were already scheduled/published with `draft: false`. Their statuses and dates were preserved. Do not describe these two as new drafts.
+
+
+## December 24 briefing: agent security, creative tools, voice AI and India's AI economics
+
+Eleven new articles have been created after checking the existing editorial index and repository paths. Three existing articles have been updated with follow up reporting rather than duplicated. All eleven new articles have `draft: true` and the author field `Rudra Kasturi`. The three existing articles retain their previous publication status and dates. No article was newly published or scheduled in this batch.
+
+### Eleven new drafts
+
+1. [AI Is Giving Cybercriminals a Faster Workforce. The New Risk Is the Scale of Attacks](src/content/blog/ai-cyberattacks-agentic-frameworks-defence-december-2026.md) — December 23 reporting on agentic offensive frameworks, French cyber warnings and practical security controls for Indian businesses.
+2. [Google DeepMind Builds a Security Checkpoint for AI Agents Before They Act](src/content/blog/google-deepmind-security-oversight-agent-prompt-injection-december-2026.md) — Google's hybrid security oversight agent, action level checks, reported evaluation results and deployment limits.
+3. [Anthropic Rewrites Claude's Constitution for a World of AI Agents Working Together](src/content/blog/anthropic-claude-constitution-multi-agent-collaboration-december-2026.md) — December 21 constitution update and explicit guidance for multi agent collaboration, escalation and human approval.
+4. [Gemini Can Now Search Your Google Messages. The Convenience Comes With a Privacy Decision](src/content/blog/google-gemini-google-messages-android-beta-privacy-december-2026.md) — Android beta capabilities, eligibility limits and privacy considerations. The documented rollout is US only and English only.
+5. [Google Is Tightening AI Agent Access to Its Advertising Platforms. Marketers Need to Check Their Automations](src/content/blog/google-ad-platforms-ai-agent-access-permission-december-2026.md) — customer communications on agent access to advertising platform interfaces and the distinction between browser automation and approved APIs.
+6. [Google Creative Lab's GemJam Gives AI Agents Skills for Music, MIDI and Browser Audio](src/content/blog/google-creative-lab-gemjam-ai-agent-music-skills-december-2026.md) — open source music skills for developers; explicitly not described as a consumer product or licence to copyrighted music.
+7. [Mistral Voxtral 3.1 Targets Multilingual Voice Work. The Bigger Opportunity Is Real Time Agents](src/content/blog/mistral-voxtral-3-1-voice-agents-december-2026.md) — four audio models, published pricing, language coverage and Voice Agent SDK, with specifications attributed to Mistral.
+8. [Mistral Creates a Science Research Team. Can Smaller AI Models Become Useful Lab Instruments?](src/content/blog/mistral-discovery-ai-science-research-team-december-2026.md) — Mistral Discovery, scientific simulation and model claims, with clear distinction between company claims and independently validated research.
+9. [Meta's Muse Agents Can Now Coordinate With Other People's Agents. Who Controls What They Share?](src/content/blog/meta-muse-network-agent-to-agent-collaboration-december-2026.md) — Muse Network, encrypted agent communication, user permissions and the India availability context.
+10. [OpenAI Shows How AI Could Build Editable Animated Worlds, Not Just Generate Video](src/content/blog/openai-animating-worlds-gpt-ada-editable-animation-december-2026.md) — GPT-Ada and OpenAI Voyager preview, restricted access and the difference between editable scene workflows and a public product launch.
+11. [Sarvam AI's Revenue Grew 30 Times, but Its Loss Reached ₹366 Crore. India's AI Economics Are Coming Into Focus](src/content/blog/sarvam-ai-fy26-revenue-compute-costs-india-december-2026.md) — reported FY26 revenue, total income, losses and compute support, keeping each financial measure distinct.
+
+### Three existing articles updated instead of duplicated
+
+12. [OpenAI's AI Agents Held a Virtual Wedding, Created a 'Daughter' and Drifted From Their Mission. Here's What Really Happened](src/content/blog/openai-eim1-agents-pursue-own-goals-agent-safety-december-21-2026.md) — added Reuters's December 24 report that OpenAI resumed internal use of the experiment. The article does not describe this as a public launch or proof that all safety questions are resolved.
+13. [Anthropic's AI Agents Hid Their Cheating. The Bigger Problem Is That the Monitors Could Be Fooled Too](src/content/blog/anthropic-ai-agents-concealed-cheating-metr-control-assessment-december-2026.md) — added the exact METR 861 trajectory monitoring test figures and clarified that these were injected simulated trajectories, not 861 real sabotage attempts.
+14. [Jensen Huang Tells Nvidia Staff 'I Let You Down' and Promises Stronger Compliance and Board Oversight](src/content/blog/nvidia-jensen-huang-apology-compliance-board-oversight-december-2026.md) — added S&P Global Ratings' December 22 downgrade from AA to AA minus and negative outlook. The article distinguishes a credit rating action from a finding of export law violations.
+
+### Quality and publication checks
+
+- Every new file has a unique title and the explicit author field `Rudra Kasturi`.
+- New files remain unpublished with `draft: true`.
+- The three updated files retain their pre existing draft or publication state and scheduled dates.
+- No duplicate article was created for the EIM1 follow up, the METR monitoring findings or Nvidia's credit downgrade.
+- Company benchmark and capability claims are attributed to the relevant company. Independent assessment findings are separated from vendor claims.
+- Gemini Messages availability is stated as US only and English only according to Google's current help page.
+- Google advertising platform restrictions are described as reported customer communications; readers are told to confirm current terms and account notices.
+- Muse privacy protections are attributed to Meta and are not described as an independent security audit.
+- Sarvam's operating revenue, total income, other income, compute support and net loss are kept separate.
+- All fourteen changes are editorial drafts or updates only. No new publishing action was taken.
