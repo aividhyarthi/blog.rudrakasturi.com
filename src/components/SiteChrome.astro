@@ -67,6 +67,18 @@ const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0
   <button type="button" class="install-x" aria-label="Close">&times;</button>
 </div>
 
+{HOLIDAY_THEME && (
+  <div class="santa-sheet" id="santa-sheet" hidden role="dialog" aria-label="Season's greetings">
+    <button type="button" class="santa-x" aria-label="Close">&times;</button>
+    <img src="/images/holiday/santa-greeting.png" alt="Santa" width="110" height="175" />
+    <div class="santa-sheet-txt">
+      <strong>Ho ho ho!</strong>
+      <span>Merry Christmas and Happy Holidays from all of us at Rudra Kasturi Inc. 🎄</span>
+    </div>
+    <button type="button" class="btn-pill santa-ok">Thanks, Santa!</button>
+  </div>
+)}
+
 {HOLIDAY_THEME && <div class="snowfall" id="snowfall" aria-hidden="true"></div>}
 
 {PUSH.enabled && PUSH.oneSignalAppId && (
@@ -181,6 +193,20 @@ const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0
     try { await p.Notifications.requestPermission(); } catch {}
     showPush();
   });
+
+  // ---- Santa greeting popup (holiday theme only; once every few days, like the push sheet) ----
+  const santaSheet = document.getElementById('santa-sheet');
+  if (santaSheet && !recent('rk-santa-closed', 3)) {
+    setTimeout(() => {
+      santaSheet.hidden = false;
+      document.dispatchEvent(new CustomEvent('rk:popup-open'));
+    }, 1800);
+  }
+  santaSheet?.querySelectorAll('.santa-x, .santa-ok').forEach((b) => b.addEventListener('click', () => {
+    santaSheet.hidden = true;
+    store.set('rk-santa-closed', String(Date.now()));
+    document.dispatchEvent(new CustomEvent('rk:popup-close'));
+  }));
 
   // ---- Falling stars (holiday theme only, see HOLIDAY_THEME in config.ts) ----
   const snowfall = document.getElementById('snowfall');
