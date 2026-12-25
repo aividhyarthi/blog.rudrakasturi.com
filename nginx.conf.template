@@ -30,6 +30,10 @@ server {
   # so AI crawlers (ChatGPT, Claude, etc.) read them as markdown, not binaries.
   location ~ \.md$ { default_type "text/markdown; charset=utf-8"; }
 
-  location / { try_files $uri $uri/ =404; }
+  # Pages have no explicit cache lifetime, which leaves browsers (and installed PWAs
+  # especially) free to use heuristic caching and show stale HTML after a deploy.
+  # Force revalidation on every request instead; the ETag/Last-Modified below still
+  # make that a cheap 304 when nothing changed.
+  location / { try_files $uri $uri/ =404; add_header Cache-Control "no-cache"; }
   error_page 404 /404.html;
 }
