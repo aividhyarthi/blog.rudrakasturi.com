@@ -15,6 +15,18 @@ export const YEARS = '24+';
 // Switch to false once the season is over — no other code needs to change.
 export const HOLIDAY_THEME = true;
 
+// Bump this (any new string) whenever /logo.png, /icon-192.png, /icon-512.png or
+// /apple-touch-icon.png change. It's appended as a ?v= query to those URLs in the
+// manifest (see src/pages/manifest.webmanifest.ts) and in BaseLayout's <link> tags.
+// Installed Android PWAs only re-check their home-screen icon when the manifest's
+// *text* changes — same-URL icon swaps are invisible to that check, which is why
+// the Christmas icon didn't show up without this. Changing this string is what
+// makes the update (icon, and anything else manifest-driven) reach already-
+// installed apps on its own, no reinstall needed. (iOS "Add to Home Screen" has no
+// such update mechanism at all — that one is a hard platform limitation, not
+// something any site-side fix can reach.)
+export const ASSET_VERSION = 'xmas-2026-12-25';
+
 // Hand-picked articles shown in the homepage "Top Stories" tab (post slugs). There is no
 // pageview data wired into the site, so this is an editorial pick rather than true "most read" —
 // update this list by hand whenever you want different posts to lead. Keep at least 3.

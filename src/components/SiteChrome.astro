@@ -5,16 +5,17 @@
 //  - an "Install the app" bar at the bottom on phones (only when the browser can install the site)
 //  - "Get alerts" push notifications through OneSignal, once PUSH is switched on in config.ts
 import { SECTIONS } from '../lib/posts';
-import { TOOLS, PUSH, NEWSLETTER, utm, HOLIDAY_THEME } from '../config';
+import { TOOLS, PUSH, NEWSLETTER, utm, HOLIDAY_THEME, ASSET_VERSION } from '../config';
 const audit = TOOLS.find((t) => t.name === 'AIPageAudit');
 const path = Astro.url.pathname;
 const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0f9d6b', google: '#ff5a1f', youtube: '#e11d48', forums: '#14213d' };
+const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
 ---
 
 <div class="drawer-scrim" id="drawer-scrim" hidden></div>
 <nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
   <div class="drawer-head">
-    <a href="/" class="brand"><img src="/logo.png" alt="" width="28" height="28" class="brand-mark" loading="lazy" />Rudra Kasturi <em>Inc.</em></a>
+    <a href="/" class="brand"><img src={v('/logo.png')} alt="" width="28" height="28" class="brand-mark" loading="lazy" />Rudra Kasturi <em>Inc.</em></a>
     <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu">&times;</button>
   </div>
   <div class="drawer-welcome">
