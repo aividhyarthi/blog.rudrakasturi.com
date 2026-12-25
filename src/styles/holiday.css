@@ -1,0 +1,68 @@
+/* Seasonal dressing, applied only when HOLIDAY_THEME is on in src/config.ts.
+   Scoped under html.holiday so switching the flag off removes every trace. */
+
+html.holiday .masthead {
+  border-top: 6px solid transparent;
+  border-image: repeating-linear-gradient(-45deg, #c81d25 0 14px, #ffffff 14px 28px, #0b8f4f 28px 42px, #ffffff 42px 56px) 1;
+}
+
+html.holiday .holiday-banner {
+  background: linear-gradient(90deg, #146b43, #0b8f4f 50%, #146b43);
+  color: #fff;
+  text-align: center;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  padding: 7px 14px;
+}
+html.holiday .holiday-banner strong { color: #ffe9a8; }
+
+html.holiday .brand em {
+  background: #c81d25;
+  color: #fff;
+}
+
+html.holiday .btn:not(.btn-ghost):not(.btn-mint) {
+  background: #146b43;
+  border-color: #146b43;
+}
+html.holiday .btn:not(.btn-ghost):not(.btn-mint):hover {
+  background: #0d5433;
+  border-color: #0d5433;
+}
+
+/* Falling stars: a handful of DOM particles injected by SiteChrome's script, purely decorative.
+   Same gentle drift-and-sway motion as a snowfall effect, just with star glyphs instead of flakes. */
+html.holiday .snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  overflow: hidden;
+}
+html.holiday .snowfall span {
+  position: absolute;
+  top: -5vh;
+  color: #ffe9a8;
+  text-shadow: 0 0 4px rgba(255, 233, 168, 0.65), 0 0 2px rgba(255, 255, 255, 0.8);
+  user-select: none;
+  animation-name: rk-snow-fall, rk-snow-sway, rk-star-twinkle;
+  animation-timing-function: linear, ease-in-out, ease-in-out;
+  animation-iteration-count: infinite, infinite, infinite;
+  will-change: transform, opacity;
+}
+@keyframes rk-snow-fall {
+  from { transform: translateY(-5vh); }
+  to { transform: translateY(105vh); }
+}
+@keyframes rk-snow-sway {
+  0%, 100% { margin-left: 0; }
+  50% { margin-left: 24px; }
+}
+@keyframes rk-star-twinkle {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.holiday .snowfall { display: none; }
+}

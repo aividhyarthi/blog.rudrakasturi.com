@@ -1,7 +1,7 @@
 ---
 title: "Things Opens Its Task Manager to ChatGPT and Claude Through MCP"
 description: "The public beta lets AI assistants create and organise tasks through the Model Context Protocol. The two connection methods have different access levels, making permissions an important part of the story."
-date: 2026-12-25T10:20:00+05:30
+date: 2026-12-25T11:10:00+05:30
 categories: ["AI Agents", "Apps", "Productivity"]
 tags: ["MCP", "Things", "Cultured Code", "AI Agents", "Productivity Apps"]
 tldr: "Cultured Code has added public beta MCP support to Things 3.26, letting ChatGPT and Claude create and organise tasks. A local Mac server offers wider access including reading existing lists, while a cloud server offers narrower, create-only access, and AI connections are disabled by default."

@@ -1,5 +1,5 @@
 ---
-import { SITE, COMPANIES, TOOLS, utm } from '../config';
+import { SITE, COMPANIES, TOOLS, utm, HOLIDAY_THEME } from '../config';
 import { SECTIONS } from '../lib/posts';
 import SiteChrome from '../components/SiteChrome.astro';
 import NewsletterPopup from '../components/NewsletterPopup.astro';
@@ -99,7 +99,7 @@ const robots = noindex
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class:list={[{ holiday: HOLIDAY_THEME }]}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -140,10 +140,11 @@ const robots = noindex
   </head>
   <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MK5HNN7X" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    {HOLIDAY_THEME && <p class="holiday-banner">🎄 <strong>Happy Holidays</strong> from Rudra Kasturi Inc. — see you in the new year.</p>}
     <header class="masthead">
       <div class="wrap masthead-in">
         <button type="button" class="burger" data-drawer-open aria-label="Open menu" aria-controls="drawer" aria-expanded="false"><span></span><span></span><span></span></button>
-        <a href="/" class="brand">Rudra Kasturi <em>Inc.</em></a>
+        <a href="/" class="brand"><img src="/logo.png" alt="" width="36" height="36" class="brand-mark" loading="eager" fetchpriority="high" />Rudra Kasturi <em>Inc.</em></a>
         <a href="/work-with-me/" class="m-cta">Work with me</a>
         <nav class="nav" aria-label="Main">
           {SECTIONS.map((sec) => (
@@ -174,7 +175,7 @@ const robots = noindex
     <footer class="footer">
       <div class="wrap footer-grid">
         <div>
-          <p class="brand brand-light">Rudra Kasturi <em>Inc.</em></p>
+          <p class="brand brand-light"><img src="/logo.png" alt="" width="32" height="32" class="brand-mark" loading="lazy" />Rudra Kasturi <em>Inc.</em></p>
           <p class="footer-note">{SITE.tagline}</p>
           <p class="footer-note"><a href={`mailto:${SITE.email}`}>{SITE.email}</a><br /><a href={SITE.linkedin} rel="noopener">LinkedIn</a> · <a href="/rss.xml">RSS</a></p>
         </div>
@@ -291,4 +292,5 @@ const robots = noindex
 <style is:global>
   @import '../styles/global.css';
   @import '../styles/layout-fixes.css';
+  @import '../styles/holiday.css';
 </style>

@@ -2,7 +2,7 @@
 title: "What Is Quantum Physics? How It Could Change Computers, Medicine, Security and Everyday Technology"
 description: "Quantum physics explains how matter and energy behave at the smallest scales. Its principles already underpin technologies such as atomic clocks and MRI, and they are now being used to develop quantum computers, sensors and communication networks."
 author: "rudra-kasturi"
-date: 2026-12-25T12:05:00+05:30
+date: 2026-12-25T14:10:00+05:30
 categories: ["Explainers", "Science", "Technology", "AI"]
 tags: ["Quantum Physics", "Quantum Computing", "National Quantum Mission", "Post-Quantum Cryptography", "Explainer"]
 tldr: "Quantum physics describes how matter and energy behave at atomic scales, through ideas like superposition and entanglement. It already underpins atomic clocks and MRI, and researchers are now building quantum computers, sensors and communication systems with potential uses in medicine, energy, cybersecurity and navigation, though most of this remains research-stage rather than commercial reality."

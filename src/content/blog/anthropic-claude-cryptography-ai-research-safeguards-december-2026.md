@@ -1,7 +1,7 @@
 ---
 title: "Anthropic Tightens Claude Safeguards for Cryptography and AI Research. Where Should the Line Be Drawn?"
 description: "The company says its latest safeguards are intended to prevent powerful models from accelerating work that could weaken internet encryption. The move raises difficult questions about defensive research, access and independent scrutiny."
-date: 2026-12-25T10:55:00+05:30
+date: 2026-12-25T12:10:00+05:30
 categories: ["Anthropic", "AI Safety", "Cybersecurity"]
 tags: ["Anthropic", "Claude", "AI Safety", "Cryptography", "AI Research"]
 tldr: "Anthropic said on December 18 it will expand safeguards on Claude, blocking research on pretraining starting with its next Opus model and adding classifiers that redirect cryptography, number theory and quantum-algorithm queries away from Opus 5.6 and Sonnet 5.6 to earlier models. The company says it is targeting specific high-risk capabilities, not blocking AI research broadly."

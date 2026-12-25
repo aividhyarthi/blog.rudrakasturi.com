@@ -5,7 +5,7 @@
 //  - an "Install the app" bar at the bottom on phones (only when the browser can install the site)
 //  - "Get alerts" push notifications through OneSignal, once PUSH is switched on in config.ts
 import { SECTIONS } from '../lib/posts';
-import { TOOLS, PUSH, NEWSLETTER, utm } from '../config';
+import { TOOLS, PUSH, NEWSLETTER, utm, HOLIDAY_THEME } from '../config';
 const audit = TOOLS.find((t) => t.name === 'AIPageAudit');
 const path = Astro.url.pathname;
 const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0f9d6b', google: '#ff5a1f', youtube: '#e11d48', forums: '#14213d' };
@@ -14,7 +14,7 @@ const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0
 <div class="drawer-scrim" id="drawer-scrim" hidden></div>
 <nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
   <div class="drawer-head">
-    <a href="/" class="brand">Rudra Kasturi <em>Inc.</em></a>
+    <a href="/" class="brand"><img src="/logo.png" alt="" width="28" height="28" class="brand-mark" loading="lazy" />Rudra Kasturi <em>Inc.</em></a>
     <button type="button" class="drawer-close" data-drawer-close aria-label="Close menu">&times;</button>
   </div>
   <div class="drawer-welcome">
@@ -66,6 +66,8 @@ const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0
   <button type="button" class="btn-pill" data-open-install>Get App</button>
   <button type="button" class="install-x" aria-label="Close">&times;</button>
 </div>
+
+{HOLIDAY_THEME && <div class="snowfall" id="snowfall" aria-hidden="true"></div>}
 
 {PUSH.enabled && PUSH.oneSignalAppId && (
   <>
@@ -179,4 +181,25 @@ const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0
     try { await p.Notifications.requestPermission(); } catch {}
     showPush();
   });
+
+  // ---- Falling stars (holiday theme only, see HOLIDAY_THEME in config.ts) ----
+  const snowfall = document.getElementById('snowfall');
+  if (snowfall && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const glyphs = ['✦', '✧', '✶', '*'];
+    const count = matchMedia('(max-width: 760px)').matches ? 16 : 28;
+    for (let i = 0; i < count; i++) {
+      const star = document.createElement('span');
+      star.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+      const size = 10 + Math.random() * 16;
+      const fall = 9 + Math.random() * 10;
+      const sway = 3 + Math.random() * 4;
+      const twinkle = 1.5 + Math.random() * 2.5;
+      star.style.left = `${Math.random() * 100}vw`;
+      star.style.fontSize = `${size}px`;
+      star.style.opacity = `${0.4 + Math.random() * 0.5}`;
+      star.style.animationDuration = `${fall}s, ${sway}s, ${twinkle}s`;
+      star.style.animationDelay = `${-Math.random() * fall}s, ${-Math.random() * sway}s, ${-Math.random() * twinkle}s`;
+      snowfall.appendChild(star);
+    }
+  }
 </script>

@@ -11,6 +11,10 @@ export const SITE = {
 
 export const YEARS = '24+';
 
+// Toggle the Christmas/holiday site theme (snow, festive colours, banner) on or off.
+// Switch to false once the season is over — no other code needs to change.
+export const HOLIDAY_THEME = true;
+
 // Hand-picked articles shown in the homepage "Top Stories" tab (post slugs). There is no
 // pageview data wired into the site, so this is an editorial pick rather than true "most read" —
 // update this list by hand whenever you want different posts to lead. Keep at least 3.

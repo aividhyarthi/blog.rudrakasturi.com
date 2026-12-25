@@ -1,7 +1,7 @@
 ---
 title: "Google Tests AI-Written Advertiser Summaries in AI Overviews. What Changes for Paid Search?"
 description: "The experiment places AI-generated descriptions of businesses above sponsored listings, giving Google a larger role in explaining what an advertiser offers before a user clicks."
-date: 2026-12-25T09:45:00+05:30
+date: 2026-12-25T10:10:00+05:30
 categories: ["Google", "Search", "Advertising", "AEO"]
 tags: ["AI Overviews", "Google Ads", "Paid Search", "AEO", "Search Advertising"]
 tldr: "Google is testing a format in AI Overviews that adds AI-generated bullet-point descriptions of individual advertisers above sponsored listings, reported on December 24. It is a limited experiment, not a confirmed global rollout, and Google has not said whether advertisers can edit or challenge the generated text."

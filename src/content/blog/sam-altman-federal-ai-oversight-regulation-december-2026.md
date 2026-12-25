@@ -1,7 +1,7 @@
 ---
 title: "Sam Altman Calls for Stronger AI Regulation, Saying Models Now Outperform People in Some Areas"
 description: "The OpenAI CEO is asking the US government to establish clearer oversight of frontier AI developers. His comments add to a growing debate over whether voluntary industry safeguards are enough."
-date: 2026-12-25T11:30:00+05:30
+date: 2026-12-25T13:10:00+05:30
 categories: ["OpenAI", "AI Policy", "Regulation"]
 tags: ["Sam Altman", "OpenAI", "AI Regulation", "AI Policy", "Frontier AI"]
 tldr: "OpenAI CEO Sam Altman said in comments reported on December 24 that AI models are now smarter than people in some important areas, and called for stronger US federal oversight of frontier AI developers, including a possible specialist agency. These are proposals and public arguments, not enacted law, and the wider industry remains divided on how regulation should work."
