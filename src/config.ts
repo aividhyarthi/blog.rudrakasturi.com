@@ -45,6 +45,15 @@ export const START_HERE = [
   'how-instagram-reels-can-boost-your-google-search-presence',
 ];
 
+// "Subscriber reads": headlines that invite people to sign up (home page and under articles).
+// Only subscriber-only articles show here; the newest ones fill any gap. Edit this list any time.
+export const MEMBER_PICKS = [
+  'why-publishers-are-hit-harder-by-ai-overviews-than-transactional-businesses',
+  '65-percent-us-searches-zero-click-similarweb-ai-influence-attribution-explained',
+  'website-vs-youtube-vs-instagram-what-should-business-launch-in-ai-era',
+  'query-fan-out-in-ai-search-what-it-is-how-it-works',
+];
+
 // Newsletter sign-up.
 // provider 'formsubmit' (default): every sign-up is emailed to SITE.email as "New newsletter subscriber".
 //   The first sign-up triggers a one-time activation email from formsubmit.co: click the link in it.

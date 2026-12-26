@@ -1,0 +1,36 @@
+---
+// "Subscribe and read" headlines: the articles that are open only to subscribers.
+// Shown on the home page and under articles, in place of an automatic sign-up popup.
+import { MEMBER_PICKS, NEWSLETTER } from '../config';
+import { getAllPosts, requiresSubscription, topicOf, readingTime } from '../lib/posts';
+import { authorOf } from '../lib/authors';
+
+const { exclude } = Astro.props as { exclude?: string };
+const locked = (await getAllPosts()).filter((p) => p.slug !== exclude && requiresSubscription(p, authorOf(p).slug === 'rudra-kasturi'));
+// Hand-picked first, then the newest locked articles to fill any gap.
+const chosen = MEMBER_PICKS.map((s) => locked.find((p) => p.slug === s)).filter((p) => p !== undefined);
+const picks = [...chosen, ...locked.filter((p) => !chosen.includes(p))].slice(0, 4);
+---
+
+{NEWSLETTER.enabled && picks.length > 0 && (
+  <section class="locked-picks" aria-label="Subscriber reads">
+    <p class="label">Subscriber reads</p>
+    <h2>Read these free with your email</h2>
+    <ol>
+      {picks.map((p) => (
+        <li>
+          <a href={`/${p.slug}/`}>
+            <b>{p.data.title}</b>
+            <small>{topicOf(p).name} · {readingTime(p)} min read · <span class="lock-state">🔒 Free with email</span></small>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+)}
+
+<script>
+  const mark = () => document.querySelectorAll('.lock-state').forEach((el) => (el.textContent = '✓ Unlocked for you'));
+  try { if (localStorage.getItem('rk-subscribed') === '1') mark(); } catch {}
+  document.addEventListener('rk:subscribed', mark);
+</script>

@@ -104,6 +104,10 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
   };
   const recent = (k: string, days: number) => { const t = Number(store.get(k) || 0); return t > 0 && Date.now() - t < days * 864e5; };
 
+  // ---- One pop-up per page view: whoever asks first gets it, the others wait for another visit ----
+  let popupTaken = false;
+  const claimPopup = () => (popupTaken ? false : (popupTaken = true));
+
   // ---- Drawer ----
   const drawer = document.getElementById('drawer')!;
   const scrim = document.getElementById('drawer-scrim')!;
@@ -125,8 +129,8 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
 
   // ---- Floater (right edge) ----
   const floater = document.getElementById('floater');
-  if (floater && !recent('rk-floater-closed', 7)) {
-    setTimeout(() => { floater.hidden = false; requestAnimationFrame(() => floater.classList.add('show')); }, 4000);
+  if (floater && !recent('rk-floater-closed', 1)) {
+    setTimeout(() => { if (!claimPopup()) return; floater.hidden = false; requestAnimationFrame(() => floater.classList.add('show')); }, 4000);
     floater.querySelector('.floater-x')!.addEventListener('click', () => { floater.hidden = true; store.set('rk-floater-closed', String(Date.now())); });
   }
 
@@ -144,7 +148,7 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
     installButtons().forEach((b) => (b.hidden = !canInstall()));
     document.querySelectorAll<HTMLElement>('[data-install-li]').forEach((li) => (li.hidden = !canInstall()));
     const phone = matchMedia('(max-width: 760px)').matches;
-    bar.hidden = !(canInstall() && phone && !recent('rk-install-closed', 14));
+    bar.hidden = !(canInstall() && phone && !recent('rk-install-closed', 1));
   };
   addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; refresh(); });
   addEventListener('appinstalled', () => { deferred = null; store.set('rk-install-closed', String(Date.now())); refresh(); });
@@ -185,13 +189,13 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
     const p = (window as any).rkPush;
     if (!sheet || !p || !installed || !('Notification' in window) || Notification.permission !== 'default') return;
     try { if (Date.now() < Number(localStorage.getItem('rk-push-sheet-snooze') || 0)) return; } catch {}
-    setTimeout(() => { sheet.hidden = false; }, 1500);
+    setTimeout(() => { if (claimPopup()) sheet.hidden = false; }, 1500);
   };
   document.addEventListener('rk:push-ready', askSheet);
   if ((window as any).rkPush) { showPush(); askSheet(); }
   sheet?.querySelector('.push-no')?.addEventListener('click', () => {
     sheet.hidden = true;
-    try { localStorage.setItem('rk-push-sheet-snooze', String(Date.now() + 3 * 864e5)); } catch {}
+    try { localStorage.setItem('rk-push-sheet-snooze', String(Date.now() + 864e5)); } catch {}
   });
   sheet?.querySelector('.push-yes')?.addEventListener('click', async () => {
     sheet.hidden = true;
@@ -202,8 +206,9 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
 
   // ---- Santa greeting popup (holiday theme only; once every few days, like the push sheet) ----
   const santaSheet = document.getElementById('santa-sheet');
-  if (santaSheet && !recent('rk-santa-closed', 3)) {
+  if (santaSheet && !recent('rk-santa-closed', 1)) {
     setTimeout(() => {
+      if (!claimPopup()) return;
       santaSheet.hidden = false;
       document.dispatchEvent(new CustomEvent('rk:popup-open'));
     }, 1800);

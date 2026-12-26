@@ -8,6 +8,7 @@ import Sidebar from './Sidebar.astro';
 import AuditBanner from './AuditBanner.astro';
 import Subscribe from './Subscribe.astro';
 import Paywall from './Paywall.astro';
+import LockedPicks from './LockedPicks.astro';
 import Avatar from './Avatar.astro';
 import Share from './Share.astro';
 import { authorOf } from '../lib/authors';
@@ -109,6 +110,8 @@ const articleBlocks = await buildArticleBlocks({
           </ul>
         </section>
       )}
+
+      <LockedPicks exclude={post.slug} />
 
       {NEWSLETTER.enabled && <section class="subscribe-band"><Subscribe variant="inline" /></section>}
 
