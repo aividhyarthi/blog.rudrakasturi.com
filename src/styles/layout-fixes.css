@@ -1,5 +1,5 @@
 /* Anything marked hidden stays hidden, whatever its display style. */
-.install-bar[hidden], .push-sheet[hidden], .app-chip[hidden], .btn-pill[hidden], .floater[hidden], .drawer-scrim[hidden], [data-push-li][hidden] { display: none !important; }
+.install-bar[hidden], .push-sheet[hidden], .app-chip[hidden], .btn-pill[hidden], .floater[hidden], .drawer-scrim[hidden], [data-push-li][hidden], [data-install-li][hidden] { display: none !important; }
 
 /* Homepage lead: third-party units (for example AdSense auto-placed "Discover more" boxes) must never widen
    the lead column, squeeze "Top stories" or push the headline out of view. */
@@ -120,6 +120,7 @@
 .pref-src { display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border-radius: 10px; background: #fdeeee; border: 1px solid #f6caca; color: var(--ink); font-size: .88rem; font-weight: 600; text-decoration: none; }
 .pref-src:hover { background: #fbe1e1; }
 .app-chip { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; border: 0; background: #e11d2a; color: #fff; font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; }
+.home-install { display: flex; justify-content: flex-end; gap: 8px; padding-top: 10px; }
 .app-chip-bell { background: var(--cobalt); }
 @media (max-width: 480px) { .pref-src { font-size: .8rem; padding: 8px 10px; } }
 

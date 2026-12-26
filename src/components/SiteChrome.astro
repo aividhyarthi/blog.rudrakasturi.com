@@ -137,9 +137,12 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
   const ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   let deferred: any = null;
   const installButtons = () => document.querySelectorAll<HTMLElement>('[data-open-install]');
-  const canInstall = () => !standalone && (deferred || ios);
+  // Always offered (except inside the installed app). Many browsers never send the
+  // one-tap signal, so the click falls back to short instructions.
+  const canInstall = () => !standalone;
   const refresh = () => {
     installButtons().forEach((b) => (b.hidden = !canInstall()));
+    document.querySelectorAll<HTMLElement>('[data-install-li]').forEach((li) => (li.hidden = !canInstall()));
     const phone = matchMedia('(max-width: 760px)').matches;
     bar.hidden = !(canInstall() && phone && !recent('rk-install-closed', 14));
   };
@@ -149,13 +152,15 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
     const b = (e.target as Element).closest('[data-open-install]');
     if (!b) return;
     if (deferred) { deferred.prompt(); await deferred.userChoice.catch(() => {}); deferred = null; refresh(); }
+    else if (/FBAN|FBAV|Instagram|LinkedInApp|; wv\)/i.test(ua)) alert('To install: open this page in Chrome or Safari first (use the menu at the top right).');
     else if (ios) alert('To install: tap the Share button, then "Add to Home Screen".');
+    else alert('To install: open your browser menu, then choose "Install app" or "Add to Home screen". If it is already installed, open it from your home screen or app list.');
   });
   bar.querySelector('.install-x')!.addEventListener('click', () => { store.set('rk-install-closed', String(Date.now())); refresh(); });
   // The sign-up card and the install bar both sit at the bottom: never show them together.
   document.addEventListener('rk:popup-open', () => bar.classList.add('tucked'));
   document.addEventListener('rk:popup-close', () => bar.classList.remove('tucked'));
-  setTimeout(refresh, 2500);
+  refresh();
 
   // ---- New-post alerts (OneSignal) ----
   const showPush = () => {
