@@ -46,7 +46,7 @@ export const START_HERE = [
 ];
 
 // "Subscriber reads": headlines that invite people to sign up (home page and under articles).
-// Only subscriber-only articles show here; the newest ones fill any gap. Edit this list any time.
+// All subscriber-only articles take turns, four a day. The ones listed here go first in the rotation.
 export const MEMBER_PICKS = [
   'why-publishers-are-hit-harder-by-ai-overviews-than-transactional-businesses',
   '65-percent-us-searches-zero-click-similarweb-ai-influence-attribution-explained',

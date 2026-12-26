@@ -7,18 +7,20 @@ import { authorOf } from '../lib/authors';
 
 const { exclude } = Astro.props as { exclude?: string };
 const locked = (await getAllPosts()).filter((p) => p.slug !== exclude && requiresSubscription(p, authorOf(p).slug === 'rudra-kasturi'));
-// Hand-picked first, then the newest locked articles to fill any gap.
+// All of them are in the page; four show at a time and the set changes every day.
+// Hand-picked ones lead the rotation.
 const chosen = MEMBER_PICKS.map((s) => locked.find((p) => p.slug === s)).filter((p) => p !== undefined);
-const picks = [...chosen, ...locked.filter((p) => !chosen.includes(p))].slice(0, 4);
+const picks = [...chosen, ...locked.filter((p) => !chosen.includes(p))];
+const SHOW = 4;
 ---
 
 {NEWSLETTER.enabled && picks.length > 0 && (
   <section class="locked-picks" aria-label="Subscriber reads">
     <p class="label">Subscriber reads</p>
     <h2>Read these free with your email</h2>
-    <ol>
-      {picks.map((p) => (
-        <li>
+    <ol data-show={SHOW}>
+      {picks.map((p, i) => (
+        <li hidden={i >= SHOW}>
           <a href={`/${p.slug}/`}>
             <b>{p.data.title}</b>
             <small>{topicOf(p).name} · {readingTime(p)} min read · <span class="lock-state">🔒 Free with email</span></small>
@@ -30,6 +32,15 @@ const picks = [...chosen, ...locked.filter((p) => !chosen.includes(p))].slice(0,
 )}
 
 <script>
+  // Today's set (the day changes at midnight India time).
+  const day = Math.floor((Date.now() + 5.5 * 36e5) / 864e5);
+  document.querySelectorAll<HTMLOListElement>('.locked-picks ol').forEach((list) => {
+    const items = [...list.children] as HTMLElement[];
+    const show = Math.min(Number(list.dataset.show), items.length);
+    const start = (day * show) % items.length;
+    items.forEach((li, i) => (li.hidden = (i - start + items.length) % items.length >= show));
+  });
+
   const mark = () => document.querySelectorAll('.lock-state').forEach((el) => (el.textContent = '✓ Unlocked for you'));
   try { if (localStorage.getItem('rk-subscribed') === '1') mark(); } catch {}
   document.addEventListener('rk:subscribed', mark);
