@@ -7,9 +7,9 @@
 
 ---
 
-# 1. FEATURED: How ChatGPT Search Ranks Websites. The New Rules Every SEO Professional Should Understand
+# 1. FEATURED: Official: ChatGPT Publishes Its Search Ranking Factors. What SEO Professionals Need to Know
 
-**Suggested headline:** How ChatGPT Search Ranks Websites: 7 Practical Lessons for SEO, AEO and GEO  
+**Suggested headline:** Official: ChatGPT Publishes Its Search Ranking Factors. Relevance, Recency and Intent Explained  
 **Suggested dek:** OpenAI's official guidance explains relevance, recency, intent, conversation context and personalisation. Here is what publishers and brands should do about it.  
 **Byline:** Rudra Kasturi  
 **Category:** SEO, AEO, GEO, ChatGPT  
@@ -20,7 +20,7 @@ For years, SEO professionals have focused on one central question: how does a we
 
 That question is no longer enough. People are now asking ChatGPT to research products, compare services, explain complicated topics and recommend businesses. The answer may contain links to websites, but the way those links are selected is not identical to a traditional search results page.
 
-OpenAI has published guidance explaining how ChatGPT Search recommends and ranks web results. It identifies three important factors: relevance, recency and intent. It also explains that ChatGPT can turn a user's prompt into one or more search queries, use conversation context, and take location and enabled Memory preferences into account.
+OpenAI has published an official Help Center document titled “ChatGPT search recommendation, ranking, and personalization”. It identifies three factors that can influence which results appear and how prominently they are displayed: relevance, recency and intent. These are disclosed influencing factors, not a complete list of every signal used by ChatGPT Search. It also explains that ChatGPT can turn a user's prompt into one or more search queries, use conversation context, and take location and enabled Memory preferences into account.
 
 This is important for every publisher, ecommerce company, media organisation and brand working on SEO, AEO or GEO.
 
