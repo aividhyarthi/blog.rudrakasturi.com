@@ -21,6 +21,13 @@ server {
 
   location = /healthz { access_log off; default_type text/plain; return 200 "ok"; }
 
+  # Reader polls: a tiny Node process (server/poll-server.mjs) running alongside nginx
+  # in this same container, started by docker-start.sh.
+  location /api/ {
+    proxy_pass http://127.0.0.1:8081;
+    proxy_set_header Host $host;
+  }
+
   location /_astro/ { expires 1y; add_header Cache-Control "public, immutable"; }
   location /images/ { expires 30d; }
   location /wp-content/ { expires 30d; }

@@ -1,0 +1,84 @@
+---
+// Reader poll shown at the end of an article when its frontmatter sets `poll: "<id>"`.
+// Talks to the first-party /api/poll/<id> endpoint (server/poll-server.mjs) — no
+// third party involved. See that file and server/polls.json for the backend side.
+interface Props { pollId: string }
+const { pollId } = Astro.props;
+---
+
+<section class="reader-poll" id="reader-poll" data-poll-id={pollId}>
+  <h2>Reader poll</h2>
+  <div class="reader-poll-body" data-poll-form>
+    <p class="reader-poll-loading">Loading poll…</p>
+  </div>
+  <p class="reader-poll-note"></p>
+</section>
+
+<script>
+  function initPoll(root: HTMLElement) {
+    const pollId = root.dataset.pollId!;
+    const body = root.querySelector('[data-poll-form]') as HTMLElement;
+    const noteEl = root.querySelector('.reader-poll-note') as HTMLElement;
+
+    const renderResults = (data: any) => {
+      noteEl.textContent = data.note || '';
+      body.innerHTML = data.questions.map((q: any) => `
+        <div class="poll-q poll-q-results">
+          <p class="poll-q-text">${q.text}</p>
+          ${q.options.map((o: any) => {
+            const pct = q.total > 0 ? Math.round((o.count / q.total) * 100) : 0;
+            return `<div class="poll-bar"><span class="poll-bar-label">${o.label}</span><span class="poll-bar-track"><span class="poll-bar-fill" style="width:${pct}%"></span></span><span class="poll-bar-pct">${pct}%</span></div>`;
+          }).join('')}
+          <p class="poll-q-total">${q.total} vote${q.total === 1 ? '' : 's'}</p>
+        </div>
+      `).join('');
+    };
+
+    const renderForm = (data: any) => {
+      noteEl.textContent = data.note || '';
+      body.innerHTML = `
+        <form data-poll-vote-form>
+          ${data.questions.map((q: any) => `
+            <fieldset class="poll-q">
+              <legend class="poll-q-text">${q.text}</legend>
+              ${q.options.map((o: any) => `
+                <label class="poll-option"><input type="radio" name="${q.id}" value="${o.key}" /> ${o.label}</label>
+              `).join('')}
+            </fieldset>
+          `).join('')}
+          <button type="submit" class="btn">Submit my answers</button>
+        </form>
+      `;
+      const form = body.querySelector('form') as HTMLFormElement;
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const answers: Record<string, string> = {};
+        data.questions.forEach((q: any) => {
+          const checked = form.querySelector(`input[name="${q.id}"]:checked`) as HTMLInputElement | null;
+          if (checked) answers[q.id] = checked.value;
+        });
+        if (Object.keys(answers).length === 0) return;
+        const submitBtn = form.querySelector('button')!;
+        submitBtn.disabled = true;
+        try {
+          const res = await fetch(`/api/poll/${pollId}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ answers }),
+          });
+          const result = await res.json();
+          renderResults(result);
+        } catch {
+          submitBtn.disabled = false;
+        }
+      });
+    };
+
+    fetch(`/api/poll/${pollId}`)
+      .then((r) => r.json())
+      .then((data) => { data.voted ? renderResults(data) : renderForm(data); })
+      .catch(() => { body.innerHTML = '<p class="reader-poll-loading">Poll unavailable right now.</p>'; });
+  }
+
+  document.querySelectorAll<HTMLElement>('.reader-poll').forEach(initPoll);
+</script>

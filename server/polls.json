@@ -1,0 +1,58 @@
+{
+  "sam-altman-ai-preparedness": {
+    "title": "Reader poll: Sam Altman, AI risk and public preparedness",
+    "note": "This is an opinion poll of site readers, not a scientific survey. Results reflect who chose to vote, not public opinion generally.",
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Do you think Sam Altman's emergency preparations are connected to his understanding of AI risks?",
+        "options": [
+          { "key": "yes-possibly", "label": "Yes, possibly" },
+          { "key": "no-personal", "label": "No, mainly personal preparedness" },
+          { "key": "both", "label": "Both AI and non-AI risks" },
+          { "key": "not-enough-evidence", "label": "Not enough evidence" }
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "Should AI companies publicly disclose how they assess catastrophic AI risks?",
+        "options": [
+          { "key": "yes-transparency", "label": "Yes, greater transparency is necessary" },
+          { "key": "independent-only", "label": "Only through independent safety assessments" },
+          { "key": "no-confidential", "label": "No, some information must remain confidential" },
+          { "key": "not-sure", "label": "Not sure" }
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "Could advanced AI create a serious global crisis within the next ten years?",
+        "options": [
+          { "key": "yes", "label": "Yes" },
+          { "key": "unlikely", "label": "Possibly, but unlikely" },
+          { "key": "no", "label": "No" },
+          { "key": "not-sure", "label": "Not sure" }
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "Who should be responsible for protecting society from major AI risks?",
+        "options": [
+          { "key": "ai-companies", "label": "AI companies" },
+          { "key": "governments", "label": "Governments and regulators" },
+          { "key": "scientific-institutions", "label": "Independent scientific institutions" },
+          { "key": "all-jointly", "label": "All of them jointly" }
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "Should ordinary citizens have access to public emergency preparedness guidance?",
+        "options": [
+          { "key": "yes-absolutely", "label": "Yes, absolutely" },
+          { "key": "clearly-identified-only", "label": "Only for clearly identified risks" },
+          { "key": "not-needed", "label": "No special guidance is needed" },
+          { "key": "not-sure", "label": "Not sure" }
+        ]
+      }
+    ]
+  }
+}

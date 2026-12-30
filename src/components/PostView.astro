@@ -11,6 +11,7 @@ import Paywall from './Paywall.astro';
 import LockedPicks from './LockedPicks.astro';
 import Avatar from './Avatar.astro';
 import Share from './Share.astro';
+import ReaderPoll from './ReaderPoll.astro';
 import { authorOf } from '../lib/authors';
 import { SITE, NEWSLETTER, PREFERRED_SOURCE_URL } from '../config';
 import { buildArticleBlocks } from '../lib/schema';
@@ -18,7 +19,7 @@ import { requiresSubscription } from '../lib/posts';
 
 const { post, related, series = [] } = Astro.props as { post: Post; related: Post[]; series?: Post[] };
 const { Content } = await post.render();
-const { title, description, date, updated, type, tldr, sources } = post.data;
+const { title, description, date, updated, type, tldr, sources, poll } = post.data;
 const topic = topicOf(post);
 const author = authorOf(post);
 const isRudra = author.slug === 'rudra-kasturi';
@@ -110,6 +111,8 @@ const articleBlocks = await buildArticleBlocks({
           </ul>
         </section>
       )}
+
+      {poll && <ReaderPoll pollId={poll} />}
 
       <LockedPicks exclude={post.slug} />
 

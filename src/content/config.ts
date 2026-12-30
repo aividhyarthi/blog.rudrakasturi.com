@@ -28,6 +28,8 @@ const blog = defineCollection({
     author: z.string().optional(),
     // true = pin this post as the homepage's big lead story, overriding the automatic pick.
     featured: z.boolean().default(false),
+    // ID of a reader poll (defined in server/polls.json) to show at the end of this article.
+    poll: z.string().optional(),
   }),
 });
 
