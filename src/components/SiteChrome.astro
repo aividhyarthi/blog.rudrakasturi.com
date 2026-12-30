@@ -7,6 +7,7 @@
 import { SECTIONS } from '../lib/posts';
 import { TOOLS, PUSH, NEWSLETTER, utm, HOLIDAY_THEME, ASSET_VERSION } from '../config';
 const audit = TOOLS.find((t) => t.name === 'AIPageAudit');
+const rankr = TOOLS.find((t) => t.name === 'AppRankr');
 const path = Astro.url.pathname;
 const dots: Record<string, string> = { seo: '#2540f5', aeo: '#7b3df0', llms: '#0f9d6b', google: '#ff5a1f', youtube: '#e11d48', forums: '#14213d' };
 const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
@@ -45,12 +46,17 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
   </div>
 </nav>
 
-{audit && (
+{audit && rankr && (
   <aside class="floater" id="floater" hidden>
-    <a href={utm(audit.url, 'floater')} rel="noopener" class="floater-link">
+    <a href={utm(audit.url, 'floater')} rel="noopener" class="floater-link" data-flyer>
       <span class="floater-tag">FREE</span>
       <b>AI Page Audit</b>
       <small>Is your page ready for AI answers?</small>
+    </a>
+    <a href={utm(rankr.url, 'floater')} rel="noopener" class="floater-link" data-flyer hidden>
+      <span class="floater-tag">APPS</span>
+      <b>AppRankr</b>
+      <small>Know where your app ranks, every day</small>
     </a>
     <button type="button" class="floater-x" aria-label="Hide">&times;</button>
   </aside>
@@ -129,8 +135,15 @@ const v = (p: string) => `${p}?v=${ASSET_VERSION}`;
 
   // ---- Floater (right edge) ----
   const floater = document.getElementById('floater');
+  // The two tools take turns: each time the flyer appears, it shows the other one.
+  const nextFlyer = () => {
+    const flyers = floater!.querySelectorAll<HTMLElement>('[data-flyer]');
+    const n = Number(store.get('rk-flyer') || 0) % flyers.length;
+    flyers.forEach((a, i) => (a.hidden = i !== n));
+    store.set('rk-flyer', String(n + 1));
+  };
   if (floater && !recent('rk-floater-closed', 1)) {
-    setTimeout(() => { if (!claimPopup()) return; floater.hidden = false; requestAnimationFrame(() => floater.classList.add('show')); }, 4000);
+    setTimeout(() => { if (!claimPopup()) return; nextFlyer(); floater.hidden = false; requestAnimationFrame(() => floater.classList.add('show')); }, 4000);
     floater.querySelector('.floater-x')!.addEventListener('click', () => { floater.hidden = true; store.set('rk-floater-closed', String(Date.now())); });
   }
 
