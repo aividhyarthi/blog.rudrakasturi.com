@@ -218,20 +218,22 @@ mark { background: linear-gradient(transparent 58%, var(--mint) 58%); color: inh
 .source-box li { padding: 8px 0; border-top: 1px solid var(--line); font-size: 0.97rem; }
 .source-box li a { color: var(--cobalt); font-weight: 700; }
 .source-box li span { color: var(--soft); }
-.reader-poll { max-width: 700px; margin: 24px auto 0; padding: 24px; border: 2px solid var(--ink); border-radius: 14px; }
-.reader-poll h2 { font-size: 1.3rem; margin-bottom: 4px; }
-.reader-poll-note { font-size: 0.85rem; color: var(--soft); margin-top: 12px; }
-.reader-poll-loading { color: var(--soft); font-size: 0.95rem; }
-.poll-q { border: none; padding: 0; margin: 0 0 20px; }
-.poll-q:last-of-type { margin-bottom: 16px; }
-.poll-q-text { font-weight: 700; margin-bottom: 8px; padding: 0; }
-.poll-option { display: block; padding: 6px 0; font-size: 0.97rem; cursor: pointer; }
-.poll-option input { margin-right: 8px; }
-.poll-bar { display: grid; grid-template-columns: 1fr 2fr auto; align-items: center; gap: 10px; padding: 4px 0; font-size: 0.92rem; }
-.poll-bar-track { background: var(--tint); border-radius: 6px; height: 10px; overflow: hidden; }
-.poll-bar-fill { display: block; height: 100%; background: var(--cobalt); border-radius: 6px; }
-.poll-bar-pct { font-weight: 700; color: var(--soft); min-width: 36px; text-align: right; }
-.poll-q-total { font-size: 0.8rem; color: var(--soft); margin-top: 4px; }
+.reader-poll { margin: 32px 0; padding: 20px; border: 1px solid var(--line); border-top: 4px solid var(--cobalt); border-radius: 16px; background: #fff; box-shadow: 0 8px 30px rgba(11, 16, 48, .08); font-family: var(--sans); line-height: 1.4; }
+.reader-poll[hidden], .poll-next[hidden] { display: none; }
+.poll-head { display: flex; justify-content: space-between; font-size: .75rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.poll-kicker { color: var(--cobalt); }
+.poll-step { color: var(--soft); }
+.reader-poll .poll-question { margin: 10px 0 14px; font-size: 1.15rem; font-weight: 800; color: var(--ink); }
+.poll-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.poll-tile { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; min-height: 84px; padding: 12px; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); font: inherit; font-size: .92rem; font-weight: 600; text-align: center; cursor: pointer; transition: border-color .15s ease, transform .15s ease; }
+.poll-tile:not(:disabled):hover { border-color: var(--cobalt); transform: translateY(-2px); }
+.poll-tile.done { cursor: default; background: linear-gradient(to top, #dfe5ff var(--pct), #fff var(--pct)); }
+.poll-tile.done b { font-size: 1.3rem; }
+.poll-tile.mine { border: 2px solid var(--cobalt); }
+.poll-tile.mine span::before { content: '✓ '; color: var(--cobalt); }
+.poll-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 36px; margin-top: 12px; font-size: .85rem; color: var(--soft); }
+.poll-next { border: 0; border-radius: 999px; padding: 8px 16px; background: var(--cobalt); color: #fff; font: inherit; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.reader-poll .poll-note { margin: 8px 0 0; font-size: .72rem; color: var(--soft); }
 .callout { max-width: 700px; margin: 36px auto; padding: 30px; background: var(--cobalt); color: #fff; border-radius: 14px; }
 .callout h3 { color: #fff; font-size: 1.7rem; margin-bottom: 10px; }
 .callout p { margin-bottom: 16px; color: #e3e8ff; }
@@ -379,7 +381,7 @@ mark { background: linear-gradient(transparent 58%, var(--mint) 58%); color: inh
 .section-tint .subscribe-inline { max-width: 760px; margin: 0 auto; }
 
 .gated-article { position: relative; }
-.gated-article .prose[data-gated] { max-height: 620px; overflow: hidden; position: relative; }
+.gated-article .prose[data-gated] { max-height: var(--preview, 620px); overflow: hidden; position: relative; }
 .gated-article .prose[data-gated]::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 200px; background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #fff); pointer-events: none; }
 .gated-article .paywall-gate { position: relative; margin-top: -60px; z-index: 2; text-align: center; }
 .paywall-kicker { font-family: var(--sans); font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.85rem; color: var(--orange); margin-bottom: 10px; }

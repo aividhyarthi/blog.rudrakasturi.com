@@ -61,6 +61,12 @@ function parseCookies(header) {
   return out;
 }
 
+// The cookie lists the questions this reader has answered ("q1.q2"). The older value "1" means all of them.
+function answeredBy(def, value) {
+  if (value === '1') return def.questions.map((q) => q.id);
+  return (value || '').split('.').filter(Boolean);
+}
+
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://internal');
   const parts = url.pathname.split('/').filter(Boolean); // ['api', 'poll', ':pollId']
@@ -78,19 +84,18 @@ const server = http.createServer((req, res) => {
   }
   const cookieName = `voted_${pollId}`;
 
+  const done = answeredBy(def, parseCookies(req.headers.cookie)[cookieName]);
+  const reply = (status, answered, headers = {}) => {
+    res.writeHead(status, { ...cors, 'Content-Type': 'application/json', ...headers });
+    res.end(JSON.stringify({ ...resultsFor(pollId), answered, voted: def.questions.every((q) => answered.includes(q.id)) }));
+  };
+
   if (req.method === 'GET') {
-    const cookies = parseCookies(req.headers.cookie);
-    res.writeHead(200, { ...cors, 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ ...resultsFor(pollId), voted: Boolean(cookies[cookieName]) }));
+    reply(200, done);
     return;
   }
 
   if (req.method === 'POST') {
-    const cookies = parseCookies(req.headers.cookie);
-    if (cookies[cookieName]) {
-      res.writeHead(409, { ...cors, 'Content-Type': 'application/json' }).end(JSON.stringify({ error: 'already voted', ...resultsFor(pollId) }));
-      return;
-    }
     let body = '';
     req.on('data', (chunk) => { body += chunk; if (body.length > 10_000) req.destroy(); });
     req.on('end', () => {
@@ -101,19 +106,18 @@ const server = http.createServer((req, res) => {
         return;
       }
       votes[pollId] = votes[pollId] || {};
-      for (const q of def.questions) {
-        const chosen = answers[q.id];
-        if (!chosen || !q.options.some((o) => o.key === chosen)) continue; // skip unanswered/invalid, don't reject the whole submission
+      const fresh = def.questions.filter((q) => !done.includes(q.id) && q.options.some((o) => o.key === answers[q.id]));
+      if (!fresh.length) {
+        reply(409, done);
+        return;
+      }
+      for (const q of fresh) {
         votes[pollId][q.id] = votes[pollId][q.id] || {};
-        votes[pollId][q.id][chosen] = (votes[pollId][q.id][chosen] || 0) + 1;
+        votes[pollId][q.id][answers[q.id]] = (votes[pollId][q.id][answers[q.id]] || 0) + 1;
       }
       saveVotes(votes);
-      res.writeHead(200, {
-        ...cors,
-        'Content-Type': 'application/json',
-        'Set-Cookie': `${cookieName}=1; Max-Age=31536000; Path=/; SameSite=Lax`,
-      });
-      res.end(JSON.stringify({ ...resultsFor(pollId), voted: true }));
+      const answered = [...done, ...fresh.map((q) => q.id)];
+      reply(200, answered, { 'Set-Cookie': `${cookieName}=${answered.join('.')}; Max-Age=31536000; Path=/; SameSite=Lax` });
     });
     return;
   }

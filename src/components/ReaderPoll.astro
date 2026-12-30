@@ -1,83 +1,115 @@
 ---
-// Reader poll shown at the end of an article when its frontmatter sets `poll: "<id>"`.
-// Talks to the first-party /api/poll/<id> endpoint (server/poll-server.mjs) — no
-// third party involved. See that file and server/polls.json for the backend side.
+// Reader poll card, shown inside an article when its frontmatter sets `poll: "<id>"`.
+// One question at a time, answers as tiles, results on tap. Votes go to the first-party
+// /api/poll/<id> endpoint (server/poll-server.mjs); questions live in server/polls.json.
 interface Props { pollId: string }
 const { pollId } = Astro.props;
 ---
 
-<section class="reader-poll" id="reader-poll" data-poll-id={pollId}>
-  <h2>Reader poll</h2>
-  <div class="reader-poll-body" data-poll-form>
-    <p class="reader-poll-loading">Loading poll…</p>
+<aside class="reader-poll" data-poll-id={pollId} aria-label="Reader poll" hidden>
+  <div class="poll-head"><span class="poll-kicker">Your take</span><span class="poll-step"></span></div>
+  <p class="poll-question" tabindex="-1"></p>
+  <div class="poll-tiles"></div>
+  <div class="poll-foot">
+    <span class="poll-total" aria-live="polite"></span>
+    <button type="button" class="poll-next" hidden>Next question →</button>
   </div>
-  <p class="reader-poll-note"></p>
-</section>
+  <p class="poll-note"></p>
+</aside>
 
 <script>
-  function initPoll(root: HTMLElement) {
-    const pollId = root.dataset.pollId!;
-    const body = root.querySelector('[data-poll-form]') as HTMLElement;
-    const noteEl = root.querySelector('.reader-poll-note') as HTMLElement;
+  function initPoll(card: HTMLElement) {
+    const id = card.dataset.pollId!;
+    const $ = <T extends HTMLElement = HTMLElement>(s: string) => card.querySelector(s) as T;
+    const tiles = $('.poll-tiles'), total = $('.poll-total'), next = $<HTMLButtonElement>('.poll-next'), question = $('.poll-question');
+    const KEY = `rk-poll-${id}`;
+    let mine: Record<string, string> = {};
+    try { mine = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    let data: any, at = 0;
 
-    const renderResults = (data: any) => {
-      noteEl.textContent = data.note || '';
-      body.innerHTML = data.questions.map((q: any) => `
-        <div class="poll-q poll-q-results">
-          <p class="poll-q-text">${q.text}</p>
-          ${q.options.map((o: any) => {
-            const pct = q.total > 0 ? Math.round((o.count / q.total) * 100) : 0;
-            return `<div class="poll-bar"><span class="poll-bar-label">${o.label}</span><span class="poll-bar-track"><span class="poll-bar-fill" style="width:${pct}%"></span></span><span class="poll-bar-pct">${pct}%</span></div>`;
-          }).join('')}
-          <p class="poll-q-total">${q.total} vote${q.total === 1 ? '' : 's'}</p>
-        </div>
-      `).join('');
-    };
+    // Open articles: in the middle of the story, before the sub-heading nearest the halfway point.
+    // Locked articles: after the second paragraph, so every reader can see and answer it.
+    const prose = card.parentElement!.querySelector<HTMLElement>('.prose');
+    let locked = false;
+    if (prose) {
+      let subscribed = false;
+      try { subscribed = localStorage.getItem('rk-subscribed') === '1'; } catch {}
+      locked = prose.hasAttribute('data-gated') && !subscribed && !matchMedia('(display-mode: standalone)').matches && !(navigator as any).standalone;
+      const blocks = [...prose.children] as HTMLElement[];
+      const mid = Math.floor(blocks.length / 2);
+      const heads = blocks.map((b, i) => (b.tagName === 'H2' && i > 2 ? i : -1)).filter((i) => i > 0);
+      const paras = blocks.filter((b) => b.tagName === 'P');
+      const spot = locked
+        ? paras[1]?.nextElementSibling ?? null
+        : blocks[heads.sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0] ?? mid] ?? null;
+      prose.insertBefore(card, spot);
+    }
+    // A locked preview grows to hold the whole card, plus some text to fade out under it.
+    const fit = () => { if (locked && !card.hidden) prose!.style.setProperty('--preview', `${card.offsetTop + card.offsetHeight + 220}px`); };
+    if (locked) new ResizeObserver(fit).observe(card);
 
-    const renderForm = (data: any) => {
-      noteEl.textContent = data.note || '';
-      body.innerHTML = `
-        <form data-poll-vote-form>
-          ${data.questions.map((q: any) => `
-            <fieldset class="poll-q">
-              <legend class="poll-q-text">${q.text}</legend>
-              ${q.options.map((o: any) => `
-                <label class="poll-option"><input type="radio" name="${q.id}" value="${o.key}" /> ${o.label}</label>
-              `).join('')}
-            </fieldset>
-          `).join('')}
-          <button type="submit" class="btn">Submit my answers</button>
-        </form>
-      `;
-      const form = body.querySelector('form') as HTMLFormElement;
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const answers: Record<string, string> = {};
-        data.questions.forEach((q: any) => {
-          const checked = form.querySelector(`input[name="${q.id}"]:checked`) as HTMLInputElement | null;
-          if (checked) answers[q.id] = checked.value;
-        });
-        if (Object.keys(answers).length === 0) return;
-        const submitBtn = form.querySelector('button')!;
-        submitBtn.disabled = true;
-        try {
-          const res = await fetch(`/api/poll/${pollId}`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ answers }),
-          });
-          const result = await res.json();
-          renderResults(result);
-        } catch {
-          submitBtn.disabled = false;
+    const answered = (q: any) => data.voted || data.answered?.includes(q.id);
+
+    function show() {
+      const q = data.questions[at];
+      const done = answered(q);
+      $('.poll-step').textContent = `${at + 1} of ${data.questions.length}`;
+      question.textContent = q.text;
+      tiles.replaceChildren(...q.options.map((o: any) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'poll-tile';
+        const label = document.createElement('span');
+        label.textContent = o.label;
+        b.append(label);
+        if (done) {
+          const pct = q.total > 0 ? Math.round((o.count / q.total) * 100) : 0;
+          const num = document.createElement('b');
+          num.textContent = `${pct}%`;
+          b.append(num);
+          b.style.setProperty('--pct', `${pct}%`);
+          b.classList.add('done');
+          b.classList.toggle('mine', mine[q.id] === o.key);
+          b.disabled = true;
+        } else {
+          b.addEventListener('click', () => vote(q, o.key));
         }
-      });
-    };
+        return b;
+      }));
+      total.textContent = done ? `${q.total} vote${q.total === 1 ? '' : 's'}` : 'Tap an answer to see what others think';
+      next.hidden = !done || at >= data.questions.length - 1;
+    }
 
-    fetch(`/api/poll/${pollId}`)
-      .then((r) => r.json())
-      .then((data) => { data.voted ? renderResults(data) : renderForm(data); })
-      .catch(() => { body.innerHTML = '<p class="reader-poll-loading">Poll unavailable right now.</p>'; });
+    async function vote(q: any, key: string) {
+      tiles.querySelectorAll('button').forEach((b) => (b.disabled = true));
+      try {
+        const res = await fetch(`/api/poll/${id}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ answers: { [q.id]: key } }) });
+        if (!res.ok && res.status !== 409) throw new Error(String(res.status));
+        data = await res.json();
+        if (res.ok) {
+          mine[q.id] = key;
+          try { localStorage.setItem(KEY, JSON.stringify(mine)); } catch {}
+        }
+        show();
+      } catch {
+        show();
+        total.textContent = 'Your vote did not go through. Please try again.';
+      }
+    }
+
+    next.addEventListener('click', () => { at += 1; show(); question.focus({ preventScroll: true }); });
+
+    // If the poll service is unreachable the card simply stays hidden.
+    fetch(`/api/poll/${id}`)
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d) => {
+        data = d;
+        at = Math.max(0, d.questions.findIndex((q: any) => !answered(q)));
+        $('.poll-note').textContent = d.note || '';
+        show();
+        card.hidden = false;
+      })
+      .catch(() => {});
   }
 
   document.querySelectorAll<HTMLElement>('.reader-poll').forEach(initPoll);
