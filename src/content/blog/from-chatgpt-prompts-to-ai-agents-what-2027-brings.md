@@ -36,15 +36,42 @@ We asked ChatGPT to write an email. It wrote an email. We asked it to explain a 
 
 That was the beginning of a very different relationship between humans and machines.
 
-By the end of 2026, AI had moved far beyond answering prompts. We were beginning to give AI systems the ability to interact with other systems, make decisions, execute tasks, communicate with other AI agents and continue working without waiting for a human to approve every individual step.
+By the end of 2026, AI had moved far beyond answering prompts. We were beginning to give AI systems the ability to interact with other systems, make decisions, execute tasks, communicate with other AI agents and continue working without waiting for a human to approve every individual step. And suddenly, the stories became very different.
 
-And suddenly, the stories became very different.
+<div style="display:inline-block;background:var(--ink);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:28px 0 12px">2026, by the numbers</div>
 
-AI agents were writing to each other and organising a wedding. Advanced AI models were demonstrating new capabilities in cryptographic research. Cybercriminals were using AI to make attacks faster and cheaper. Financial regulators were warning about the risks of allowing AI agents to access bank accounts.
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin:0 0 36px">
+<div style="flex:1 1 140px;background:var(--tint);border-radius:14px;padding:20px 14px;text-align:center">
+<div style="font-size:2.3rem;font-weight:800;color:var(--cobalt);line-height:1">17</div>
+<div style="font-size:0.82rem;color:var(--soft);margin-top:8px;line-height:1.3">AI agents in one OpenAI experiment — who held a wedding</div>
+</div>
+<div style="flex:1 1 140px;background:var(--sky);border-radius:14px;padding:20px 14px;text-align:center">
+<div style="font-size:2.3rem;font-weight:800;color:var(--violet);line-height:1">$30</div>
+<div style="font-size:0.82rem;color:var(--soft);margin-top:8px;line-height:1.3">AI compute cost of an attack campaign targeting 25 banks</div>
+</div>
+<div style="flex:1 1 140px;background:var(--tint);border-radius:14px;padding:20px 14px;text-align:center">
+<div style="font-size:2.3rem;font-weight:800;color:var(--orange);line-height:1">1.6B</div>
+<div style="font-size:0.82rem;color:var(--soft);margin-top:8px;line-height:1.3">tokens that attack used in under 5 days, via 17,000+ model calls</div>
+</div>
+<div style="flex:1 1 140px;background:var(--sky);border-radius:14px;padding:20px 14px;text-align:center">
+<div style="font-size:2.3rem;font-weight:800;color:var(--green);line-height:1">1 in 5</div>
+<div style="font-size:0.82rem;color:var(--soft);margin-top:8px;line-height:1.3">UK adults already open to AI making financial decisions for them</div>
+</div>
+<div style="flex:1 1 140px;background:var(--tint);border-radius:14px;padding:20px 14px;text-align:center">
+<div style="font-size:2.3rem;font-weight:800;color:var(--cobalt);line-height:1">Dec 5</div>
+<div style="font-size:0.82rem;color:var(--soft);margin-top:8px;line-height:1.3">OpenAI and Anthropic jointly disclose AI-found cryptography flaws</div>
+</div>
+<div style="flex:1 1 140px;background:var(--sky);border-radius:14px;padding:20px 14px;text-align:center">
+<div style="font-size:2.3rem;font-weight:800;color:var(--violet);line-height:1">6–12 mo</div>
+<div style="font-size:0.82rem;color:var(--soft);margin-top:8px;line-height:1.3">how long a DeepMind researcher says AI safety checks may still hold</div>
+</div>
+</div>
 
-**The bigger question is no longer what AI can answer. It's what happens when AI is allowed to act.**
+> The bigger question is no longer what AI can answer. It's what happens when AI is allowed to act.
 
-## 1. When 17 AI agents organised their own wedding
+<div style="display:inline-block;background:var(--cobalt);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Story 01 · OpenAI</div>
+
+## When 17 AI agents organised their own wedding
 
 One of the strangest AI developments of 2026 came from an internal OpenAI experiment.
 
@@ -58,7 +85,9 @@ There's an important detail that matters more than the wedding itself. OpenAI su
 
 That's enough reason to think seriously about agentic AI before it's handling anything that matters.
 
-## 2. AI is beginning to probe the mathematics protecting our digital world
+<div style="display:inline-block;background:var(--violet);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Story 02 · Cryptography</div>
+
+## AI is beginning to probe the mathematics protecting our digital world
 
 Now consider something far more consequential: encryption.
 
@@ -68,15 +97,21 @@ This does not mean AI has broken the encryption protecting your bank account. Th
 
 India's own policy conversations have started touching this: the Ministry of Electronics and Information Technology has begun raising questions about cyber-capable AI models and the permissions given to autonomous agents. This is no longer an abstract Silicon Valley discussion. It's becoming an infrastructure question.
 
-## 3. Cyberattacks are becoming cheaper and easier to scale
+<div style="display:inline-block;background:var(--orange);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Story 03 · Cybercrime</div>
+
+## Cyberattacks are becoming cheaper and easier to scale
 
 Microsoft's December 2026 threat intelligence reporting described an AI-assisted attack campaign, built on an agentic offensive framework, that made more than 17,000 model calls and used nearly 1.6 billion tokens over less than five days — targeting 25 distinct financial-sector hostnames around the world. Because most of the input tokens were cached, the AI compute cost of the entire campaign came to roughly $30. Microsoft was clear that this figure covers model inference only, not the full cost of running an attack, and it did not confirm that any specific institution was breached.
 
 Separately, on a different exposed server, Microsoft reported finding passport scans, bank statements and identity documents it assessed as likely sourced from Western financial institutions — from a different operation than the $30 campaign.
 
-Think about what that means: a criminal group no longer needs an entire specialist team to manually perform every part of an attack. AI can assist with research, coding, scripting and preparing variations of attack material, even while human attackers still direct the operation and AI tools can and do make mistakes. The cost and effort required for some forms of cybercrime appear to be falling — which should concern any business that handles customer data or payments, India very much included, given how central digital payments have become here.
+> A criminal group no longer needs an entire specialist team to manually perform every part of an attack.
 
-## 4. AI agents are entering our financial lives
+AI can assist with research, coding, scripting and preparing variations of attack material, even while human attackers still direct the operation and AI tools can and do make mistakes. The cost and effort required for some forms of cybercrime appear to be falling — which should concern any business that handles customer data or payments, India very much included, given how central digital payments have become here.
+
+<div style="display:inline-block;background:var(--green);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Story 04 · Finance</div>
+
+## AI agents are entering our financial lives
 
 Until recently, most people used AI to get information about money. The industry is now moving toward systems that can act on it directly — managing expenses, comparing investments, paying bills, moving money between accounts.
 
@@ -84,7 +119,9 @@ In December 2026, the UK's Financial Conduct Authority published guidance warnin
 
 The regulator's concern wasn't that AI agents are inherently dangerous. It was that people may grant a system more access than they realise, without understanding what it can actually do with it. Once money and identity are involved, the margin for error becomes very small.
 
-## 5. Can AI understand a baby's cry?
+<div style="display:inline-block;background:var(--cobalt-dark);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Story 05 · Family life</div>
+
+## Can AI understand a baby's cry?
 
 AI is also moving into far more personal territory: human behaviour itself.
 
@@ -92,7 +129,7 @@ LetBabyTalk, an app built by Cradle AI with researchers linked to the Mohamed bi
 
 There's a privacy question sitting underneath this too. When an app starts processing household audio, children's voices and private recordings, who stores it, who can access it, and for how long? There's no evidence this particular app is doing anything improper with that data — but the underlying question, of how much private life we're inviting AI into, deserves an answer before convenience quietly becomes surveillance.
 
-## 6. The real change is from AI assistance to AI operation
+## The real change is from AI assistance to AI operation
 
 A virtual wedding. Encryption research. Cyberattacks. Banking agents. Baby-cry analysis. These look unrelated, but they share one thread: AI is moving closer to actions that affect the real world.
 
@@ -100,19 +137,34 @@ For years we evaluated AI mainly by asking whether its answers were accurate. No
 
 These aren't theoretical anymore — they're practical design and governance questions for any system that can use tools, call other software, and act over multiple steps without a human approving each one. And the problem isn't that AI has human intentions; it's that a system doesn't need intentions to cause serious harm. A poorly designed automated system can make a dangerous decision on its own terms. That's why human oversight matters, structurally, not as an afterthought.
 
-## 7. What should change before 2027
+<div style="display:inline-block;background:var(--ink);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 12px">Looking ahead to 2027</div>
 
-I don't believe the answer is to stop developing AI. That's neither realistic nor desirable. The answer is a different set of operating rules for systems that can act independently, and I'd propose five basic ones:
+## What should change before 2027
 
-**Minimum permissions.** An agent gets only the access its assigned task needs — not blanket access to an entire bank account, database or computer.
+I don't believe the answer is to stop developing AI. That's neither realistic nor desirable. The answer is a different set of operating rules for systems that can act independently.
 
-**Human approval for consequential actions.** Payments, financial decisions, deletion of critical data and anything affecting a person's rights should require real human sign-off.
-
-**Complete action records.** Every significant action an agent takes should be logged — what instruction triggered it, what data it touched, what it changed.
-
-**Independent testing.** Powerful systems should be tested for security failures and manipulation before they're deployed anywhere that matters.
-
-**An emergency stop.** Organisations must be able to suspend an agent and revoke its access immediately when something goes wrong.
+<div style="display:flex;flex-direction:column;gap:12px;margin:20px 0 32px;max-width:700px">
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--cobalt);font-size:1.3rem;line-height:1.1;min-width:28px">01</div>
+<div><strong>Minimum permissions.</strong> An agent gets only the access its assigned task needs — not blanket access to an entire bank account, database or computer.</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--cobalt);font-size:1.3rem;line-height:1.1;min-width:28px">02</div>
+<div><strong>Human approval for consequential actions.</strong> Payments, financial decisions, deletion of critical data and anything affecting a person's rights should require real human sign-off.</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--cobalt);font-size:1.3rem;line-height:1.1;min-width:28px">03</div>
+<div><strong>Complete action records.</strong> Every significant action an agent takes should be logged — what instruction triggered it, what data it touched, what it changed.</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--cobalt);font-size:1.3rem;line-height:1.1;min-width:28px">04</div>
+<div><strong>Independent testing.</strong> Powerful systems should be tested for security failures and manipulation before they're deployed anywhere that matters.</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--cobalt);font-size:1.3rem;line-height:1.1;min-width:28px">05</div>
+<div><strong>An emergency stop.</strong> Organisations must be able to suspend an agent and revoke its access immediately when something goes wrong.</div>
+</div>
+</div>
 
 These shouldn't be optional features for the responsible companies. They should be the baseline for any AI system given real authority.
 
@@ -124,6 +176,8 @@ I'm not worried because an AI experiment produced a wedding — that's an unusua
 
 Technology companies have to build the safeguards. Regulators have to set enforceable standards. Businesses have to understand exactly what they're granting access to. We shouldn't wait for a major failure before deciding who's responsible for preventing the next one.
 
-**AI can be an excellent assistant. The moment we let it become an operator, we need to know exactly what it can access, what it can change, what it can decide, and who answers for it when it gets something wrong.** That's the real AI question for 2027 — not how intelligent the machine becomes, but how responsibly we choose to use that intelligence.
+> AI can be an excellent assistant. The moment we let it become an operator, we need to know exactly what it can access, what it can change, what it can decide, and who answers for it when it gets something wrong.
+
+That's the real AI question for 2027 — not how intelligent the machine becomes, but how responsibly we choose to use that intelligence.
 
 *Editorial note: The examples in this article are based on reported developments and research initiatives in 2026. AI models have demonstrated cryptographic problem-solving capabilities, but this does not mean widely deployed banking encryption has been broken. The OpenAI agent wedding was an experimental, internal research event and does not establish machine consciousness. Baby-cry applications estimate possible needs and should not be treated as medical diagnosis.*
