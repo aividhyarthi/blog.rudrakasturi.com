@@ -1,4 +1,4 @@
-# Is GitHub Hosting an SEO Risk? What Website Owners Should Understand
+# Google's John Mueller Warns About GitHub SEO: Can GitHub Pages Hurt Google Rankings?
 
 *Editorial draft | December 31, 2026*
 
