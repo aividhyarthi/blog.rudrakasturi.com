@@ -1,4 +1,4 @@
-# The GEO Gold Rush Is Changing. Will Brands Still Pay for Third-Party AI Visibility Tools?
+# GEO Tools Under Pressure: Can Google Search Console and OpenAI Replace Third-Party AI Visibility Tools?
 
 *Editorial draft | December 31, 2026*
 
