@@ -1,4 +1,4 @@
-# Google Ads Is Bringing Automated Bidding to the Ad Group. What Changes for Advertisers?
+# Google Ads Automated Bidding at Ad Group Level: What Advertisers Need to Know
 
 *Editorial draft | December 31, 2026*
 
