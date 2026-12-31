@@ -1,4 +1,4 @@
-# Google Ads Wants to Judge Your Phone Calls. Is a Longer Call Still a Good Lead?
+# Google Ads AI-Qualified Call Leads: How AI Is Changing Call Conversion Tracking
 
 *Editorial draft | December 31, 2026*
 
