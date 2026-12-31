@@ -2103,3 +2103,4 @@ https://blog.rudrakasturi.com/tag/dejan/	2026-12-28
 https://blog.rudrakasturi.com/blog/page/92/	2026-12-30
 https://blog.rudrakasturi.com/sam-altman-ai-preparedness-public-should-know-december-2026/	2026-12-30
 https://blog.rudrakasturi.com/tag/openai/page/5/	2026-12-30
+https://blog.rudrakasturi.com/from-chatgpt-prompts-to-ai-agents-what-2027-brings/	2026-12-31
