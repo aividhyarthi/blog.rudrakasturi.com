@@ -19,6 +19,7 @@ sources:
 draft: false
 author: "rudra-kasturi"
 featured: false
+image: "/images/ai-safety-exits-2026/cover.png"
 ---
 
 There is something deeply uncomfortable happening in the artificial intelligence industry.
@@ -29,11 +30,30 @@ The companies celebrated their breakthroughs. Their leaders became global celebr
 
 And now, some of the very people who helped build these systems are coming forward with warnings. AI is developing too quickly. Safety research cannot keep up. We need regulation. Humanity may lose control. Some are resigning. Some are moving into independent safety research. Some are asking governments to slow things down.
 
+<div style="display:inline-block;background:var(--ink);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:24px 0 12px">2026's exit timeline</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin:0 0 32px">
+<div style="flex:1 1 220px;background:var(--tint);border-radius:14px;padding:18px 16px">
+<div style="font-size:0.78rem;font-weight:800;color:var(--orange);text-transform:uppercase;letter-spacing:0.04em">Earlier in 2026 · Google DeepMind</div>
+<div style="font-size:0.95rem;color:var(--ink);margin-top:6px">Bilal Chughtai and Josh Engels leave AGI safety roles. Chughtai: "AI has the potential to kill us all."</div>
+</div>
+<div style="flex:1 1 220px;background:var(--sky);border-radius:14px;padding:18px 16px">
+<div style="font-size:0.78rem;font-weight:800;color:var(--violet);text-transform:uppercase;letter-spacing:0.04em">November 2026 · Microsoft</div>
+<div style="font-size:0.95rem;color:var(--ink);margin-top:6px">John Langford leaves AI Frontiers, criticising a shift to "scaling, and aggressively not research."</div>
+</div>
+<div style="flex:1 1 220px;background:var(--tint);border-radius:14px;padding:18px 16px">
+<div style="font-size:0.78rem;font-weight:800;color:var(--cobalt);text-transform:uppercase;letter-spacing:0.04em">December 2026 · Google DeepMind</div>
+<div style="font-size:0.95rem;color:var(--ink);margin-top:6px">Interpretability lead Neel Nanda resigns, warning of an "AI Chernobyl" within 6–12 months.</div>
+</div>
+</div>
+
 I have one question for them.
 
-**You helped build this technology. You knew where it was heading, or at least had a better view of it than the rest of us. Why are you telling the world to be careful now? And why are some of you walking away instead of staying inside and fighting to fix the problem?**
+> You helped build this technology. You knew where it was heading, or at least had a better view of it than the rest of us. Why are you telling the world to be careful now? And why are some of you walking away instead of staying inside and fighting to fix the problem?
 
 This isn't an argument against safety researchers who raise genuine concerns — we need more people willing to speak up. It's a question about responsibility, timing and accountability.
+
+<div style="display:inline-block;background:var(--violet);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Google DeepMind</div>
 
 ## When did the people building AI realise it could become dangerous?
 
@@ -63,6 +83,8 @@ If someone believes a system they helped build could create serious risk, what h
 
 We need more than dramatic exits. We need people willing to take responsibility for what happens *after* they leave.
 
+<div style="display:inline-block;background:var(--cobalt);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">OpenAI</div>
+
 ## Sam Altman and the contradiction at the centre of AI
 
 Sam Altman has repeatedly spoken about the risks of advanced AI and the need for responsible development. He has also led OpenAI through a period of rapid commercial expansion and an increasingly competitive race toward more capable systems.
@@ -70,6 +92,8 @@ Sam Altman has repeatedly spoken about the risks of advanced AI and the need for
 That's a contradiction worth examining. It's not enough for a company leader to say AI could become dangerous and that society needs safeguards — the same leader has to explain what the company is doing differently because of those risks. What capabilities are being held back until safety testing is adequate? What happens when commercial pressure conflicts with a safety recommendation?
 
 The issue isn't whether Sam Altman alone is responsible for the future of AI — he isn't. The issue is whether the industry's leaders are applying the same urgency to safety that they apply to growth.
+
+<div style="display:inline-block;background:var(--orange);color:#fff;font-size:0.72rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin:36px 0 4px">Microsoft</div>
 
 ## The Microsoft question is different, but equally important
 
@@ -91,11 +115,28 @@ The responsibility has to be shared, but it can't be diluted.
 
 ## My five questions to the people who built AI
 
-1. If you knew increasingly powerful AI could create serious risks, why did commercial development move faster than safety preparation?
-2. If you only discovered these risks after building the technology, what responsibility do you accept for the decisions made before that discovery?
-3. If you believe the technology is becoming dangerous, why should resignation be the end of your responsibility rather than the beginning of a stronger public effort to make it safe?
-4. What concrete safeguards have you personally fought to implement, and what decisions have you opposed when commercial interests conflicted with safety?
-5. If AI causes serious harm in the future, who will be accountable — the company, its board, its investors, its technical leadership, or the people who warned us and walked away?
+<div style="display:flex;flex-direction:column;gap:12px;margin:20px 0 28px;max-width:700px">
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--orange);font-size:1.3rem;line-height:1.1;min-width:28px">01</div>
+<div>If you knew increasingly powerful AI could create serious risks, why did commercial development move faster than safety preparation?</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--orange);font-size:1.3rem;line-height:1.1;min-width:28px">02</div>
+<div>If you only discovered these risks after building the technology, what responsibility do you accept for the decisions made before that discovery?</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--orange);font-size:1.3rem;line-height:1.1;min-width:28px">03</div>
+<div>If you believe the technology is becoming dangerous, why should resignation be the end of your responsibility rather than the beginning of a stronger public effort to make it safe?</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--orange);font-size:1.3rem;line-height:1.1;min-width:28px">04</div>
+<div>What concrete safeguards have you personally fought to implement, and what decisions have you opposed when commercial interests conflicted with safety?</div>
+</div>
+<div style="display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:12px;padding:16px 18px">
+<div style="font-weight:800;color:var(--orange);font-size:1.3rem;line-height:1.1;min-width:28px">05</div>
+<div>If AI causes serious harm in the future, who will be accountable — the company, its board, its investors, its technical leadership, or the people who warned us and walked away?</div>
+</div>
+</div>
 
 These aren't unreasonable questions. They're the questions anyone building technology that could fundamentally change society should expect to answer.
 
@@ -111,4 +152,6 @@ Don't just tell us AI is dangerous. Don't simply resign, write a farewell post, 
 
 Because AI will not stop developing just because its creators have become worried. The technology is moving forward. The companies are moving forward. The investment is moving forward. The rest of humanity deserves something more than warnings from the people who helped put this race in motion.
 
-**You built it. You understand it. You benefited from building it. Now help take responsibility for what comes next.** That is not too much to ask.
+> You built it. You understand it. You benefited from building it. Now help take responsibility for what comes next.
+
+That is not too much to ask.
