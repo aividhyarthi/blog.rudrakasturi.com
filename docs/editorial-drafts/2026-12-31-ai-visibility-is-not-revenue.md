@@ -1,4 +1,4 @@
-# AI Visibility Is Not Revenue. Brands Need to Stop Confusing the Two
+# AI Visibility vs Revenue: How to Measure GEO, AEO and AI Search ROI
 
 *Editorial draft | December 31, 2026*
 
