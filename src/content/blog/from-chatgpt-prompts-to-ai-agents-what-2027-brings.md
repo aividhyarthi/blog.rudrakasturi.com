@@ -28,6 +28,7 @@ sources:
 draft: false
 author: "rudra-kasturi"
 featured: false
+image: "/images/ai-year-in-review-2026/cover.png"
 ---
 
 Remember when artificial intelligence was something we opened in a browser, typed a question into and waited for an answer?
