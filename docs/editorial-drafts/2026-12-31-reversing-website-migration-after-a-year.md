@@ -1,4 +1,4 @@
-# Can You Move Your Website Back to Its Old Domain After a Year? Google Says There Are Risks
+# Google SEO After Domain Migration: Can You Move Back to an Old Domain Without Losing Rankings?
 
 *Editorial draft | December 31, 2026*
 
