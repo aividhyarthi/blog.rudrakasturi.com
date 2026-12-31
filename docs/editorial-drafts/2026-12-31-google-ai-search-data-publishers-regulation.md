@@ -1,4 +1,4 @@
-# Who Pushed Google to Reveal AI Search Clicks: Publishers or Regulators?
+# Google AI Search Click Data: Did UK Regulators Force Google to Give Publishers More Transparency?
 
 *Editorial draft | December 31, 2026*
 
